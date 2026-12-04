@@ -7,112 +7,96 @@ icon: "table-columns"
 Open your event and click **Live Timing**. This is what you're looking at.
 
 <Frame caption="Demo data.">
-  <img src="/images/timing/operator-anatomy.png" alt="The timing screen with fictional riders, race controls, race board, and footer" />
+  <img src="/images/timing/operator-anatomy.png" alt="The timing screen with a race clock, bib entry, recent crossing, and rider table" />
 </Frame>
 
 
-1. **Top bar** — status, clock, sync, help, setup, and race selection.
-2. **Race clock and controls** — start, pause, stop, and the next-action prompt.
-3. **Bib input** — type a number to record at the selected point.
-4. **Riders** — search and filter the selected race's roster.
-5. **All races** — check and control the other races.
-6. **Timer setup** — open the device and race settings.
-7. **Footer** — more actions, live sharing, and finalization.
+The Timing tab puts the race clock and bib entry directly above the rider table.
 
-## Top bar
+## Race and device context
 
-| What | What it tells you |
+Choose a race at the top to open its timing controls. If several fields use
+one finish line, choose **Shared chute** and select the races under **At this chute**.
+Use **Time one race…** to return to an individual field. This tab remembers your choice after a reload.
+
+The top bar also shows clock status and uploads from this
+device. Select **Synced**, **Offline**, or the queued count to inspect uploads.
+**Setup** opens timer settings; **Help** opens operator guidance.
+
+## Workspace tools
+
+| Tool | What you use it for |
 |---|---|
-| **Race tabs** | Every race in the event. The highlighted one is where your entries go. Tap to switch — the controls below change to suit that race's format. |
-| **Status badge** | Whether the timer is running, paused, stopped, finalized, or published. |
-| **Clock chip** | How closely this device's clock agrees with Time2Bike's. The value estimates clock-sync uncertainty; a large value needs investigation before close results are accepted. |
-| **Sync chip** | 🟢 synced, 🟡 *N* queued, 🔴 offline. Tap it to see exactly what's waiting to upload. |
-| **Help** | The full operator reference, built into the screen. |
+| **Timing** | Capture crossings and inspect the rider table |
+| **Starts** | Race starts, waves, and format-specific start setup |
+| **Review** | Unassigned crossings, flagged records, and missing outcomes after a race stops |
+| **Devices** | RFID imports and laser timing controls where supported |
+| **Results** | Exports, sharing, publication, and locking timing |
 
-<Tip>
-  Check the race tab before every race to avoid assigning a crossing to the
-  wrong race.
-</Tip>
+Use **Timing** to take the next crossing. Connected devices continue listening
+while you work in another tab. In **Starts**, you can start another field while keeping the same race selected for capture.
 
-## The race prompt
+**Commands** opens a searchable list of actions. Press **⌘K** on a Mac or
+**Ctrl+K** on Windows or Linux. Type a command name and press Enter when one
+match remains, or select a command from the list.
 
-The race clock panel tells you what to do next: press **START RACE** at the gun,
-then enter a plate or tap a rider. It changes when the race stops, so read that
-prompt if you are unsure what the screen will record.
+Use **Compact** for a keyboard and mouse. Select it to switch to **Touch** for
+larger controls and rows. Your choice is saved on this device. Narrow phone
+screens keep larger touch targets.
 
-## The race board
+## Race controls
 
-The **All races** panel below the rider list shows what every race is doing: running with a live clock, stopped with a finisher count, or not started.
+For standard races, the race bar shows the active race's clock, start mode,
+and lap target when configured. Use **Start race**, **Stop race**, or
+**Correct start** as needed. Pause controls name their scope: **Pause all
+entries** or **Freeze all clocks** applies across the session.
 
-<Frame caption="Demo data.">
-  <img src="/images/timing/race-board.png" alt="Race board showing three races running and Junior waiting to start" />
-</Frame>
+To fix a late gun, use **Correct start**. Restarting creates a new start time
+and asks for confirmation. **Undo start** is available only before timing
+records depend on that start.
 
-- The header says **3 of 4 running**, so you never have to click through
-  tabs to find out what's live.
-- **Start or stop any race from here**, without leaving the one you're recording
-  into.
-- Tap a race name to switch to it. The row you're recording into is badged
-  **recording**, and defers to the big buttons below rather than offering a
-  second set.
+Interval and dual-slalom starts happen through their rider and lane controls.
 
-It collapses, and starts collapsed when the event has only one race.
+## Capture
 
-## Start / Pause / Stop
+Type a bib and press **Enter**. The selected recording point determines
+whether that records a finish, lap, split, or check-in. Type a rider name in
+the same field to find them. Use the arrow keys and Enter to pick a match.
 
-Big buttons for the race you're recording into, sized for cold hands.
+**Undo** names the supported recent action it can reverse. Where available,
+**Capture without bib** saves a crossing for assignment afterwards.
 
-- **START RACE** — opens the clock. The label underneath tells you what pressing
-  it actually does to the field: *all 47 riders go on course*, or *riders go on
-  course as you check them in*.
-- **Pause / Resume** — labelled **Freeze clock** or **Pause entries** depending
-  on how the timer is set. Freezing stops everyone's elapsed time (a real course
-  hold); pausing entries just stops recording while the clock runs on.
-- **STOP** — ends the race. Permitted result corrections remain available before finalization.
-- **Set the start time** — the small button under the grid. Puts the start at a
-  time you type off the clock instead of the moment you press a button, for a
-  race that went while nobody was at the screen. Once a race is running the same
-  button reads **Correct the start time**.
+The latest crossing appears below the entry field. Select it to inspect the
+result. Entering a correction does not replace the original capture in the log.
 
-Pressing START on a race that's already running says **RESTART RACE** instead.
-Only do that if you fired the previous start by mistake, because it invalidates
-the finishes already recorded against the old clock. If the start merely
-happened *earlier* than you pressed it, use **Correct the start time** instead:
-that keeps every finish and re-times them.
+## The rider table
 
-Interval-start and dual-slalom races don't show this grid; their starts happen
-per rider or per lane.
+On a standard race, search by bib, name, or team. Filters show riders on course,
+finishers, riders who have not started, and recorded outcomes such as DNF.
+Select a column heading to sort. Use **Team**, **Laps**, or **Splits** on the table toolbar to show the columns available for that race.
 
-## The big number box
+Select a rider's name to open the inspector. The table stays
+visible beside it on a wide screen; details appear above the table on a narrow
+screen. The inspector includes elapsed-time correction, split and lap details,
+and permitted outcome changes. Unsaved elapsed-time input is protected when
+you close the inspector or switch riders or races.
 
-The single most important control. Type a bib, press **Enter**.
+Use **Record** on the rider's row to capture a crossing. Selecting a rider's
+name opens details and does not record a time.
 
-- It stays focused, so you don't have to click it before typing.
-- As you type, matching riders appear as chips. Tap one instead of finishing
-  the number.
-- An **UNDO** button sits next to it. It identifies the supported recent action it can reverse, subject to your role.
+**Export view** downloads the filtered rows as CSV. Select rows with their
+checkboxes to export just those riders. This is a results snapshot, separate
+from the retained timing-action log available in **Results → More actions**.
 
-What Enter *does* depends on your recording point: finish, lap, split, or
-check-in. See [Recording points](/timing/screen/recording-points).
+Select a race name in the shared-chute table to filter the rows. It also has an optional **Split / lap times** control. Interval and dual-slalom formats retain their run and lane views.
 
-## Riders
 
-The **Riders** panel holds the selected race's roster. Use **On course** to see
-who has started without a recorded finish, or **Finished** to check finishers.
-The other filters show riders who have not started and DNF/DNS/DSQ outcomes.
-
-Tap a rider's name to record them when their bib is unreadable. Use the search
-box to find a plate or name, and **Hide** to collapse the panel.
-
-## Any result row
-
-Use the three-dot button at the end of a rider row to open its menu: manual time, DNF/DNS/DSQ, edit splits, void a lap, or delete time. What you see depends on your access level.
 
 → [Corrections](/timing/screen/corrections)
 
 ## Timer setup
 
-Choose **Setup** in the top bar, or **Timer setup** below the rider lists. The
+Choose **Setup** in the top bar. The
 panel holds the timer settings in three sections.
 
 <Frame caption="Demo data.">
@@ -149,23 +133,29 @@ selection.
 There's also **…and the default for any race added later**, which writes the same
 settings to the fallback new races inherit.
 
-Anything that talks to a piece of hardware, like the RFID pad or the laser
-boxes, stays on the timing screen itself, because it has to run on the device
-you're standing at.
+RFID and laser controls live under **Devices**. Use them on the computer
+connected to the timing hardware.
 
 <Tip>
   **Setup** in the top bar is also available on the interval-start, dual-slalom,
-  and combined screens. **More actions → Timer setup** opens the same panel.
+  and combined screens. **Results → More actions → Timer setup** opens the same panel.
 </Tip>
 
-## Footer
+## Results
 
 | Button | What it does |
 |---|---|
-| **More actions** | Exports, imports, add riders, PDFs, reset — plus a second way into **Timer setup**, for the screens that don't show its button |
-| **Share live results** | Opens a public spectator link that updates as you time |
-| **Finalize Session** | Locks the results |
-| **Results PDF** / **Publish to public** | Appear once you've finalized |
+| **Results PDF** | Exports the current results; requires a connection |
+| **Share live results** / **Hide live results** | Changes spectator access to in-progress results |
+| **Copy spectator link** | Copies the public results link |
+| **Publish results…** / **Unpublish results…** | Changes publication on the public event page |
+| **Review and lock timing…** | Reviews results before locking further recording |
+| **Reopen timing…** | Unlocks a finalized session for corrections |
+| **Export and print** | Race and whole-event PDFs, event results CSV, and printable results |
+| **More actions** | Device logs, registration, imports, setup, and reset |
+
+Available controls depend on your role. Exporting and publishing do not require
+timing to be locked first.
 
 ## Inside More actions
 
@@ -179,9 +169,8 @@ Worth knowing what's in there before you need it:
   <Accordion title="Register a rider" icon="user-plus">
     Open the event's registration form for a day-of entry. Needs a connection. → [Adding riders](/timing/screen/adding-riders)
   </Accordion>
-  <Accordion title="Exports and printing" icon="file-export">
-    CSV, JSON, printed results, per-race PDF, whole-event PDF, whole-event CSV.
-    Printing and the CSV/JSON exports work offline.
+  <Accordion title="Device timing logs" icon="file-export">
+    Download the timing actions retained on this device as CSV or JSON.
     → [Exports](/timing/results/exports)
   </Accordion>
   <Accordion title="Operator tokens" icon="qrcode">

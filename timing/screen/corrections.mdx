@@ -9,9 +9,11 @@ timing evidence. Available actions depend on your role and the session state.
 Corrections do not provide unlimited undo or recover records removed by a reset.
 See [History & corrections](/timing/history-and-audit).
 
-## The correction menu
+## Rider details
 
-Tap any rider's row:
+Select a rider’s name in the table to open their details. Use **Review** to
+find flagged results and assign a crossing to its rider. Choosing a rider
+there keeps your current race selected for the next capture.
 
 <Frame caption="Demo data.">
   <img src="/images/timing/result-actions.png" alt="Result actions" />
@@ -19,12 +21,12 @@ Tap any rider's row:
 
 | Option | What it does | Level needed |
 |---|---|---|
-| **Set manual time** | Replaces the recorded time with one you type | Marshal |
+| **Elapsed time → Save** | Replaces the recorded time with one you type | Marshal |
 | **DNF** | Started, didn't finish | Marshal |
 | **DNS** | Never started | Marshal |
 | **DSQ** | Disqualified | Marshal |
 | **Delete time** | Removes a wrong entry from the current results | Marshal |
-| **Void a lap** | Removes a recorded lap from the rider’s counted laps | Timer |
+| **Void lap…** | Removes a recorded lap from the rider’s counted laps | Timer |
 
 **UNDO** can reverse supported recent actions on this screen, subject to your
 role. Its recent-action list is cleared on reload. Finalizing needs **admin**
@@ -36,13 +38,13 @@ timing access or organization access; publishing needs organization access.
   <Accordion title="I typed the wrong bib" icon="keyboard">
     Preserve the recorded crossing time before changing the assignment. Use
     reassignment where available; otherwise record the correct rider and use
-    **Set manual time** with a verified elapsed time. Re-recording stamps a new
+    **Elapsed time → Save** with a verified elapsed time. Re-recording stamps a new
     action time and does not preserve the original crossing automatically.
   </Accordion>
   <Accordion title="Nobody pressed Start" icon="clock">
     Keep recording finishes. They'll sit as **awaiting start**.
 
-    Then use **Set the start time** under the start buttons and type the time the
+    Then use **Set start time** under the start buttons and type the time the
     race actually went. Every elapsed time fills itself in from that moment,
     including finishes you recorded before you got round to it.
 
@@ -56,7 +58,7 @@ timing access or organization access; publishing needs organization access.
     and every race's gun on the combined-finish start board.
   </Accordion>
   <Accordion title="Start was pressed late" icon="stopwatch">
-    Use **Correct the start time** and type when the gun really went. Every
+    Use **Correct start** and type when the gun really went. Every
     finish already recorded is re-timed against it, and the screen tells you how
     many that is before you confirm.
 
@@ -69,12 +71,12 @@ timing access or organization access; publishing needs organization access.
     does not decide which crossing is correct.
   </Accordion>
   <Accordion title="Finishes went into the wrong race" icon="tag">
-    Switch to the correct race tab first so nothing else lands in the wrong
+    Select the correct race first so nothing else lands in the wrong
     place. Preserve the original crossing times, then correct the assignments or enter
     verified elapsed times in the right race. Simply re-recording uses a new timestamp.
   </Accordion>
   <Accordion title="I missed a finish entirely" icon="eye-slash">
-    Find the rider in **Registered riders** and use **Set manual time** with
+    Find the rider in the rider table and use **Elapsed time → Save** with
     a verified backup time. Account for clock differences before converting a
     photo timestamp or another device’s reading into elapsed time.
   </Accordion>
@@ -84,7 +86,7 @@ timing access or organization access; publishing needs organization access.
     best lap recalculate, and a note is added so the reason is visible later.
   </Accordion>
   <Accordion title="I finalized too early" icon="lock-open">
-    Click **Reopen session**, make your corrections, and finalize again. Republish if
+    Click **Results → Reopen timing…**, make your corrections, and finalize again. Republish if
     you'd already published.
   </Accordion>
 </AccordionGroup>

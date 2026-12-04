@@ -4,94 +4,24 @@ description: "One chute for every race in the event, with blind capture for when
 icon: "layer-group"
 ---
 
-Normally the timing screen is scoped to one race at a time. **Combined finish**
-turns that off: one screen, one chute, every rider in the event.
+When several fields use the same finish line, choose **Shared chute** in the
+top bar. Under **At this chute**, select the races that pass your position.
+On a longer race list, choose **Edit** and search by name. Each device keeps
+its own selection.
 
-Use it when several categories share a finish line and sorting riders into races
-at the moment they cross is unrealistic.
-
-<Frame caption="Demo data.">
-  <img src="/images/timing/combined-finish.png" alt="Combined timing with start board, bib entry, and overall and per-race places" />
+<Frame caption="Two races sharing a finish line. Demo riders.">
+  <img src="/images/timing/combined-finish.png" alt="Two selected races, a single bib entry, and a rider table with the race shown on each row" />
 </Frame>
 
-## Turning it on
+## Working two races at once
 
-<Steps>
-  <Step title="Open Timer setup on the timing screen">
-    The button below the rider lists.
-  </Step>
-  <Step title="Go to 'How I am timing'">
-    On a multi-race event this section leads with the question outright:
-    *Timing 5 races, how?*
-  </Step>
-  <Step title="Pick 'One shared chute'">
-    The other option is **One race at a time**, which is the default. Save.
-  </Step>
-</Steps>
+1. Open **Starts**. Start each race at its own gun, or release its waves.
+2. Return to **Timing**. Enter bibs in crossing order. Each rider’s race determines whether a finish-line pass records a lap or a finish.
+3. Select a race name in the table to see just that field. You can still record riders from every race selected under **At this chute**. Clear the race filter to see both fields again.
 
-<Frame caption="Demo data.">
-  <img src="/images/timing/timer-setup.png" alt="Both finish styles in Timer setup: one race at a time or one shared chute" />
-</Frame>
-
-## Dual slalom races are unaffected
-
-An event can mix the two. Combined finish covers your ordinary races; any dual
-slalom race keeps its own two-lane screen and is reached from the race tabs,
-which stay on screen for exactly that reason.
-
-Those races are also kept out of the combined wave board and finish feed. They're
-bracket-scored, so they don't belong in a shared chute.
-
-<Note>
-  **Finish style showing as locked?** That only happens on a timer originally set
-  up for dual slalom, before per-race formats existed. The whole dialog is also
-  unavailable after you finalize, or for volunteers whose timing link doesn't
-  include admin.
-</Note>
-
-<Note>
-  **Getting back to per-race.** The combined screen replaces the standard one, so
-  the **Timer setup** button on the timing screen goes with it. Reach the panel
-  from **More actions → Timer setup** and switch back to *One race at a time*.
-</Note>
-
-## What changes
-
-| | Per-race (default) | Combined |
-|---|---|---|
-| Race tabs | Pick one, everything scopes to it | Gone — everything at once |
-| Start controls | START/PAUSE/STOP for the selected race | A **start board**: waves to release, plus every race's gun |
-| Typing a bib | Resolves within the selected race | Resolves across the whole event |
-| The finish list | That race only | Every rider, with overall place and place within their race |
-
-Scoring stays per race. This changes how you *capture*, not how anyone is placed.
-
-## Which races come through your chute
-
-The selector collapses. It's a set-up decision, so it starts closed and the
-screen leads with the chute rather than its own configuration.
-
-By default every race in the event resolves on your screen. If your chute only
-takes some of them (juniors finish on the field, the road race finishes on the
-hill), tick just those at the top of the screen.
-
-It's **per device**, like your recording point, so two operators covering
-different chutes each narrow their own screen without affecting the other. Bibs
-from races you haven't selected won't resolve, which is the point: a rider who
-was never coming past you can't be recorded by you.
-
-Races are **grouped by discipline**, with a one-tap *all* / *none* per group.
-That matters because a category name isn't unique. A weekend routinely has a
-Cat A downhill, a Cat A mass start, and a Cat A dual, and picking between three
-identical chips is guesswork.
-
-For the same reason, every place this screen names a race shows the discipline
-with it: the resolve preview, the finish feed, the start-time dialogs, and the
-prompt that asks which race a shared bib belongs to.
-
-<Frame caption="Demo data.">
-  <img src="/images/timing/chute-races.png" alt="Races through my chute with two of four demo races selected" />
-</Frame>
+Choose **Time one race…** to work an individual race. This browser tab remembers
+your choice on reload. **Setup → How I am timing** sets the event’s default for new stations.
+Interval starts and dual slalom have their own run and lane controls.
 
 ## Where you're standing
 
@@ -137,22 +67,19 @@ rider who hasn't started.
 | Way | When |
 |---|---|
 | **Bib box** | You can read the number. Resolves across every selected race and confirms the rider, their race, and their wave before committing |
-| **Race sheet** | The number is unreadable or caked in mud. Search the field and tap that rider's row |
-| **Stamp the time** | The chute is moving faster than you can read numbers. Stamps the moment with no bib — add it afterwards |
+| **Race sheet** | The number is unreadable or caked in mud. Search by name and press **Record** on the rider’s row |
+| **Capture without bib** | The chute is moving faster than you can read numbers. Stamps the moment with no bib — add it afterwards |
 
 Stamping is a finish-line tool, so it's hidden at a start line or a timing point
 where a bib-less crossing wouldn't mean anything.
 
 ## Blind capture
 
-The feature that makes a busy chute survivable.
-
 Riders arrive faster than you can read numbers, so **stamp the crossing without a
 bib**. Press the capture button each time someone crosses; you get a timestamped
 slot with no rider attached.
 
-Afterwards, minutes later or after the race, work through the queue of
-unassigned times and attach a bib to each. Assigning the rider preserves the captured timestamp. Check both the rider
+Use the queue below bib entry or open **Review** to assign each crossing to a rider. Assigning the rider preserves the captured timestamp. Check both the rider
 and timestamp against your finish-order record.
 
 <Tip>
@@ -163,17 +90,10 @@ and timestamp against your finish-order record.
 
 ## Typing a bib across races
 
-The plate box searches every race at once. When it finds someone, it shows their
-name, their race, and their wave so you can confirm before committing.
-
-If two riders in different races share a bib number, it asks which one you mean
-rather than guessing.
-
-<Warning>
-  Duplicate bib numbers across races cost you time at the finish line. If you're
-  planning to use combined finish, assign one number per rider across the whole
-  event on the **Bibs** page rather than restarting numbering per race.
-</Warning>
+Enter a bib and press **Enter** when the rider crosses. A unique match records immediately.
+If two riders share the number, choose the rider by name and race. Their time comes
+from the original keypress. If the bib is new, a permitted operator can choose a
+race to add an unidentified rider.
 
 ## The race sheet
 
@@ -197,7 +117,7 @@ Pl  Bib  Rider              Race          Halfway  Summit     Time
 - Riders still out are tinted and show a **running time** in the Time column.
 - Finished riders show their finishing time and place, and `N in race` next to
   their name.
-- **Search by name or bib**, and filter to Out / In / Not started, one race, or
+- **Search by name or bib**, and filter to On course / Finished / Not started, one race, or
   everything.
 - The header row stays put while you scroll.
 
@@ -205,11 +125,6 @@ Pl  Bib  Rider              Race          Halfway  Summit     Time
 
 The sheet is in **bib order and stays in bib order**. New timing values do not change that sort order. Check the selected rider
 before tapping, especially after roster or filter changes.
-
-This matters because tapping a row is how you record a rider whose bib you can't
-read. A sheet that re-sorts itself as times land is a sheet where the row under
-your finger changes between looking and tapping. You reach for #114 and record
-#237, and neither rider finds out until results are published.
 
 <Note>
   **Progress order** is still available from the sort control, and the option
@@ -240,25 +155,18 @@ This is the point of the sheet in a lap race: a rider who lost two minutes on la
 four is obvious in a column of lap times and invisible in a single summary
 number.
 
-### Tap a row to record
+### Record from the table
 
-The sheet is also how you record somebody whose bib you can't read. Tapping a
-row does whatever your recording point does: checks them in, records their
-split, records a lap, or finishes them.
+Use **Record** at the end of a rider's row to capture a crossing at your selected
+recording point. The button is available when the rider can be recorded there.
+Selecting a rider's name opens their details.
 
-The **recording-point buttons sit in the sheet header too**, so a marshal
-working down the sheet can see and change what their taps do without scrolling
-back to the bib box. It's the same setting in both places, so changing it in one
-changes the other.
-
-Rows that can't be actioned (a rider already finished, when you're at the
-finish) simply aren't tappable.
+Detailed crossing times are optional. Turn on **Split / lap times** in the table
+toolbar when you need those columns; turn it off to keep each rider on one line.
 
 ### Correcting one rider
 
-Every rider with a recorded time carries a **⋮** button at the end of their row.
-**Right-click** the row does the same thing, and on a tablet so does a
-**long-press**.
+Select the rider's name.
 
 It opens the same corrections sheet the per-race screen uses:
 
@@ -320,36 +228,12 @@ affect it.
   [corrections](/timing/screen/corrections).
 </Warning>
 
-## Rearranging the screen
-
-Nobody uses all six panels at once. The person working the chute wants the bib
-box and the sheet; whoever is releasing waves wants the start board at the top
-and doesn't care about the RFID importer.
-
-**Panels**, at the top right, lists every panel with arrows to move it and a
-switch to hide it:
-
-| Panel | |
-|---|---|
-| Races through my chute | Which races resolve on this device |
-| Bib entry & capture | The number box and the stamp button |
-| Times waiting for a bib | The blind-capture queue |
-| RFID timing pad | CSV import |
-| Start board | Waves and race guns |
-| Race sheet | Every rider |
-
-**Per device**, like everything else on this screen that describes how one
-person works. Moving yours doesn't move anyone else's. **Reset** puts them
-back. The Panels button itself never moves or hides, so you can always get back
-even if you switch everything off.
-
 ## RFID
 
-The RFID watcher is on this screen too. A chip-timed shared chute is the
-commonest place to be running a pad.
-
-It follows your chute selection: only the races you've ticked are offered as
-targets, and only their riders are matched against incoming reads.
+Open **Devices** on the computer connected to the pad. Its race choices come
+from **At this chute**. If a bib matches several selected riders, the read lists
+each rider and race. Choose the rider to apply the mat's timestamp. A new bib
+also requires a race before you add an unidentified rider.
 
 → [Timing with an RFID pad](/timing/hardware/rfid)
 
@@ -359,7 +243,7 @@ Combined finish and [waves](/timing/screen/waves) are usually used together: the
 wave board records each group’s start, and net time measures elapsed time
 from that group. Apply the event’s scoring rules when comparing riders.
 
-The start board also lists **every race's gun** underneath the waves, whether or
+The start board lists **each selected race’s gun** underneath the waves, whether or
 not that race uses them. The gun is what gun time is measured from, and for any
 rider who isn't in a wave it's what their net time is measured from too, so
 each race row says how many riders are timed from it.
