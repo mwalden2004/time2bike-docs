@@ -1,0 +1,71 @@
+---
+title: "How results get on the page"
+description: "Live timing, imports, and manual entry all feed the same results table."
+---
+
+Every event has **one results table per race**. There are three ways to get finish times into it, and you can mix all three on the same event:
+
+<CardGroup cols={3}>
+  <Card title="Live timing" icon="stopwatch" href="/timing/overview">
+    Tap finishes on phone or laptop during the race. When you publish the session, every finish flows into the matching race's results automatically.
+  </Card>
+  <Card title="Imports" icon="upload" href="/organizers/events/imports">
+    Upload a CSV or PDF from another timing platform. Rows are matched to existing registrations where possible; otherwise a "ghost" participant is created so the result still lands in the right place.
+  </Card>
+  <Card title="Manual entry" icon="keyboard">
+    On a race's **Results** page, use **Add Result** for one rider or **Bulk Upload** to paste / upload a list.
+  </Card>
+</CardGroup>
+
+## The flow
+
+```
+                  ┌─────────────┐
+   Live timing ─► │             │
+                  │             │
+   Import CSV  ─► │   Results   │ ─►  Race results page
+                  │  collection │     Event results page
+   Manual UI   ─► │             │     Rider profiles
+                  └─────────────┘     Combined PDF
+                                      CSV export
+```
+
+All three sources write into the same `Result` collection. The race's results page, the event's public results page, each rider's profile, the **Combined PDF**, and the **Export Results CSV** all read from that single source — so you never have to reconcile multiple lists by hand.
+
+## What "publishing" a live timing session does
+
+When you click **Publish** on a session, the platform:
+
+1. Materializes one `Result` row per finisher for each race in that session.
+2. Tags each row with the source session id so re-publishing replaces them cleanly.
+3. Surfaces the rows on the event's public results page.
+4. Sends the "results published" email to finishers (unless your org has disabled it).
+
+Unpublishing reverses all four steps.
+
+## Imported & manual results
+
+These behave exactly like live-timing results once they're in the system. The only differences:
+
+- They aren't tagged with a `liveTimingSessionId`.
+- The combined PDF groups them under a separate **"Results (imports & manual entry)"** section instead of per-session sections.
+- The CSV export marks their `source` column as `imported_or_manual`.
+
+## Imported riders without a registration
+
+If an import row has no matching registration, the platform creates a **ghost** participant so the result can still be ranked. They appear on the registrations page tagged as **Ghost (import)** with action buttons to:
+
+- **Link** the result to an existing rider account or registration.
+- **Email** or **Text** the rider a claim invite so they can sign up and inherit the result.
+
+Once linked, the row's status changes to **Result only** (a real participant, but never paid a registration). You can leave it that way or use **Add Result → existing participant** on the race results page to backfill a proper registration.
+
+## Choosing an approach
+
+<Tip>
+  Use **live timing** for any race where you control the timing. It's the lowest-friction option and works offline.
+
+  Use **imports** when another platform (RaceTec, RunSignup, MyLaps, etc.) did the timing for you.
+
+  Use **manual entry** for small fields, fun runs, or to add a missed rider to an otherwise-live-timed race.
+</Tip>
