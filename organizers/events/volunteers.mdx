@@ -4,9 +4,13 @@ description: "Recruit, schedule, and check in volunteers, with optional reward d
 icon: "hand-holding-heart"
 ---
 
-**Event → Event setup → Volunteers** lets you create opportunities, define roles and shifts, take public signups, and check people in on race day. You can issue a **discount code** to a checked-in or completed volunteer.
+**Race day → Volunteers** lets you create opportunities, define roles and shifts, take public signups, and check people in on race day. You can issue a **discount code** to a checked-in or completed volunteer.
 
-<Frame caption="Volunteer effort with roles and shift capacities. Demo data.">
+<Frame caption="Open the effort with a staffing warning first. Demo data.">
+  <img src="/images/events/volunteer-coverage.png" alt="Course marshals volunteer effort with one shift below minimum" />
+</Frame>
+
+<Frame caption="Match each shift to its role and check how many places are available. Demo data.">
   <img src="/images/events/volunteers.png" alt="Volunteer effort with roles and shift capacities" />
 </Frame>
 
@@ -16,7 +20,7 @@ icon: "hand-holding-heart"
 |---|---|
 | **Effort** | A top-level opportunity for an event (e.g. "Race-day course marshals"). |
 | **Role** | A type of help within an effort (e.g. "Aid station lead"). |
-| **Shift** | A time slot for a role with a **capacity**. |
+| **Shift** | A time slot for a role with a **capacity** and a **minimum needed**. |
 | **Signup** | A volunteer claim on a shift. |
 | **Reward** | What a completed shift earns — a free entry, or a percent or dollar discount. Issued through **Issue volunteer credit**. |
 
@@ -28,6 +32,19 @@ From the Volunteers tab click **New volunteer effort**. You'll set:
 - **Reward** — see [Rewards](#rewards) below. Review and issue it from the signup row.
 
 Open the new effort to add **roles** and **shifts**. Each shift takes a role, a time window, and a capacity. Default shift = the whole event window with capacity 1.
+
+### Minimum staffing
+
+**Minimum needed** is the fewest people a shift can run with. **Capacity** is the
+most it will take. Each shift shows where it stands:
+
+| Label | Meaning |
+|---|---|
+| **Below minimum** | Not enough people to run the shift yet. |
+| **Minimum met** | The shift can run, and still has open spots. |
+| **Full** | At capacity. Signups are closed for this shift. |
+
+A shift with no minimum set needs one person.
 
 ### Shift instructions
 
@@ -121,11 +138,49 @@ The **Signups** table supports:
   issued before changing their status.
 - **Cancel** — releases their spot back to the pool.
 
-Each signup also gets a **QR token** in their confirmation email. If you're scanning at the volunteer tent, the scanner page on the same effort handles check-in.
+Open **Scan check-in** on the effort, then select **Start scanning** to scan the volunteer’s confirmation QR code. If scanning is unavailable, paste the token or the full check-in URL into **Manual entry** and choose **Check in**. Check the response before moving to the next person.
+
+<Frame caption="The camera is off until you start scanning. Demo data.">
+  <img src="/images/events/volunteer-scan.png" alt="Volunteer check-in with Start scanning on the left and a manual token field on the right" />
+</Frame>
 
 ## Print a check-in sheet
 
 Click **Print sheet** on a shift for a paper roster with name, phone, role, and check-boxes. Useful when network is spotty at the start/finish.
+
+## Volunteer hours
+
+The **Hours** column fills in once a shift has been worked. Hours run from
+check-in to check-out. If either time is missing, the scheduled shift length is
+used. Click the hours to correct them, or to go back to the recorded times.
+
+## Volunteer history
+
+**People → Volunteers** lists everyone who has volunteered for you, with
+their events, shifts, hours, no-shows, and credits. People are matched by email
+address. Team members with access to selected events see totals from those events
+only.
+
+On an effort, returning volunteers show a summary of their past work under their
+name.
+
+For hours and credits across events, see [People → Volunteers](/organizers/organization/people#look-up-a-volunteer).
+
+<Frame caption="Find a volunteer searches people. Find an event opens a specific event’s volunteer tools. Demo data.">
+  <img src="/images/orgs/volunteer-history.png" alt="Volunteer history showing six hours across two events, with volunteer and event searches" />
+</Frame>
+
+## Shift reminders
+
+- **Automatic** — click **Edit effort** and choose **Automatic shift reminder**,
+  from one day to one week before. It's off until you turn it on.
+- **Send reminders** — emails everyone on an upcoming shift who hasn't had a
+  reminder yet.
+
+A reminder includes the time, location, instructions, and cancel link. Each
+volunteer gets one per shift, and another if you move them or change the start
+time. Automatic reminders skip anyone who signed up after the reminder time,
+because their confirmation email has the same details.
 
 ## Communicate
 
@@ -141,7 +196,7 @@ credit is returned when the same signup already has one recorded.
 
 ## Export
 
-**Export CSV** downloads signup details, status, and attendance timestamps.
+**Export CSV** downloads signup details, status, attendance timestamps, and hours.
 It omits background-check notes but includes the recorded clearance flag.
 Review the file before sharing it.
 
@@ -150,9 +205,10 @@ Review the file before sharing it.
 The effort detail page shows:
 
 - Total signups and capacity fill.
-- Shifts fully staffed vs. understaffed.
+- Shifts below minimum, and shifts that are full.
+- Hours worked.
 - Checked-in count and no-shows.
-- A **gaps** panel listing shifts that still need help, so you know where to recruit.
+- A **gaps** panel listing shifts with open spots. Shifts below minimum come first.
 
 ## See also
 

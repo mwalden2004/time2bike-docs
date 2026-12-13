@@ -4,14 +4,11 @@ description: "Status, collaborators, and event-level toggles."
 icon: "gear"
 ---
 
-**Settings** under any event controls publication state and inter-org access.
+Use **Event details** for the venue, sanctioning and co-hosts. Open
+**Publishing & visibility** to request publication or change who can open the event.
 
-<Frame caption="Event status controls for a published demo event. Demo data.">
-  <img src="/images/events/event-status.png" alt="Event status controls for a published demo event" />
-</Frame>
-
-<Frame caption="Co-hosting organizations field with a sample collaborator. Demo data.">
-  <img src="/images/events/event-cohosts.png" alt="Co-hosting organizations field with a sample collaborator" />
+<Frame caption="Choose who can find the event after approval. Demo data.">
+  <img src="/images/events/event-status.png" alt="Draft event showing Public and Unlisted options, a test entry warning and Submit for review" />
 </Frame>
 
 ## Status
@@ -23,12 +20,14 @@ matches who you want to reach.
 |---|---|---|
 | **Draft** | Authorized organization staff and Time2Bike staff can preview it. | Open to your own staff, and every entry is a free [test entry](/organizers/events/test-entries). |
 | **Unlisted** | Anyone with the link. | Real, at the real price. |
-| **Published** | Everyone. Listed publicly. | Real, controlled by each race's window. |
+| **In review** | Staff can continue editing while the request is pending. | Wait for approval before announcing registration. |
+| **Public** | Everyone. Listed publicly. | Real, controlled by each race's window. |
 | **Archived** | Staff preview; the event is unavailable through the public event page. | Closed. |
 | **Hidden** | Staff preview. | Closed. |
 
-Publishing or listing an event requires review. Submit it from this page and
-check the review status before announcing that registration is open.
+Choose **Public** or **Unlisted**. Resolve any required checks, use **Recheck**
+and select **Submit for review**. The latest saved version goes live on approval.
+Check the status before announcing registration.
 
 ### Draft
 
@@ -37,12 +36,9 @@ whole entry flow, with real prices, real waivers and a real confirmation email,
 without taking money. Those entries are flagged and should be cleared before you go
 live. See [Test entries](/organizers/events/test-entries).
 
-If you switch away from **Draft** with test entries still on the event, this
-screen tells you how many and links you to the tool that clears them.
+If the panel reports test entries, use **Review participants** to find and clear them before publication.
 
 ### Unlisted vs hidden
-
-These two get confused, and they're opposites:
 
 - **Unlisted** is *shareable but not advertised*. The link works for anyone,
   registration is real and takes payment, but the event stays out of public
@@ -57,6 +53,11 @@ Registration is closed and the public event page is unavailable. If you want
 spectators to keep accessing an event's results, review its public page before
 changing it to **Archived**.
 
+## Postponing or cancelling
+
+Changing the date here does not email anyone. To move or call off an event, use
+[Postpone or cancel](/organizers/events/postpone-or-cancel).
+
 ## Permitting & sanctioning
 
 If your event is sanctioned, set the **Permit issuer** and (optionally) **Permit ID** here. Supported issuers: `USAC`, `UCI`, `T2B`, or a `CUSTOM` issuer name you provide.
@@ -64,7 +65,7 @@ If your event is sanctioned, set the **Permit issuer** and (optionally) **Permit
 Setting a permit issuer:
 
 - Adds a **Sanctioned** badge to the public event page.
-- Enables the **License** check on the registration **Review & pay** step. See
+- Enables the **License** check on the registration **Review & Pay** step. See
   [Rider licenses](/riders/registering/licenses).
 - Enables the **Licenses** tab in the event admin for tracking one-day filings.
   See [Licenses](/organizers/events/licenses).
@@ -73,6 +74,10 @@ Selecting UCI disables one-day license purchase in Time2Bike. Confirm the
 license requirements for your event with the relevant sanctioning body.
 
 ## Collaborating organizations
+
+<Frame caption="Check the organization’s address before adding a co-host. Demo data.">
+  <img src="/images/events/event-cohosts.png" alt="Co-hosting Organizations with one collaborator" />
+</Frame>
 
 You can give another organization editing access to this event by entering
 their **web address**, the `socalmtb` in `time2.bike/socalmtb`. They appear in

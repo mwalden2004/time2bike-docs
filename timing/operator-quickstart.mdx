@@ -16,8 +16,8 @@ then tap **Continue**. That's it. No password, no account.
 The browser stores the timing link locally. Keep a copy available in case
 browser data is cleared, and check its expiry before the race.
 
-<Frame caption="Demo data.">
-  <img src="/images/timing/join-op.png" alt="Join page" />
+<Frame caption="Confirm the event and device label before continuing to Live Timing. Demo data.">
+  <img src="/images/timing/join-op.png" alt="Join Live Timing screen with event and device details" />
 </Frame>
 
 **If you have a Time2Bike login**, open the event and click the **Live Timing**
@@ -27,8 +27,8 @@ tab. That tab *is* the timer.
 
 <Columns cols={2}>
   <Card title="The right race" icon="tag">
-    A strip of race tabs runs across the top. **The highlighted one is where your
-    entries go.** Check it before every race.
+    Check the active race at the top. With more than four races, use
+    **Choose race…** or **Change race** to search the list.
   </Card>
   <Card title="The right recording point" icon="map-pin">
     If there's a row of buttons above the number box (Start line, a split name,
@@ -36,8 +36,8 @@ tab. That tab *is* the timer.
   </Card>
 </Columns>
 
-<Frame caption="Demo data.">
-  <img src="/images/timing/operator-screen.png" alt="Live Timing" />
+<Frame caption="Here the device records a split. Choose the finish point if you are at the finish line. Demo data.">
+  <img src="/images/timing/recording-point.png" alt="Halfway selected as the recording point above the bib field" />
 </Frame>
 
 ## 3. Start the clock
@@ -63,8 +63,8 @@ Whichever is fastest in the moment:
 | **Tap a name** | The **Registered riders** list. For unreadable or muddy bibs |
 | **Use the digit pad** | On-screen numbers, for gloves and rain |
 
-<Frame caption="Demo data.">
-  <img src="/images/timing/operator-screen.png" alt="XC finish" />
+<Frame caption="Check the bib before you record the finish. Demo data.">
+  <img src="/images/timing/record-finish.png" alt="Bib 142 entered beside Record finish and Capture without bib" />
 </Frame>
 
 **Two-lane racing?** Your screen is one giant **FINISH** button for your lane.
@@ -85,8 +85,8 @@ For anything older, tap the rider's row:
 | **DNF / DNS / DSQ** | Didn't finish / didn't start / disqualified |
 | **Delete time** | Removes a wrong entry from the results |
 
-<Frame caption="Demo data.">
-  <img src="/images/timing/result-actions.png" alt="Result actions" />
+<Frame caption="Check the rider and race on the selected row before correcting a result. Demo data.">
+  <img src="/images/timing/result-actions.png" alt="Selected rider and result correction controls" />
 </Frame>
 
 Check the corrected result against your backup timing record. Avoid **Reset
@@ -98,13 +98,13 @@ A prepared timing screen can record locally during a connection loss while
 device storage is working. Check that each action appears and respond to any
 storage or recording error. See [Timing without signal](/timing/hardware/offline-and-sync).
 
-The dot in the corner tells you where things stand:
+Check upload status in the top bar on each device.
 
-| | Meaning | Do you need to do anything? |
+| Status | Meaning | Do you need to do anything? |
 |---|---|---|
-| 🟢 | No actions queued on this device | Check other devices before finalizing |
-| 🟡 | Actions waiting to upload | Tap for progress, errors, and retry |
-| 🔴 | Browser reports no connection | Keep powered; check local records |
+| **Synced** | No actions queued on this device | Check other devices before finalizing |
+| **1 queued** (or another count) | Actions waiting to upload | Tap for progress, errors, and retry |
+| **Offline** | Browser reports no connection | Keep powered; check local records |
 
 <Warning>
   Queued actions may exist only on this device until the server accepts them.
@@ -127,7 +127,7 @@ procedure before allowing an entry.
    around.
 3. Mark anyone who didn't start as **DNS**.
 4. Hand the device back, or if you have the access, **Finalize**, then
-   **Publish**.
+   **Sharing → Publish results…**.
 
 ## Cheat sheet
 
@@ -142,8 +142,8 @@ procedure before allowing an entry.
 | Fix an older entry | Tap that rider's row |
 | Have my entries uploaded? | Coloured dot, top right |
 | Add a day-of rider | Check-in → Walk-up Registration; connection required |
-| Lock the results | **Finalize Session**, in the footer |
-| Put results on the website | **Publish**, after finalize |
+| Lock the results | **Results → Review and lock timing…** |
+| Put results on the website | **Sharing → Publish results…** after finalizing |
 | Full built-in reference | **Help**, top right |
 
 ## If something looks wrong

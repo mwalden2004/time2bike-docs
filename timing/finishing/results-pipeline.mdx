@@ -1,5 +1,6 @@
 ---
 title: "How results get on the page"
+icon: "list-ol"
 description: "Live timing, imports, and manual entry all feed the same results table."
 ---
 
@@ -17,39 +18,27 @@ Every event has **one results table per race**. There are three ways to get fini
   </Card>
 </CardGroup>
 
-## The flow
+## Check a timed race
 
-```
-                  ┌─────────────┐
-   Live timing ─► │             │
-                  │             │
-   Import CSV  ─► │   Results   │ ─►  Race results page
-                  │  collection │     Event results page
-   Manual UI   ─► │             │     Rider profiles
-                  └─────────────┘     Combined PDF
-                                      CSV export
-```
+1. Check each device for queued crossings. Resolve missing times and bibs in **Review**.
+2. Open **Results → Review and lock timing…** and finalize the session when the results are ready.
+3. With organization access, use **Sharing → Publish results…**. Open the public event page and check the race, places and times. Follow your event’s process for notifying riders.
 
-All three sources write into the same `Result` collection. The race's results page, the event's public results page, each rider's profile, the **Combined PDF**, and the **Export Results CSV** all read from that single source — so you never have to reconcile multiple lists by hand.
+<Frame caption="Timing is open here. Review any flagged records before you lock it. Demo data.">
+  <img src="/images/timing/results-tools.png" alt="Results and exports with Results PDF and Review and lock timing" />
+</Frame>
 
-## What "publishing" a live timing session does
+[Sharing live results](/timing/results/live-sharing) lets spectators follow
+the race in progress. [Publishing](/timing/results/finalize-and-publish)
+adds session results to the event and linked rider profiles. Unpublishing
+removes those session results. Imported or manually entered results may
+still be visible. Copies that people saved or shared remain with them.
 
-When you click **Publish** on a session, the platform:
+## Imported and manual results
 
-1. Materializes one `Result` row per finisher for each race in that session.
-2. Tags each row with the source session id so re-publishing replaces them cleanly.
-3. Surfaces the rows on the event's public results page.
-4. Sends the "results published" email to finishers (unless your org has disabled it).
-
-Unpublishing reverses all four steps.
-
-## Imported & manual results
-
-These behave exactly like live-timing results once they're in the system. The only differences:
-
-- They aren't tagged with a `liveTimingSessionId`.
-- The combined PDF groups them under a separate **"Results (imports & manual entry)"** section instead of per-session sections.
-- The CSV export marks their `source` column as `imported_or_manual`.
+Check the race’s **Results** page after an import or manual entry. Look for
+duplicate riders if you also timed the race. The combined PDF groups these
+results under **Results (imports & manual entry)**.
 
 ## Imported riders without a registration
 
@@ -58,7 +47,7 @@ If an import row has no matching registration, the platform creates a **ghost** 
 - **Link** the result to an existing rider account or registration.
 - **Email** or **Text** the rider a claim invite so they can sign up and inherit the result.
 
-Once linked, the row's status changes to **Result only** (a real participant, but never paid a registration). You can leave it that way or use **Add Result → existing participant** on the race results page to backfill a proper registration.
+A **Result only** row links the rider to a result. Check **Participants** separately for their registration and payment status.
 
 ## Choosing an approach
 

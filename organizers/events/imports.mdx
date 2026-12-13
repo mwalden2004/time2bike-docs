@@ -4,7 +4,7 @@ description: "Import registrations and results into a single event."
 icon: "file-import"
 ---
 
-**Event → Imports** is the event-scoped version of [Bulk imports](/organizers/organization/imports). It supports the same upload → map → preview → commit flow, but everything you commit lands on this event.
+**Registration → Import data** is the event-scoped version of [Bulk imports](/organizers/organization/imports). It supports the same upload → map → preview → commit flow, but everything you commit lands on this event.
 
 ## What you can import here
 
@@ -15,18 +15,18 @@ When a row matches a rider already in your organization, the import **fills in a
 
 If you want to add people to your overall **contacts** list (not tied to an event), use the org-level [Imports](/organizers/organization/imports) page instead.
 
-<Frame caption="Registration import with column mappings and sample values. Demo data.">
+<Frame caption="Check the mapped race and participant fields in the import preview. Demo data.">
   <img src="/images/events/registrations-import.png" alt="Registration import with column mappings and sample values" />
 </Frame>
 
-## Picking races & groups
+## Match races and categories
 
 When importing **registrations**, the column-mapping step maps the source's race
 column — and, when the file has one, its group column — onto Time2Bike races.
 If your CSV only has one race in it, you can choose the destination race
 manually instead.
 
-A race is matched by its name **within its group**, which matters for a
+Match each category to its parent race. This matters for a
 collegiate-style file where the same category names repeat: a `P/1/2` in
 `MEN P/1/2 XC` and a `P/1/2` in `WOMEN P/1/2 XC` are two races, and each gets
 its own. Map your file's division/group column and the two stay apart. If a
@@ -81,7 +81,7 @@ exists in that race reuses the existing team, so re-importing a corrected file
 keeps riders on the teams the first import made.
 
 A rider left off every team still imports. They are counted in the summary
-and can be placed later from **Event → Registrations → Relay teams**, the same
+and can be placed later from **Event → Participants → Relay teams**, the same
 place teams are renamed or riders moved after the fact.
 
 Reverting the import removes the teams it created, as long as nobody has been
@@ -130,7 +130,7 @@ now counts as invalid even when the export gives no expiry date, so those
 riders are flagged at check-in and charged the one-day fee at registration
 instead of sailing through.
 
-Imported riders then appear on **Event → Event setup → Licenses** like anyone else: with an
+Imported riders then appear on **Registration → Licenses** like anyone else: with an
 annual licence on file they appear in the annual view. Riders without one
 appear in the relevant follow-up list. A recorded one-day purchase shows as
 **paid at source**; reconcile it before collecting another fee.

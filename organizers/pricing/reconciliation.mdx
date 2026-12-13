@@ -1,0 +1,31 @@
+---
+title: "Reconcile payments and payouts"
+description: "Trace statement totals to transactions and check how money reached your organization."
+icon: "receipt"
+---
+
+Open **Finance → Reconciliation** with billing access. Select **All events** or a single event and choose the reporting period. Read any warnings first. If Stripe records are unavailable, online totals may be incomplete.
+
+## Read the statement
+
+Start with **Statement** and **Net proceeds**. Check **Where it is now** for amounts paid out, on their way, pending or in hand. Under **Cash and online**, compare the methods used.
+
+<Frame caption="This example has one cash payment. The money is already in hand. Demo data.">
+  <img src="/images/orgs/statement.png" alt="A cash-only statement with 75 dollars in entry revenue and 75 dollars in hand" />
+</Frame>
+
+For example, this organization recorded a $75 entry at the desk. The $75 appears under **Cash** and **In hand**. You would look for it in the desk records.
+
+## Trace a difference
+
+Select a nonzero statement line to see the underlying transactions. Search by name, event or Stripe reference. Narrow the list by line, method or status. Clear the filters before looking for an unrelated payment.
+
+<Frame caption="Match the amount to a transaction and check its payment method. Demo data.">
+  <img src="/images/orgs/transactions.png" alt="Transactions filtered by line, payment method or status with one cash entry" />
+</Frame>
+
+For a deposit, open **Payouts → View payments** where available. Check other activity included in the deposit. **Outstanding refunds** shows current items even when you change the reporting period. See [Refunds](/organizers/pricing/refunds) to review a request.
+
+## Export your records
+
+Use **Summary CSV** for the statement, **Payouts CSV** for deposits and **Transactions CSV** for individual movements. Check the event, dates and transaction filters before exporting.

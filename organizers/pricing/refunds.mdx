@@ -7,7 +7,7 @@ icon: "rotate-left"
 **Pricing → Refunds** lists refund records across your events, with a running
 total at the top. Check Stripe for the processor's status and settlement details.
 
-<Frame caption="Example screen with fictional demo data.">
+<Frame caption="Find the original entry and check its refund status. Demo data.">
   <img src="/images/organizers/refunds.png" alt="Refund totals and refund history" />
 </Frame>
 
@@ -20,7 +20,7 @@ You can refund a specific registration from this page too:
 3. Enter the **amount** (USD) and optional **reason**.
 4. Click **Process refund**.
 
-<Frame caption="Example screen with fictional demo data.">
+<Frame caption="Check the amount and recipient before confirming a refund. Demo data.">
   <img src="/images/organizers/refund-modal.png" alt="Process refund dialog with an example registration ID, amount, and reason" />
 </Frame>
 
@@ -36,6 +36,9 @@ refundable and how to handle platform-error or fraud claims.
 If the result is unclear or the request times out, check Stripe before trying
 again. A refund can be pending or fail, and a confirmation in Time2Bike does
 not establish that the rider's bank has credited it.
+
+To refund everyone because an event is off, use
+[Postpone or cancel](/organizers/events/postpone-or-cancel) instead.
 
 ## What's logged
 

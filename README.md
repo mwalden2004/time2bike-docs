@@ -56,12 +56,14 @@ app.
 
 ## Screenshots
 
-The September 2026 screenshot update uses the real application UI with fictional
-demo records. Sample names, addresses, contact details, license numbers, and
+The December 2026 refresh includes focused captures of the local frontend
+components rendered in Chrome with fictional demo records and the app’s
+styles. These illustrate individual controls and states. They do not exercise
+a live checkout, send email or change events. Earlier demo captures are
+retained for screens where the illustrated task still applies. Sample names, addresses, contact details, license numbers, and
 join codes are examples; they do not come from customer accounts. Hardware
 readings are simulated where the caption says so. Results PDFs come from the
-application's PDF renderer with demo results. Older screenshots have also been
-replaced in place, and unused legacy images removed.
+application's PDF renderer with demo results.
 
 When replacing a screenshot, use demo data, include descriptive alt text, and
 check the final image for personal details, usable access links or QR codes,
@@ -69,5 +71,5 @@ floating panels, and clipped controls. Keep the image focused on the task.
 Leave an `IMAGE NEEDED` comment when the requested view is unavailable; do not
 recreate a screen that the application does not provide.
 
-The expanded result-history screenshot in `timing/history-and-audit.mdx` is
-still pending because the current operator screen has no expanded history view.
+For timing history, show **Timing settings → Timing log and recovery**. The
+device log is the available review tool for original actions and corrections.

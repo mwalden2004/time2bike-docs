@@ -98,6 +98,14 @@
             ]
           },
           {
+            "group": "League season",
+            "pages": [
+              "teams/league",
+              "teams/league-riders",
+              "teams/coach-requirements"
+            ]
+          },
+          {
             "group": "Training",
             "pages": [
               "teams/practices",
@@ -128,7 +136,8 @@
               "organizers/overview",
               "organizers/quickstart",
               "organizers/organization/create-organization",
-              "organizers/organization/dashboard-tour"
+              "organizers/organization/dashboard-tour",
+              "organizers/organization/events-calendar"
             ]
           },
           {
@@ -138,14 +147,18 @@
               "organizers/organization/settings-team",
               "organizers/organization/settings-sponsors",
               "organizers/organization/settings-waivers",
-              "organizers/organization/settings-billing"
+              "organizers/organization/settings-billing",
+              "organizers/organization/settings-messaging",
+              "organizers/organization/settings-age-groups"
             ]
           },
           {
             "group": "Contacts & analytics",
             "pages": [
               "organizers/organization/contacts",
+              "organizers/organization/people",
               "organizers/organization/analytics",
+              "organizers/organization/compare-events",
               "organizers/organization/imports",
               "organizers/organization/teams"
             ]
@@ -156,7 +169,10 @@
               "organizers/events/create-event",
               "organizers/events/event-overview",
               "organizers/events/landing-page-builder",
+              "organizers/events/pages",
+              "organizers/events/embed",
               "organizers/events/event-settings",
+              "organizers/events/postpone-or-cancel",
               "organizers/events/recurring-events",
               "organizers/events/test-entries",
               "organizers/events/questions",
@@ -168,7 +184,8 @@
               "organizers/events/volunteers",
               "organizers/events/event-sponsors",
               "organizers/events/imports",
-              "organizers/events/event-analytics"
+              "organizers/events/event-analytics",
+              "organizers/events/activity-log"
             ]
           },
           {
@@ -196,7 +213,8 @@
               "organizers/pricing/price-schedules",
               "organizers/pricing/discounts",
               "organizers/pricing/redemptions",
-              "organizers/pricing/refunds"
+              "organizers/pricing/refunds",
+              "organizers/pricing/reconciliation"
             ]
           },
           {
@@ -213,7 +231,8 @@
               "organizers/series/create-series",
               "organizers/series/series-overview",
               "organizers/series/series-edit",
-              "organizers/series/series-plates"
+              "organizers/series/series-plates",
+              "organizers/series/season-passes"
             ]
           }
         ]
@@ -270,6 +289,7 @@
           {
             "group": "Results",
             "pages": [
+              "timing/finishing/results-pipeline",
               "timing/results/live-sharing",
               "timing/results/finalize-and-publish",
               "timing/results/exports",

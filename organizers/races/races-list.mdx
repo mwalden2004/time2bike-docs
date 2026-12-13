@@ -1,70 +1,39 @@
 ---
-title: "Groups & races"
-description: "Every race inside an event, and the folders you can file them under."
+title: "Races and categories"
+description: "Choose a standalone race or create a race with several categories."
 icon: "layer-group"
 ---
 
-The **Races** tab on an event shows every race you've created. A **race** is
-what riders register for and what gets timed. It has its own registration
-window, pricing, waivers, capacity, and results.
+Open **Event → Races & categories**. Start with the choice riders need at registration.
 
-A **group** is only a folder. Use one to keep a long race list readable:
-"Cross Country", "Saturday", "Juniors". Races don't need one, and ungrouped
-races are listed on their own under **Ungrouped**.
+- **Standalone race** gives riders one signup option, such as Junior.
+- **Add race** creates a parent race, such as Cross country. Add a category for each field riders can enter, such as Open and Sport.
 
-<Frame caption="Example screen with fictional demo data.">
-  <img src="/images/organizers/races-list.png" alt="Expanded race groups showing race names, formats, and start times" />
+<Frame caption="Open and Sport belong to Cross country. Junior has its own signup. Demo data.">
+  <img src="/images/organizers/races-list.png" alt="Cross country with Open and Sport categories and a standalone Junior race" />
 </Frame>
 
-<Note>
-  Don't start with groups. Add races first, and add groups later if the list
-  gets long enough to need folders.
-</Note>
+## Create a standalone race
 
-## Create a race
+Choose **Standalone race**. Enter the race name, choose a format and check the start time, capacity, pricing and waivers. Select **Create race**. Expand **Standalone races** to find it.
 
-1. Click **Race**, or the **+** on a group to file it there directly.
-2. Fill in:
-   - **Name** — e.g. "Cat 1 Men".
-   - **Format** — mass start, time trial, downhill, enduro stages, dual slalom bracket, short track, or other. This decides which timing screen your operators get on race day.
-   - **Group** — optional. Leave it blank and the race lands in **Ungrouped**.
-   - **Capacity** — max registrants. Leave blank for unlimited.
-   - **Gender restriction** — open to everyone, men only, or women only.
-   - **Team relay** — toggle on for relay races (lets riders register as a team).
-3. **Save**.
+## Create a race with categories
 
-### Pricing and waivers are prefilled
+1. Choose **Add race** and enter **Race name**.
+2. Set any shared format, start time, pricing model and waivers. Choose **Create race**.
+3. Choose **Add category** using the plus beside the parent race. Enter the category name and check the prefilled values. Adjust any settings specific to this field.
+4. Select **Create category**. Repeat for each signup option.
 
-Every race needs a price schedule and at least one waiver, and on a given event
-those are near-always the same for every race. Set an organization default once
-and the create form fills them in:
+<Frame caption="Defaults prefill future categories. Existing categories keep their settings. Demo data.">
+  <img src="/images/organizers/race-defaults.png" alt="Create race form with optional format, start time, pricing model and waivers" />
+</Frame>
 
-- **Default price schedule** — star one at
-  [Pricing → Schedules](/organizers/pricing/price-schedules).
-- **Default waivers** — star one or more at
-  [Settings → Waivers](/organizers/organization/settings-waivers).
+## Set defaults
 
-A default is a starting point, not a constraint. Change either on the race and
-your choice wins.
+Choose **Defaults** beside a parent race to change what new categories inherit. Review existing categories individually. Organization defaults are available under [Pricing → Schedules](/organizers/pricing/price-schedules) and [Settings → Waivers](/organizers/organization/settings-waivers).
 
-## Groups
+For automatic age brackets, open **Age grouping**. See [Age groups](/organizers/organization/settings-age-groups) to choose between age labels and separate scoring.
 
-- **Group** — name it. Presets from your organization make common names one tap.
-- **Age groups** — set an age-group set on a group and every race in it inherits it. A race can still override its own.
-- **Delete group** — the races are **kept** and moved to **Ungrouped**. Deleting a folder never deletes what's in it.
+## Check the schedule
 
-## Search
-
-The search box matches a group's name or any race name inside it, so searching a
-group name keeps its whole contents visible.
-
-## What each race shows
-
-- Race name and format.
-- Scheduled start date and time.
-- Age-group settings, when configured.
-- Actions to edit, duplicate, or delete the race.
-
-Open a race to see its registration count, capacity, revenue, and registration controls.
-
-Click a race to open the [Race overview](/organizers/races/race-overview).
+Search for a race or category, or choose **Expand all**. Use **Start times** to review the schedule. Open the [race overview](/organizers/races/race-overview) to check the entry cap and registration controls. Before you publish, try the options in [Test registration](/organizers/events/test-entries).
