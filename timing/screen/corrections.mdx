@@ -1,6 +1,6 @@
 ---
 title: "Edits & corrections"
-description: "Correcting bib assignments, recorded times, and rider statuses."
+description: "Fix a bib, correct a start time, or change a rider’s status."
 icon: "pen"
 ---
 
@@ -15,8 +15,8 @@ Select a rider’s name in the table to open their details. Use **Review** to
 find flagged results and assign a crossing to its rider. Choosing a rider
 there keeps your current race selected for the next capture.
 
-<Frame caption="Check the rider and race on the selected row before correcting a result. Demo data.">
-  <img src="/images/timing/result-actions.png" alt="Selected rider and result correction controls" />
+<Frame>
+  <img src="/images/timing/result-actions.webp" alt="Selected rider and result correction controls" />
 </Frame>
 
 | Option | What it does | Level needed |
@@ -28,11 +28,11 @@ there keeps your current race selected for the next capture.
 | **Delete time** | Removes a wrong entry from the current results | Marshal |
 | **Void lap…** | Removes a recorded lap from the rider’s counted laps | Timer |
 
-**UNDO** can reverse supported recent actions on this screen, subject to your
+**Undo** can reverse supported recent actions on this screen, subject to your
 role. Its recent-action list is cleared on reload. Finalizing needs **admin**
 timing access or organization access; publishing needs organization access.
 
-## The things that actually go wrong
+## Common corrections
 
 <AccordionGroup>
   <Accordion title="I typed the wrong bib" icon="keyboard">
@@ -44,25 +44,18 @@ timing access or organization access; publishing needs organization access.
   <Accordion title="Nobody pressed Start" icon="clock">
     Keep recording finishes. They'll sit as **awaiting start**.
 
-    Then use **Set start time** under the start buttons and type the time the
-    race actually went. Every elapsed time fills itself in from that moment,
-    including finishes you recorded before you got round to it.
+Use **Set start time** to enter the original start from your backup.
+    **Start race** would use the current time, leaving earlier finishes without
+    a valid start. Check the recalculated results. For a start in a wave race,
+    see [Waves](/timing/screen/waves).
 
-    This works because finishes are recorded as real moments in time, not as
-    "time since start". Pressing **START RACE** instead would put the gun at
-    *now*, which is after those riders crossed the line, so their times can't be
-    worked out, so the rows stay flagged until a start that precedes them exists.
-
-    Works the same wherever a start lives: the race gun on a standard race with
-    no waves, a wave that nobody released (see [Waves](/timing/screen/waves)),
-    and every race's gun on the combined-finish start board.
   </Accordion>
   <Accordion title="Start was pressed late" icon="stopwatch">
     Use **Correct start** and type when the gun really went. Every
     finish already recorded is re-timed against it, and the screen tells you how
     many that is before you confirm.
 
-    Don't use **RESTART RACE** for this. That's for firing a start you didn't
+    Don't use **Restart race…** for this. That's for firing a start you didn't
     mean to fire, and it invalidates the finishes recorded against the old clock.
   </Accordion>
   <Accordion title="Two volunteers recorded the same rider" icon="copy">
@@ -97,7 +90,7 @@ When you type a time by hand, enter it as elapsed time (`mm:ss` or
 `mm:ss.SSS`), not a clock time. Time2Bike works out the finish moment from the
 race start.
 
-## Who should hold what
+## Who can make corrections
 
 Give finish-line volunteers the role required for their assigned controls.
 **Timer** includes recording and several lap, lane, and bracket corrections;

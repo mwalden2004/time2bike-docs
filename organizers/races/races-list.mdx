@@ -1,6 +1,6 @@
 ---
 title: "Races and categories"
-description: "Choose a standalone race or create a race with several categories."
+description: "Create races, share settings across categories, and schedule starts."
 icon: "layer-group"
 ---
 
@@ -9,8 +9,8 @@ Open **Event → Races & categories**. Start with the choice riders need at regi
 - **Standalone race** gives riders one signup option, such as Junior.
 - **Add race** creates a parent race, such as Cross country. Add a category for each field riders can enter, such as Open and Sport.
 
-<Frame caption="Open and Sport belong to Cross country. Junior has its own signup. Demo data.">
-  <img src="/images/organizers/races-list.png" alt="Cross country with Open and Sport categories and a standalone Junior race" />
+<Frame caption="Open and Sport belong to Cross country. Junior has its own signup.">
+  <img src="/images/organizers/races-list.webp" alt="Cross country with Open and Sport categories and a standalone Junior race" />
 </Frame>
 
 ## Create a standalone race
@@ -24,16 +24,40 @@ Choose **Standalone race**. Enter the race name, choose a format and check the s
 3. Choose **Add category** using the plus beside the parent race. Enter the category name and check the prefilled values. Adjust any settings specific to this field.
 4. Select **Create category**. Repeat for each signup option.
 
-<Frame caption="Defaults prefill future categories. Existing categories keep their settings. Demo data.">
-  <img src="/images/organizers/race-defaults.png" alt="Create race form with optional format, start time, pricing model and waivers" />
+<Frame>
+  <img src="/images/organizers/race-defaults.webp" alt="Create race form with shared format, start time, pricing, waivers, and registration limits" />
 </Frame>
 
 ## Set defaults
 
-Choose **Defaults** beside a parent race to change what new categories inherit. Review existing categories individually. Organization defaults are available under [Pricing → Schedules](/organizers/pricing/price-schedules) and [Settings → Waivers](/organizers/organization/settings-waivers).
+Select **Settings** beside the parent race. Choose which values the categories
+share, then select **Review changes**.
 
-For automatic age brackets, open **Age grouping**. See [Age groups](/organizers/organization/settings-age-groups) to choose between age labels and separate scoring.
+Each checkbox applies to one setting in one category. A checked setting follows
+the race, including future changes you approve. Clear the checkbox to keep that
+category's current value. Removing a default also leaves each saved value in place.
+
+<Frame caption="Clear Capacity for Sport if only Open should increase to 60 places.">
+  <img src="/images/organizers/race-review.webp" alt="Review showing a change from 50 to 60 places for both Open and Sport, with independent race formats" />
+</Frame>
+
+Check the number of affected categories and select **Save changes**. Open a
+[category](/organizers/races/race-overview) to change a single limit later.
+
+For automatic brackets, open **Age grouping**. See [Age groups](/organizers/organization/settings-age-groups)
+to choose between age labels and separate scoring.
 
 ## Check the schedule
 
-Search for a race or category, or choose **Expand all**. Use **Start times** to review the schedule. Open the [race overview](/organizers/races/race-overview) to check the entry cap and registration controls. Before you publish, try the options in [Test registration](/organizers/events/test-entries).
+Choose **Start times**. Change one row or select several categories that start
+together. Enter the time at the top, choose **Apply to** with the number of
+selected races, then **Save start times**.
+
+<Frame caption="Apply to 2 changes Open and Sport together. Junior keeps its 11 AM start.">
+  <img src="/images/organizers/start-times.webp" alt="Open and Sport selected for a 9:30 AM start with Junior unchecked" />
+</Frame>
+
+Changing a time preserves the scheduled date. An unscheduled race takes the first
+day of the event. To put it on another day, open the [race or category](/organizers/races/race-overview)
+and set the date there. Check the time zone and try [Test registration](/organizers/events/test-entries)
+before publishing.

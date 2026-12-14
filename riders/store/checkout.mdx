@@ -1,75 +1,39 @@
 ---
 title: "Store checkout"
-description: "Place a merch order on Time2Bike."
+description: "Choose pickup or shipping and check your order total."
 icon: "credit-card"
 ---
 
 When you're ready to buy, open your **Cart** from the store.
 
-<Frame caption="Check the pickup choice, discount and total before payment. Demo data.">
-  <img src="/images/riders/merch-checkout.png" alt="Store cart with a race shirt, pickup selected, a demo discount, and the total" />
+<Frame>
+  <img src="/images/riders/merch-checkout.webp" alt="Store cart with a race shirt, pickup selected, a demo discount, and the total" />
 </Frame>
 
+## Choose how to get your order
 
-## What you'll enter
+Enter your email for the receipt. Your name is optional.
 
-- **Email** — for the receipt and pickup info. Pre-filled if you're
-  signed in.
-- **Name** — name on the order, for pickup.
-- **Fulfillment**:
-  - **Pickup** — collect at the event the organizer designated.
-  - **Ship** — enter a shipping address. Only available when **every**
-    item in your cart has shipping enabled by the organizer. Mixed
-    carts (a shippable hat with a pickup-only race shirt) force pickup
-    for the whole order.
-- **Shipping address** — line 1, optional line 2, city, optional
-  state/region, postal code, country. Required when you pick **Ship**.
-- **Discount code** (optional). If the organizer gave you one, type
-  it in and click **Apply**. The cart re-validates the code whenever
-  you change quantities. Review the updated total before paying.
+- **Race-day pickup** means you'll collect the order at the event. Check the organizer's pickup instructions.
+- **Ship to me** is available when every item in the cart can ship. Enter your street address, city, postal code, and country.
 
-You don't need a Time2Bike account to buy merch, but signing in pre-fills
-your info and ties the order to your account history.
+If a shirt is pickup-only and you want a hat shipped, order the hat separately.
 
-## Totals
+## Review the total
 
-The cart shows:
+Enter a discount code and choose **Apply** if you have one. If you change the
+quantity, check the discount again. Review the subtotal, discount, service fee,
+and total before choosing **Checkout**.
 
-- **Subtotal**, the sum of all line items.
-- **Discount**, subtracted from the subtotal if a valid code is applied.
-- **Service fee**, calculated at the percentage shown in your cart after
-  any discount.
-- **Total** — what your card will be charged.
+Complete payment through Stripe if there's a balance. A fully discounted order
+doesn't require a card.
 
-If a discount brings your total to **$0.00**, you skip Stripe entirely
-and land straight on the confirmation page, with no card needed.
+<Frame>
+  <img src="/images/riders/merch-finish.webp" alt="Order confirmation with a Continue shopping button" />
+</Frame>
 
-## Checking out
-
-<Steps>
-  <Step title="Click Checkout">
-    For paid orders you're redirected to Stripe Checkout. The discount
-    appears as its own line on the Stripe page so you can see exactly
-    what's coming off.
-  </Step>
-  <Step title="Pay">
-    Stripe handles the card and any wallet payments the org has enabled.
-  </Step>
-  <Step title="Land on the confirmation page">
-    It confirms the order and empties your cart.
-
-    <Frame caption="Use the order confirmation to check that checkout finished. Demo data.">
-      <img src="/images/riders/merch-finish.png" alt="Store confirmation page with a Thank you message and Continue shopping button" />
-    </Frame>
-  </Step>
-</Steps>
-
-## Pickup vs shipping
-
-Check the product's pickup or shipping terms before ordering. The organizer
-handles fulfillment; an order confirmation does not mean an item has shipped
-or is ready for collection. Contact the organizer about delivery, pickup times,
-or a pickup order you cannot collect.
+The confirmation means the organizer received your order. Contact them about
+shipping dates, pickup hours, or an order you can't collect.
 
 ## Order history
 

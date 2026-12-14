@@ -1,61 +1,38 @@
 ---
 title: "Live Timing overview"
-description: "Time your race on a phone or laptop, with local recording for prepared offline devices."
+description: "Choose the right timing controls for your race and prepare your crew."
 icon: "stopwatch"
 ---
 
-**Live Timing** is how you time a race on Time2Bike. It runs in a normal web
-browser. You can record manually without dedicated timing hardware. Set up your races,
-bibs, and timing options, then test the devices before race day.
+Open **Live Timing** in the event on a phone or laptop. You can record crossings
+by hand in the browser. Before race day, assign bibs and try a start and finish
+on each device you'll use.
 
-<Frame caption="Two items need review in this organizer view. Your role determines which tools appear. Demo data.">
-  <img src="/images/timing/operator-anatomy.png" alt="Timing workspace tabs, including Starts, Review, Devices, Results and Sharing" />
+<Frame caption="The Open race is running. All five riders are still on course.">
+  <img src="/images/timing/operator-anatomy.webp" alt="Timing screen with a running clock, bib entry, and a Record button beside each rider" />
 </Frame>
 
 See [How results get on the page](/timing/finishing/results-pipeline) to compare timing, imports and manual entry.
 
-## There's nothing to create
+## Prepare the timer
 
-Open your event and click the **Live Timing** tab. That tab *is* the timer.
-
-- Your event has **one timer**, made for you the first time you open the tab.
-- It covers **every race in the event** automatically.
-- Add a race later and the timer picks it up on its own.
-
-The only thing you have to do first is [create your races](/organizers/races/races-list)
-and [assign bib numbers](/organizers/events/bibs). If you have no races yet,
-the tab tells you so.
-
-<Note>
-  You don't pick a timing "mode" either. Each race gets the right screen based
-  on the format you already chose when you created it: mass start, time trial,
-  downhill, dual slalom. Switch races at the top of the screen and the controls
-  change with it. See [Race formats](/timing/formats/mass-start).
-</Note>
-
-## What you actually need
-
-<Columns cols={2}>
-  <Card title="A phone or laptop" icon="mobile">
-    A device and browser you have tested with your timing setup.
-  </Card>
-  <Card title="Bib numbers on your riders" icon="hashtag">
-    Bib numbers are the only rider identity Time2Bike uses. Assign them under
-    **Race day → Bibs & plates**.
-  </Card>
-</Columns>
+[Create your races](/organizers/races/races-list) and [assign bib numbers](/organizers/events/bibs).
+Open **Live Timing** to load the event’s timer. Select a race at the top to
+see the controls for its format. A mass start uses one clock for the field,
+while dual slalom has separate lane controls.
 
 A connection is needed to load current event data and share records between
 devices. Prepare and test offline recording before relying on it.
 
-## How it works, in one paragraph
+## Time a mass start
 
-Open the Live Timing tab and press **Start** when the race begins. As riders
-cross the line you type their bib number and press Enter, or tap their name in
-the rider list. Each entry is timestamped when the device processes the recording action. When the race is over you press **Stop**, fix anything that looks wrong,
-then finalize in **Results** and publish from **Sharing**, and the results appear on your event page.
+Select the race and choose **Start race** at the gun. When a rider crosses,
+type the bib and press **Enter** or choose **Record** beside the rider.
+Choose **Stop race** when the field finishes. Resolve missing times in
+**Review**, check every device for unsent records, then lock timing in
+**Results**. Use **Sharing** to publish.
 
-## The things that matter on race day
+## Race-day questions
 
 <AccordionGroup>
   <Accordion title="Prepared devices can record offline" icon="wifi">
@@ -87,7 +64,7 @@ then finalize in **Results** and publish from **Sharing**, and the results appea
     → [Volunteer links](/timing/crew/tokens-and-qr)
   </Accordion>
   <Accordion title="Correct recordings and use UNDO for recent actions" icon="rotate-left">
-    **UNDO** reverses supported recent actions, subject to your role. Result
+    **Undo** reverses supported recent actions, subject to your role. Result
     controls also let you correct times and statuses using your backup records.
     Resetting timing or losing unsynced device data is different from correcting
     a result and can remove records.

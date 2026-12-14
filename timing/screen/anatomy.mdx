@@ -1,26 +1,23 @@
 ---
 title: "A tour of the screen"
-description: "Every part of the timing screen, top to bottom, and what it does."
+description: "Find race controls, recording tools, and rider details."
 icon: "table-columns"
 ---
 
-Open your event and click **Live Timing**. This is what you're looking at.
+Open **Live Timing** in your event. On the **Timing** tab, the race clock and bib field sit above the rider table.
 
-<Frame caption="Two items need review in this organizer view. Your role determines which tools appear. Demo data.">
-  <img src="/images/timing/operator-anatomy.png" alt="Timing workspace tabs, including Starts, Review, Devices, Results and Sharing" />
+<Frame caption="The Open race is running. All five riders are still on course.">
+  <img src="/images/timing/operator-anatomy.webp" alt="Timing screen with a running clock, bib entry, and a Record button beside each rider" />
 </Frame>
-
-
-The Timing tab puts the race clock and bib entry directly above the rider table.
 
 ## Race and device context
 
-Choose a race at the top to open its timing controls. If several fields use
+Choose a race at the top. With more than four races, use **Change race** or **Choose race…** and search by name. If several fields use
 one finish line, choose **Shared chute** and select the races under **At this chute**.
 Use **Time one race…** to return to an individual field. This tab remembers your choice after a reload.
 
 The top bar also shows clock status and uploads from this
-device. Select **Synced**, **Offline**, or the queued count to inspect uploads.
+device. Select **Synced**, **Offline**, or a queued or refused count to inspect uploads.
 **Help** opens operator guidance.
 
 ## Workspace tools
@@ -46,8 +43,8 @@ screens keep larger touch targets.
 
 ## Race controls
 
-<Frame caption="In Starts, check the race name before pressing Start or Stop. Demo data.">
-  <img src="/images/timing/race-board.png" alt="Race starts with three running clocks and a Start button for Masters" />
+<Frame caption="In Starts, check the race name before pressing Start or Stop.">
+  <img src="/images/timing/race-board.webp" alt="Race starts with three running clocks and a Start button for Masters" />
 </Frame>
 
 For standard races, the race bar shows the active race's clock, start mode,
@@ -63,8 +60,8 @@ Interval and dual-slalom starts happen through their rider and lane controls.
 
 ## Capture
 
-<Frame caption="Check the bib and action before recording a crossing. Demo data.">
-  <img src="/images/timing/record-finish.png" alt="Bib 142 ready to record beside Capture without bib" />
+<Frame>
+  <img src="/images/timing/record-finish.webp" alt="Bib 142 ready to record beside Capture without bib" />
 </Frame>
 
 Type a bib and press **Enter**. The selected recording point determines
@@ -79,8 +76,8 @@ result. Entering a correction does not replace the original capture in the log.
 
 ## The rider table
 
-<Frame caption="Here the Race column separates riders who share one finish line. Demo data.">
-  <img src="/images/timing/combined-finish.png" alt="Shared finish table showing both races with bibs, times and status" />
+<Frame caption="Here the Race column separates riders who share one finish line.">
+  <img src="/images/timing/combined-finish.webp" alt="Shared finish table showing both races with bibs, times and status" />
 </Frame>
 
 On a standard race, search by bib, name, or team. Filters show riders on course,
@@ -102,17 +99,15 @@ from the retained timing-action log available in **Timing settings → Timing lo
 
 Select a race name in the shared-chute table to filter the rows. It also has an optional **Split / lap times** control. Interval and dual-slalom formats retain their run and lane views.
 
-
-
 → [Corrections](/timing/screen/corrections)
 
-## Timer setup
+## Timing settings
 
 Open **Timing settings** in the navigation. The
 panel holds the timer settings in three sections.
 
-<Frame caption="Check the timing method for this race before recording the first crossing. Demo data.">
-  <img src="/images/timing/timer-setup.png" alt="Timer setup with How I am timing selected" />
+<Frame>
+  <img src="/images/timing/timer-setup.webp" alt="Timing settings with How I am timing selected" />
 </Frame>
 
 | Section | What's in it |
@@ -123,27 +118,17 @@ panel holds the timer settings in three sections.
 
 ### Setting up several races at once
 
-Five criterium categories usually want identical settings, and doing them one at
-a time is how the fourth ends up different. Tick as many races as you like, or
-**All races**, and set them together.
+Select the races you want to update, or choose **All races**. A field marked
+**mixed** has different values across the selected races. Leave it alone to
+preserve those differences.
 
-Review these details before saving:
+For example, to change the lap count for five categories, select all five and
+edit only the lap count. Check the fields marked **will change** and the number
+on **Save to 5 races**. If you switch races before saving, your changes apply to
+the new selection.
 
-- **Only what you change gets written.** Anything you don't touch is left exactly
-  as it is on each race. Selecting five races and editing the lap count won't
-  flatten their timing points.
-- **Where the selected races disagree, the field shows `mixed`** and stays that
-  way until you set it. Nothing picks a value on your behalf.
-
-Fields you have changed are badged **will change**, so you can see what's about to
-be written before you press save. The button names its target: *Save to 5 races*.
-
-Changing the selection mid-edit keeps your pending changes and applies them to
-whatever is selected when you save. Untouched fields re-read from the new
-selection.
-
-There's also **…and the default for any race added later**, which writes the same
-settings to the fallback new races inherit.
+Select **…and the default for any race added later** to use these settings for
+future races too.
 
 RFID and laser controls live under **Devices**. Use them on the computer
 connected to the timing hardware.
@@ -157,6 +142,8 @@ connected to the timing hardware.
 | Page | What you can do |
 |---|---|
 | **Check-in** | Search the event roster by name, bib, or team. See which races a rider has entered, mark attendance, or use **Walk-up Registration** for a new entry. |
+| **Participants** | Check entries for the event. |
+| **Bibs** | Assign numbers and match riders to entries. |
 | **Teams** | View relay lineups, edit membership and assign legs for a relay race. |
 | **Riders** | Inspect red and blue lane runs for the selected dual-slalom field. |
 | **Sharing** | Share live results, copy the spectator link, publish results, and manage operator tokens. |

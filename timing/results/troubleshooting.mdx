@@ -10,17 +10,23 @@ icon: "wrench"
   fails, switch to your backup timing method and tell the race director.
 </Note>
 
-<Frame caption="This device has no pending uploads. Demo data.">
-  <img src="/images/timing/sync-ready.png" alt="Synced timing header" />
+<Frame caption="This device has no pending uploads.">
+  <img src="/images/timing/sync-ready.webp" alt="Synced timing header" />
 </Frame>
 
-<Frame caption="A queued action still needs to upload from this device. Demo data.">
-  <img src="/images/timing/sync-queued.png" alt="One action waiting to upload" />
+<Frame caption="A queued action still needs to upload from this device.">
+  <img src="/images/timing/sync-queued.webp" alt="One action waiting to upload" />
 </Frame>
 
-<Frame caption="Keep the device open and reconnect so the pending finish can upload. Demo data.">
-  <img src="/images/timing/sync-offline.png" alt="Offline with one action waiting to upload" />
+<Frame caption="Keep the device open and reconnect so the pending finish can upload.">
+  <img src="/images/timing/sync-offline.webp" alt="Offline with one action waiting to upload" />
 </Frame>
+
+## The timer shows refused actions
+
+Open **Sync status** and read the reason. A refused action stays on this device
+until you address it. [Export a backup and review the action](/timing/hardware/offline-and-sync#when-a-record-wont-upload)
+before retrying or discarding it.
 
 ## A volunteer's device says "session not found"
 
@@ -30,11 +36,10 @@ that they upload with valid access before putting it away.
 
 ## Nobody pressed Start
 
-Keep recording finishes and they will show as **awaiting start**. Use **Set the
-start time** under the start buttons and enter the actual gun time from your
+Keep recording finishes and they will show as **awaiting start**. Use **Set start time** and enter the actual gun time from your
 backup record. Review the recalculated elapsed times.
 
-Pressing **START RACE** now stamps the current time. If riders already finished,
+Pressing **Start race** now stamps the current time. If riders already finished,
 it does not reconstruct their earlier start.
 
 For a wave nobody released, use the wave board’s clock control. See
@@ -44,7 +49,7 @@ For a wave nobody released, use the wave board’s clock control. See
 
 Select the correct race for new recordings. Preserve the original crossing times
 before correcting the misplaced entries. Reassignment, where available, keeps
-the crossing time; simply deleting and re-recording stamps a new action time.
+the crossing time; deleting and re-recording stamps a new action time.
 Use a verified elapsed time when making a manual correction.
 
 ## Two devices recorded the same rider

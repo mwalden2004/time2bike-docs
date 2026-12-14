@@ -1,51 +1,27 @@
 ---
 title: "Recurring events"
-description: "A shared web address and results archive, and a page that points riders at the next date."
+description: "Reuse one link for the next date and keep earlier results available."
 icon: "repeat"
 ---
 
-Most events come back. The same weekend next year, the first Tuesday of every
-month, every Wednesday evening through the summer. Time2Bike can treat those
-runnings as one **recurring event**, which changes three things:
+Use a **recurring event** for a ride or race that repeats, such as a Wednesday
+night crit. Each date is an **occurrence** with its own entries and results.
+The shared address stays the same, so you can reuse the link on flyers.
+Riders can find previous results and the next date there.
 
-- **One address links the runnings.** Use `time2.bike/events/spring-classic`
-  for the recurring event, with links to its occurrences. Keep that address
-  unchanged if you want to reuse it on flyers and websites.
-- **A finished race stops being a dead end.** Someone landing on last season's
-  page in February gets the next date, or the chance to be told when there is
-  one, instead of "this event has ended".
-- **Results collect in one place.** Every running's results, on one page,
-  under the race's own address.
-
-<Warning>
-  **Create the event first.** A recurring event is always built from one that
-  already exists — there is no "new recurring event" button, and there isn't
-  meant to be.
-
-  So: make your event and run it (or at least set it up), then open it and
-  choose **Schedule the next one**. That is the moment the recurring event comes
-  into being, with your existing event as its first running.
-
-  → [Create an event](/organizers/events/create-event)
-</Warning>
-
-<Note>
-  Nothing about creating an ordinary event changes, and most events never become
-  recurring. You are never asked about any of this up front.
-</Note>
+For a championship with standings across several events, [create a series](/organizers/series/create-series).
 
 ## Scheduling the next one
 
-Open a race that has already run (or is about to) and go to **Settings → Does
-this race happen again? → Schedule the next one**.
+[Create your first event](/organizers/events/create-event) if you haven't already.
+Open it and choose **Event details → Does this race happen again? → Schedule the next one**.
 
-<Frame caption="Choose the next date before scheduling another occurrence. Demo data.">
-  <img src="/images/events/recurring-settings.png" alt="Does this race happen again settings panel" />
+<Frame>
+  <img src="/images/events/recurring-settings.webp" alt="Does this race happen again settings panel" />
 </Frame>
 
-You get a date, already filled in from the schedule you set — the third Saturday
-in May, the first Tuesday of the month — and two lists. If you haven't set one,
-the date is blank and you pick it.
+Confirm the suggested date or pick one if you haven't set a schedule.
+Time2Bike creates a linked draft. Check what carries over before you publish.
 
 | Carries over | Starts empty |
 |---|---|
@@ -56,14 +32,9 @@ the date is blank and you pick it.
 | Course, distance and format settings | Discount code usage |
 | Sponsor policy and event pages | Publication status — the new one is a draft |
 
-The new running is created as a **draft**, linked to the previous one. Nothing
-is public until you publish it as usual.
-
 <Warning>
-  Registration open and close dates are deliberately **not** copied. They are
-  fixed dates, so a copy would either have a window that already closed or —
-  worse — one that is already open, taking real entries for a race you are
-  still building. Set them on the new running.
+  Set registration dates on the new draft. Time2Bike leaves the previous
+  occurrence's opening and closing dates behind.
 </Warning>
 
 ## The race's own page
@@ -96,11 +67,8 @@ shows publicly, and ending it.
 
 ## Saying when it runs
 
-Time2Bike does **not** guess your schedule. You state it, and the page repeats
-exactly what you said.
-
-Under **Settings → When does it run?**, build it from how often, which days and
-which week of the month:
+Choose **Settings → When does it run?** and set the frequency and day.
+For monthly events, you can choose a day of the month or a weekday.
 
 | You set | Your page says |
 |---|---|
@@ -109,20 +77,9 @@ which week of the month:
 | Weekly · Wednesday | Every Wednesday |
 | Monthly · the 15th | The 15th of every month |
 
-The builder shows the exact sentence as you go, so you never have to publish
-something to see how it reads.
-
-If your schedule doesn't fit any of that — "Memorial Day weekend", "the Saturday
-before Thanksgiving", "whenever the snow clears" — type it into **Or say it in
-your own words**, and that's what appears instead.
-
-<Note>
-  Leave the schedule off entirely and the page simply shows the last date the
-  race was held. That's a fact, and it's better than a guess. Earlier versions of
-  this worked the pattern out from your dates and published it — a race with one
-  running announced it was "usually held in August". That's gone; nothing is
-  inferred any more.
-</Note>
+Check the preview as you edit. For dates like Memorial Day weekend, use
+**Or say it in your own words**. If you leave the schedule blank, the public
+page shows the last date you held the event.
 
 ## Adding a running you already made
 
@@ -256,8 +213,8 @@ pace with earlier runnings.
 **Returning against new** counts riders linked to an *earlier* running. Use it
 alongside entry totals and other information when planning future events.
 
-<Frame caption="Compare the registration curves for different occurrences. Demo data.">
-  <img src="/images/events/recurring-comparison.png" alt="Entry curves comparing three demo event occurrences" />
+<Frame>
+  <img src="/images/events/recurring-comparison.webp" alt="Entry curves comparing three demo event occurrences" />
 </Frame>
 
 The first running has no returning figure at all — nothing preceded it, so a
@@ -283,40 +240,24 @@ the checkout step.
   everybody as soon as the early window starts.
 </Warning>
 
-## Sponsors that belong to the race
+## Sponsors across occurrences
 
-A bike shop that has backed your race for nine years belongs to the *race*, not
-to any one year of it. Set a sponsor's scope to the recurring event and it
-is included on linked runnings, including new ones. Review sponsor displays
-when preparing each occurrence.
+Set the sponsor's scope to the recurring event to include it on linked dates,
+including new ones. Check the sponsor list before publishing each occurrence.
 
-## Being reminded
+## Reminders
 
-When the schedule you set says the next one is about due and nothing is on the
-calendar, it appears under **Due for the next one** on the Recurring events page,
-along with how many riders are waiting to hear.
+Open **Events → Recurring events** and look under **Due for the next one**.
+You'll see events due for another date and how many riders are waiting for news.
+The reminder doesn't create a draft.
 
-The lead time follows the schedule: a few weeks for a weekly series, a few months
-for an annual race. A race with no schedule set only shows up here once it has
-been silent for over a year. Nothing is ever created for you — a draft you didn't ask for
-is just something else to delete.
+## Transfer a recurring event
 
-## Handing one on
+When another organization takes over, it receives the name, web address,
+results archive, and list of riders waiting for news. The original organization
+keeps its past events, entries, and payouts.
 
-Races change hands. Transfer the recurring event to another organization and the
-name, the web address, the results archive and the riders waiting to hear all go
-with it.
+## Clone or schedule another date?
 
-Past runnings **stay with the organization that ran them** — those were their
-events, their entries and their payouts, and none of that moves. What the new
-owner gets is the race's identity and its history, which is the part that would
-otherwise be lost.
-
-## Cloning vs scheduling the next one
-
-Both make a draft copy. The difference is the link:
-
-- **Schedule the next one** — this race, happening again. The runnings are tied
-  together, share an address, and build a shared results history.
-- **Clone event** — a *different* race that starts from the same setup. No
-  connection between the two.
+Choose **Schedule the next one** to keep the same public link and results
+history. Use **Clone event** to copy the setup for an unrelated event.

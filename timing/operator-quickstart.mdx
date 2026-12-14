@@ -1,27 +1,23 @@
 ---
 title: "Operator quickstart"
-description: "The one-page field guide. Keep it open on the device you're timing with."
+description: "Open the timer, record crossings, and check uploads before handing back your device."
 icon: "stopwatch"
 ---
 
-Use this field guide alongside the race director's briefing and your backup
-timing plan.
+Before the first start, agree with the race director on who records each crossing
+and how you'll keep a backup.
 
-## 1. Get on the timing screen
+## 1. Open the timer
 
-**If the race director sent you a QR code or a link**, scan or open it on the
-device you'll be timing with. You'll see a card confirming what you're joining,
-then tap **Continue**. That's it. No password, no account.
+Scan your operator QR code or open the link on the device you'll use. Check the
+event and device name, then choose **Continue to Live Timing**. Keep the link
+private and check when it expires. Continuing replaces your current Time2Bike sign-in in that browser.
 
-The browser stores the timing link locally. Keep a copy available in case
-browser data is cleared, and check its expiry before the race.
-
-<Frame caption="Confirm the event and device label before continuing to Live Timing. Demo data.">
-  <img src="/images/timing/join-op.png" alt="Join Live Timing screen with event and device details" />
+<Frame>
+  <img src="/images/timing/join-op.webp" alt="Join Live Timing screen with event and device details" />
 </Frame>
 
-**If you have a Time2Bike login**, open the event and click the **Live Timing**
-tab. That tab *is* the timer.
+If you're on the organizer's crew and have access through your account, open the event and select **Live Timing**.
 
 ## 2. Check two things before the gun
 
@@ -36,57 +32,41 @@ tab. That tab *is* the timer.
   </Card>
 </Columns>
 
-<Frame caption="Here the device records a split. Choose the finish point if you are at the finish line. Demo data.">
-  <img src="/images/timing/recording-point.png" alt="Halfway selected as the recording point above the bib field" />
+<Frame caption="Here the device records a split. Choose the finish point if you are at the finish line.">
+  <img src="/images/timing/recording-point.webp" alt="Halfway selected as the recording point above the bib field" />
 </Frame>
 
 ## 3. Start the clock
 
-Press the big **START RACE** button when the race begins. The small text under it
-tells you what that does to the field.
+For a mass start, choose **Start race** at the gun. If you missed the start,
+keep recording finishes. Use **Set start time** to enter the original time from
+your backup. If you started the clock late, choose **Correct start**.
 
-Missed it? Record finishes anyway and they'll say "awaiting start". Then press
-**Set the start time** under the button and type when the race actually went;
-recorded finishes are recalculated from that start. Check the updated results.
+For [interval starts](/timing/formats/interval-starts), start each rider separately.
+In [dual slalom](/timing/formats/dual-slalom), start each pair together.
 
-Some races don't have this button. Interval starts release riders one at a time,
-and dual slalom starts per pair.
+## 4. Record a crossing
 
-## 4. Record
+Type the bib in **Bib # or name** and press **Enter**, or choose **Record** on
+the rider's row. Selecting the name opens the rider's details.
 
-Whichever is fastest in the moment:
+If you can't read the bib, use **Capture without bib** where available.
+Note the rider's kit or another detail so you can match the crossing later.
 
-| Way | How |
-|---|---|
-| **Type the bib** | Into the big box, press **Enter**. Fastest by a mile |
-| **Tap a match chip** | Partial numbers surface matching riders — tap instead of finishing |
-| **Tap a name** | The **Registered riders** list. For unreadable or muddy bibs |
-| **Use the digit pad** | On-screen numbers, for gloves and rain |
-
-<Frame caption="Check the bib before you record the finish. Demo data.">
-  <img src="/images/timing/record-finish.png" alt="Bib 142 entered beside Record finish and Capture without bib" />
+<Frame>
+  <img src="/images/timing/record-finish.webp" alt="Bib 142 entered beside Record finish and Capture without bib" />
 </Frame>
 
-**Two-lane racing?** Your screen is one giant **FINISH** button for your lane.
-Press it when your rider crosses. That's the whole job.
-→ [Dual slalom](/timing/formats/dual-slalom)
+## 5. Fix a mistake
 
-## 5. Fix mistakes
+Check which action **Undo** lists before using it. You'll lose the list of recent
+actions if you reload the page.
 
-**Just made a mistake? Check UNDO.** It is next to the number box and identifies
-the recent action it can reverse. Availability depends on the action and your
-role; the recent-action list does not survive a reload.
+For an older entry, select the rider's name. Check the race and bib, then
+[correct the time or status](/timing/screen/corrections) if your role allows it.
 
-For anything older, tap the rider's row:
-
-| Option | What it does |
-|---|---|
-| **Set manual time** | Type in a time you took by hand |
-| **DNF / DNS / DSQ** | Didn't finish / didn't start / disqualified |
-| **Delete time** | Removes a wrong entry from the results |
-
-<Frame caption="Check the rider and race on the selected row before correcting a result. Demo data.">
-  <img src="/images/timing/result-actions.png" alt="Selected rider and result correction controls" />
+<Frame>
+  <img src="/images/timing/result-actions.webp" alt="Selected rider and result correction controls" />
 </Frame>
 
 Check the corrected result against your backup timing record. Avoid **Reset
@@ -108,8 +88,8 @@ Check upload status in the top bar on each device.
 
 <Warning>
   Queued actions may exist only on this device until the server accepts them.
-  **Don't put the device away, hand it off, or let it die** until it goes green.
-  Walk it somewhere with signal if you have to.
+Keep the timer open and the device powered until it shows **Synced**. If you see **refused**, check the reason in **Sync status**.
+
 </Warning>
 
 ## 7. Someone turns up on the day
@@ -122,29 +102,10 @@ procedure before allowing an entry.
 
 ## 8. When the race ends
 
-1. Press **STOP** on the race.
-2. Look down the finish list. Sort out anything flagged while riders are still
-   around.
-3. Mark anyone who didn't start as **DNS**.
-4. Hand the device back, or if you have the access, **Finalize**, then
-   **Sharing → Publish results…**.
-
-## Cheat sheet
-
-| What | Where |
-|---|---|
-| Which race am I recording into | Tab strip across the top |
-| Where am I standing | Recording-point buttons above the number box |
-| Record someone | Big number box → Enter |
-| Undo what I just did | **UNDO**, next to the number box |
-| Riders without a recorded finish | "On course" list; verify with the race crew |
-| Tap someone in instead of typing | "Registered riders" list |
-| Fix an older entry | Tap that rider's row |
-| Have my entries uploaded? | Coloured dot, top right |
-| Add a day-of rider | Check-in → Walk-up Registration; connection required |
-| Lock the results | **Results → Review and lock timing…** |
-| Put results on the website | **Sharing → Publish results…** after finalizing |
-| Full built-in reference | **Help**, top right |
+1. Choose **Stop race** for the field that finished.
+2. Open **Review**. Match any unassigned crossings and check missing finishes with the race crew.
+3. Check each device for queued or refused actions. Keep the timer open until uploads finish.
+4. Tell the race director when your results are ready. If you're responsible for publication, use **Results → Review and lock timing…**, then **Sharing → Publish results…**. See [Finalize and publish](/timing/results/finalize-and-publish).
 
 ## If something looks wrong
 

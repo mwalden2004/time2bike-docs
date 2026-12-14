@@ -1,6 +1,6 @@
 ---
 title: "Test entries"
-description: "Walk your own entry flow on a draft event, then clear the fake riders before you publish."
+description: "Try registration on a draft event and clear the test entries before publishing."
 icon: "flask"
 ---
 
@@ -9,8 +9,8 @@ what a rider sees: the real prices, the real waivers, the real confirmation
 email. Entries placed while the event is a **draft** are **test entries**: they
 take no money and are flagged so you can delete them in one action later.
 
-<Frame caption="Review the test entries before you request publication. Demo data.">
-  <img src="/images/events/test-registration.png" alt="Registration setup with two test entries and links to preview, test and publish" />
+<Frame>
+  <img src="/images/events/test-registration.webp" alt="Registration setup with two test entries and links to preview, test and publish" />
 </Frame>
 
 ## Try the entry flow
@@ -61,7 +61,7 @@ what's there first and shows you the numbers before anything is deleted.
 
 | Scope | What it removes | Who can run it |
 |---|---|---|
-| **Test entries only** | Entries marked as tests, with their associated records. | Admin or manager |
+| **Test entries only** | Entries marked as tests, with their associated records. | **Manage registrations** permission |
 | **Everything** | Every entry on the event, imports and paid entries included. | Organization owner |
 
 **Everything** asks you to type the event's name back before it will run.
@@ -73,10 +73,9 @@ what's there first and shows you the numbers before anything is deleted.
   [Editing and refunds](/organizers/registrations/editing-and-refunds).
 </Warning>
 
-## What gets cleared alongside
+## Related records
 
-A registration doesn't sit on its own, so clearing one also removes what was
-created with it:
+Clearing an entry also removes the records below.
 
 - Waiver signatures and guardian consents
 - Discount redemptions. Each affected code's usage count is recounted, so a

@@ -2,11 +2,11 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Time2Bike",
-  "description": "The race-day platform for bike racing.",
+  "description": "Time2Bike guides for riders, teams, event organizers, and timing crews.",
   "colors": {
     "primary": "#2563EB",
     "light": "#3B82F6",
-    "dark": "#1D4ED8"
+    "dark": "#2054DB"
   },
   "favicon": "/favicon.svg",
   "navigation": {

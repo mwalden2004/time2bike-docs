@@ -1,71 +1,74 @@
 ---
 title: "Bibs"
-description: "Assign plate numbers to registrants."
+description: "Assign numbers to riders and check for conflicts."
 icon: "hashtag"
 ---
 
-**Race day → Bibs & plates** is the bib (plate) manager. Each row is a registration; the **Bib number** column is the plate assigned to that rider for that race.
+Open **Race day → Bibs & plates**. Each row shows one race entry.
+A bib identifies a rider at this event. A series plate stays with the rider
+for the season. Check which number the race uses before handing out bibs.
 
-<Frame caption="Check the race and rider before assigning a number. Demo data.">
-  <img src="/images/orgs/bibs.png" alt="Bib assignment table with race filters and rider rows" />
+<Frame>
+  <img src="/images/orgs/bibs.webp" alt="Bib Assignments with two of four entries assigned and a bib source selector for each race" />
 </Frame>
 
 ## Bib source per race
 
-Each race has a **bib source** that controls where the rider's plate comes from on race day:
+Under **Bib source per race**, choose how each race gets its numbers.
 
-- **Manual only** — use the plate assigned in this event (race or event scope).
-- **Series only** — use the plate from the series the race belongs to (see [Series plates](/organizers/series/series-plates)).
-- **Manual, fall back to series** — prefer the race/event plate; if none, use the series plate.
-
-Change the source from the **Race source** dropdown above each race's rows.
+| Option | Number used on race day |
+|---|---|
+| **Manual only** | The number assigned at this event |
+| **Series only** | The rider's [series plate](/organizers/series/series-plates), even if someone assigned an event bib |
+| **Manual, fall back to series** | The event bib if assigned, otherwise the series plate |
 
 ## Auto-assign
 
-Click **Auto-assign**. You choose:
+Select **Auto Assign** to fill missing numbers. Under **Bib scope**, choose
+how many numbers a rider needs.
 
-- **Start number** — first plate to hand out (default `1`).
-- **Race scope** — apply to a specific race, or to all races in the event.
-- **One plate per rider**, used across every race they've entered — or **a separate plate per race entry**. One per rider is what most events want.
-- **Sequential** (1, 2, 3…) or **random** numbering.
+- **Same bib across all races** gives a rider one number for the whole event.
+- **Different bib per group** lets a rider keep the same number within a group.
+- **Different bib per race** gives each entry its own number.
 
-The action only fills empty slots; existing assignments are preserved. Run it again after late registrations to top up.
+<Frame>
+  <img src="/images/events/auto-assign.webp" alt="Auto Assign Bib Numbers with Same bib across all races and Sequential selected" />
+</Frame>
 
-## Manual assign
+Choose one race or leave **All Races** selected. Enter **Start Number**, pick
+**Sequential** or **Random**, and select **Assign Numbers**.
 
-Click a row's plate cell to type a number in by hand. You'll also choose whether that number belongs to the rider for the whole event or just for that one race.
+## Assign or change one bib
+
+Find the rider and select **Assign** or **Change**. Enter the **Plate Number**.
+Choose **Whole event**, **This group** if available, or **Just this race**.
+Select **Assign Bib**.
+
+<Frame>
+  <img src="/images/events/assign-bib.webp" alt="Assign Bib Number dialog for a rider in Open with three scope options" />
+</Frame>
+
+If a rider enters more than once, check their other entries before you change
+a number for the whole event.
 
 ## Handing out plates on the day
 
-If you own the plates and hand them out at a desk on race morning, use
-**Assign & print** instead of this table. It works from the number you're
-holding rather than from the roster, and prints the label for the back of the
-plate as you go. See [Plate labels](/organizers/events/plate-labels).
-
-A rider entered as a walk-up at the [check-in desk](/organizers/events/check-in)
-gets a number handed over in the same breath, and the desk suggests one: the
-plate they already resolve to — a season plate they carry all year, or one
-assigned earlier at this event — or the next free number if they have none.
-Handing a returning rider a second number instead is how one rider ends up with
-two numbers across a season's results.
+Use **Assign & print labels** when you have a stack of numbered plates at
+check-in. See [Plate labels](/organizers/events/plate-labels).
+For walk-ups, check the suggested number before giving a returning rider
+another plate.
 
 ## Export
 
-**Download CSV** exports the current bib list with participant name, race, category, and plate.
+Use **Export CSV** to download the assignment list. You can fill in the
+**Plate** column and use **Import CSV** to bring the numbers back.
 
 ## Plate requests
 
-Riders who paid the **replacement plate fee** during registration appear here as **plate requests** — yellow rows flagged **Needs new plate**. Filter the page with **Plate request: has request** to see only those rows.
+Filter by **Needs new plate** to find riders waiting for a replacement.
+See [Plate requests](/organizers/events/plate-requests) for assignments and accidental requests.
 
-Click the row to assign a new number; the request transitions to **New plate assigned** and the new plate propagates to the series if the race is series-scoped. See [New-plate requests](/organizers/events/plate-requests) for the full workflow, including refunds.
+## Timing with a chip reader
 
-## Bibs are the only rider identity
-
-Time2Bike identifies riders by bib number and nothing else. There's no chip
-database to maintain, no transponder list to import, and nothing to reconcile
-before the race.
-
-If you time with an RFID pad, it works the same way: your reader tells Time2Bike
-a bib number, and Time2Bike looks it up here. Pairing a chip to a rider happens
-in your reader's own software, not in Time2Bike. See
-[Timing with an RFID pad](/timing/hardware/rfid).
+Pair each chip with the rider’s bib in your reader software. Time2Bike matches
+the bib in the reader’s file to the start list. See [Timing with an RFID pad](/timing/hardware/rfid).

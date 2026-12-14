@@ -1,43 +1,44 @@
 ---
 title: "New-plate requests"
-description: "Process riders who paid the replacement-plate fee at registration."
+description: "Find new plate requests and correct an accidental order."
 icon: "inbox"
 ---
 
-When a series allows plate re-use, riders who need a **new** plate pay a configurable replacement fee at registration. Each such registration shows up as a **plate request** on the **Bibs** page.
+Open **Race day → Bibs & plates**. Filter by **Has new-plate request** to see
+all requests, or **Needs new plate** for riders still waiting for a number.
+A request can be free, so check the fee on the row before discussing a refund.
 
-## Where requests appear
-
-Open **Race day → Bibs & plates**. Rows with a pending request are flagged with a **Needs new plate** pill and a yellow background. Filter the page to **Plate request: has request** to see only those rows.
-
-<Frame caption="Use the request status to distinguish riders who still need a plate. Demo data.">
-  <img src="/images/events/plate-requests.png" alt="Bibs and plates filtered to riders requesting a new plate" />
+<Frame>
+  <img src="/images/events/plate-requests.webp" alt="Two requests with different actions. Taylor needs a plate and Alex has an accidental request eligible for a refund." />
 </Frame>
-
-## Request statuses
-
-| Status | Meaning |
-|---|---|
-| **Needs new plate** (`requested`) | Rider paid the fee. You haven't assigned a number yet. |
-| **Pending assignment** | You've started working on it but haven't committed a number. |
-| **New plate assigned** | You've assigned a number. Check-in and eligibility checks are separate. |
-| **Cancelled (accidental)** | Rider toggled the request off, e.g. an org admin reversed it. No refund. |
-| **Refunded** | You issued a refund for the replacement fee. |
 
 ## Assign a new plate
 
-Click the row, enter the plate number, and save. Time2Bike then:
+1. Match the rider to the race. Choose **Mark Pending** if you need to set the request aside. It will appear under **Plate pending**.
+2. Select **Assign** or **Change**, enter the number, check the scope, and choose **Assign Bib**.
+3. Look for **New plate assigned**. Check the rider's [series plate](/organizers/series/series-plates) before handing over the replacement.
 
-1. Sets the request status to **assigned**.
-2. Writes a history entry on the assignment.
-3. Updates their **series** plate to match, if this race takes its numbers from the series.
+Use **Revert to Pending** if you need to reassign a plate.
+
+## Correct an accidental request
+
+Choose **Mark Accidental** only if the rider requested a plate by mistake.
+That changes the status to **Cancelled (accidental)**. It doesn't issue a refund.
+If you marked the wrong request, choose **Reset to Requested** before refunding.
 
 ## Refunding a request
 
-If you can't fulfill the request (e.g. you cancelled the race, or the rider transferred out), click **Refund** on the row. The replacement-fee amount is refunded through Stripe. You can add a note that's stored on the audit log.
+For an accidental request with a refundable balance, select **Refund** beside
+the amount. Check the rider and the amount in **Refund new-plate fee**.
+Discounts or earlier refunds can reduce the amount available.
 
-Only the **replacement-fee** portion is refunded. The rest of the registration
-is untouched.
+<Frame>
+  <img src="/images/events/plate-refund.webp" alt="Refund new-plate fee dialog showing a $10 refund for Alex Lane and an optional note" />
+</Frame>
+
+Add an internal note if needed. Confirm only after checking the amount.
+The refund applies to the plate fee and cannot be undone. Look for
+**Plate refunded** on the row.
 
 ## See also
 

@@ -1,18 +1,18 @@
 ---
 title: "Race-day runbook"
-description: "For the race director: what to do the week before, the morning of, during, and after."
+description: "Prepare the crew and equipment, then review results before publication."
 icon: "clipboard-list"
 ---
 
-This is the checklist version. It assumes your event is published and people are
-registered. If you're not there yet, start with the
-[Organizer quickstart](/organizers/quickstart).
+Use this checklist after registration opens. If you’re still setting up the event, start with the [organizer quickstart](/organizers/quickstart).
+
+
 
 ## The week before
 
 <Steps>
   <Step title="Assign bib numbers">
-    **Race day → Bibs & plates → Auto-assign**. Pick a starting number and let it fill.
+    **Race day → Bibs & plates → Auto Assign**. Pick a starting number and let it fill.
 
     A bib helps the operator match a crossing to a rider. If a number is unreadable,
     use **Capture without bib** where available and identify the rider in **Review**.
@@ -28,7 +28,7 @@ registered. If you're not there yet, start with the
     device access before your test run.
   </Step>
   <Step title="Set up anything unusual about your races">
-    Only if it applies. Open **Timer setup** on the timing screen. It's one
+    Only if it applies. Open **Timing settings** on the timing screen. It's one
     panel with everything in it:
 
     | If your race… | Set |
@@ -52,16 +52,14 @@ registered. If you're not there yet, start with the
     → [Volunteer links](/timing/crew/tokens-and-qr)
   </Step>
   <Step title="Do a five-minute dry run">
-    Press **Start**, type a few bib numbers, press **Stop**. Check the times
-    look right. Then **Timing settings → Reset timing data** to clear the test.
-
-    A dry run helps identify missing bibs, wrong formats, and access problems
-    before race day. Reset only test data; export anything you need to keep.
+    Use a test session with no race records. For a mass start, choose **Start race**,
+    record a few bibs, and choose **Stop race**. Compare times on each device.
+    **Reset timing data** clears the session. Never use it to remove individual test finishes from a session that contains real results.
   </Step>
 </Steps>
 
-<Frame caption="Open is selected here. Check the race, clock and upload status on each device before the start. Demo data.">
-  <img src="/images/timing/first-open.png" alt="Timing header with Open selected, Clock checked, Synced and the Starts tab" />
+<Frame caption="Check the selected race and upload status on each device.">
+  <img src="/images/timing/sync-ready.webp" alt="Morning timer with Open selected, Clock checked and Synced" />
 </Frame>
 
 ## The night before
@@ -90,13 +88,13 @@ registered. If you're not there yet, start with the
 
     → [Recording points](/timing/screen/recording-points)
   </Step>
-  <Step title="Check the sync dot on every device">
+  <Step title="Check uploads on every device">
     Check that each device can record and upload a test action. If a device
     will operate offline, test local recording and plan how its queue will
     reach the server afterwards.
   </Step>
   <Step title="Top up bib numbers for overnight registrations">
-    Run **Auto-assign** again. It only fills empty numbers and won't touch
+    Run **Auto Assign** again. It only fills empty numbers and won't touch
     what's already assigned.
   </Step>
   <Step title="Open the check-in desk on the registration tablet">
@@ -117,21 +115,20 @@ registered. If you're not there yet, start with the
 
 | Moment | Do this |
 |---|---|
-| The gun goes off | Press **START RACE** on that race |
-| The gun went and nobody pressed it | **Set the start time** — type when it actually went |
-| A rider crosses | Type their bib, press Enter — or tap their name in the rider list |
-| You can't read a bib | Tap the rider in **Registered riders** |
-| You just made a mistake | Press **UNDO** |
-| A rider quits | Tap their row → **DNF** |
+| The gun goes off | Press **Start race** on that race |
+| The gun went and nobody pressed it | **Set start time** — type when it actually went |
+| A rider crosses | Type the bib and press **Enter**, or choose **Record** on the rider’s row |
+| You can't read a bib | Use **Capture without bib**, then match the crossing in **Review** |
+| You just made a mistake | Press **Undo** |
+| A rider quits | Select their name and verify the withdrawal before choosing **DNF** |
 | Someone turns up on the day | **Check-in → Walk-up Registration** while connected, or use [check-in](/organizers/events/check-in) |
-| Course hold | **Freeze clock**, then unfreeze |
-| The race ends | Press **STOP** on that race |
+| Course hold | Check the pause setting. **Freeze all clocks** affects every race in the session. |
+| The race ends | Choose **Stop race** |
 
 <Warning>
   **Don't switch devices mid-race unless you have to.** If a device still has
   finishes that haven't uploaded, they live on that device until it gets signal.
-  If you must swap, get the old one back onto Wi-Fi and wait for the dot to go
-  green before putting it away.
+  Reconnect the original device and wait for **Synced** before putting it away.
 </Warning>
 
 ### Want spectators to follow along?

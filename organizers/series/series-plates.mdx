@@ -4,12 +4,14 @@ description: "Assign season plate numbers for races in a series."
 icon: "hashtag"
 ---
 
-A series **plate** is a number assigned to a rider for the entire season. When a race's bib source is set to `series` or `series_then_manual`, the rider's series plate is used as their bib on race day. See [Bibs](/organizers/events/bibs) for the source modes.
+A series plate gives a rider one number for the season. Each race's [bib source](/organizers/events/bibs) determines whether the rider uses that number at the event.
+
+
 
 Manage plates from the **Plates** tab of the series.
 
-<Frame caption="Check the rider and season before assigning a plate. Demo data.">
-  <img src="/images/organizers/series-plates.png" alt="Series plate table with rider numbers, assignment status, and filters" />
+<Frame>
+  <img src="/images/organizers/series-plates.webp" alt="Series plate table with rider numbers, assignment status, and filters" />
 </Frame>
 
 ## Assign a plate
@@ -21,24 +23,22 @@ Manage plates from the **Plates** tab of the series.
 
 Each plate can be held by exactly one rider at a time, and each rider can hold exactly one plate per series.
 
-## Search & filter
-
-The search box filters the table by rider name or plate number.
-
 ## Release a plate
 
-Click the trash icon on a row to **release** that plate. The rider's `seriesPlate` is cleared; the plate becomes available for reassignment. The release is timestamped on the audit log.
+Select the trash icon on the rider's row to release the plate for reassignment.
 
 ## Use across events
 
-Once assigned, the rider's series plate flows automatically into any race set to take its numbers from the series (**Series only** or **Manual, fall back to series** on the Bibs page). Nothing further to do per event — day-of check-in, timing, and printable lists all use it.
+Choose **Series only** to use season plates for everyone in a race.
+With **Manual, fall back to series**, a bib assigned at the event takes
+precedence over the rider’s series plate.
 
 ## Filters and search
 
 The table is paginated and supports:
 
 - **Status** filter — `assigned`, `retired`, `conflict`, `reserved`, or `all`.
-- A single **search box** that matches participant name **or** plate number (server-side, honoring the series' leading-zero rule).
+- A single **search box** that matches participant name **or** plate number.
 
 ## Auto-assign missing plates
 

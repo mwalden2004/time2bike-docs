@@ -1,22 +1,23 @@
 ---
 title: "Event imports"
-description: "Import registrations and results into a single event."
+description: "Match registration or results columns to an event and review errors before importing."
 icon: "file-import"
 ---
 
-**Registration → Import data** is the event-scoped version of [Bulk imports](/organizers/organization/imports). It supports the same upload → map → preview → commit flow, but everything you commit lands on this event.
+Open **Registration → Import data** in the event that should receive the
+records. For an organization contact list, use [People → Imports](/organizers/organization/imports).
 
 ## What you can import here
 
-- **Registrations** — add participants to one or more races. Maps `race` and `category`, plate/bib, plus rider details: name, email, phone, **address**, **birthday**, **gender**, **emergency contact**, and **licence data** — number, status, expiry and one-day purchase (the issuer defaults to USAC when the file doesn't say). See [Licence check](#licence-check). Messy columns are tidied up for you — a gender column of "M", "Male", or "Guy" all land on the same value. Review the normalized values and reported errors before committing; automatic interpretation can be wrong.
-- **Results** — load finish times, placements, and categories from a CSV or results PDF.
+- **Registrations** add participants to one or more races. Match the race and category columns, bib or plate, and rider details. Include emergency contacts and license details when available. See [License check](#licence-check).
+- **Results** load times, placements, and categories from a CSV or results PDF.
 
-When a row matches a rider already in your organization, the import **fills in any details that rider was missing** (birthday, address, license, gender, contact) without overwriting what's already there.
+For a matching rider, the import can fill gaps in the saved details without
+overwriting existing values. Review the preview for incorrect matches,
+unrecognized values, and missing fields before you commit.
 
-If you want to add people to your overall **contacts** list (not tied to an event), use the org-level [Imports](/organizers/organization/imports) page instead.
-
-<Frame caption="Check the mapped race and participant fields in the import preview. Demo data.">
-  <img src="/images/events/registrations-import.png" alt="Registration import with column mappings and sample values" />
+<Frame>
+  <img src="/images/events/registrations-import.webp" alt="Registration import with column mappings and sample values" />
 </Frame>
 
 ## Match races and categories
@@ -54,7 +55,7 @@ whether it is a fixed-legs relay (every team fields exactly that many riders,
 one leg each) or an endurance relay (teams of up to that many ride for a time
 window), and whether legs are ridden in a fixed order. The bulk bar applies one
 setting to every race you create; each race can still be adjusted on its own.
-The same settings live on the race afterwards under **Race → Format**.
+The same settings live on the race afterwards under **Edit → Race Format**.
 
 **Combining riders into teams.** Once any of the file's rows land in a relay
 race, whether one you are creating or one that already exists, a **Relay teams**

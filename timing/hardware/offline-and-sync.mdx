@@ -4,12 +4,26 @@ description: "Prepare a device for offline recording and check that queued actio
 icon: "wifi"
 ---
 
-The timer writes recorded actions to browser storage before attempting to upload
-them. A device that has loaded the timing screen and session can keep recording
-during a connection loss, provided its local storage is working.
+Before you leave Wi-Fi, save each timer on every device you'll use at the race.
+Keep a backup record of starts and finishes.
 
-Before race day, load the timer on each device, use **Timing settings → Download for offline**, and test reopening it without a connection. Keep a backup timing
-record. Offline availability depends on the browser retaining the page and data.
+## Save a timer
+
+1. Sign in and open **Live Timing** for the event. Check the race and start list.
+2. Choose **Timing settings → Download for offline**. Wait for **Available offline**.
+3. Select **Open or install Live Timing** and look for your event under **Timers on this device**.
+4. Disconnect from Wi-Fi and mobile data. Reopen the timer in the same browser profile and check the start list. Reconnect before making any changes to the roster.
+
+<Frame>
+  <img src="/images/timing/saved-timers.webp" alt="Timers on this device showing Pine Ridge Classic, its download time, and no pending uploads" />
+</Frame>
+
+In Chrome or Edge you can install Live Timing from the browser menu or use
+**Install Live Timing** when it appears. Installation gives you a shortcut.
+You still need to download each event and test it on that device.
+
+Stay signed in. Avoid private browsing and keep enough free space for new records.
+If the start list changes, download the timer again while you have a connection.
 
 ## The sync indicator
 
@@ -17,13 +31,14 @@ record. Offline availability depends on the browser retaining the page and data.
 |---|---|---|
 | **Synced** | No actions are waiting to upload on this device | Check the other timing devices before finalizing |
 | **1 queued** (or another count) | Actions are waiting to upload | Tap the indicator to check progress or errors |
-| **Offline** | The browser reports no connection | Keep the device powered and monitor local recording |
+| **Offline** | The browser reports no connection | Check that each crossing appears locally |
+| **1 refused** (or another count) | The server rejected an action | Open **Sync status** and read the reason |
 
 An offline indicator does not confirm that every crossing was saved. Check the
 recorded entries and respond to storage or recording errors.
 
-<Frame caption="A queued action still needs to upload from this device. Demo data.">
-  <img src="/images/timing/sync-queued.png" alt="Timing header showing one action waiting to upload" />
+<Frame caption="A queued action still needs to upload from this device.">
+  <img src="/images/timing/sync-queued.webp" alt="Timing header showing one action waiting to upload" />
 </Frame>
 
 ## Protect queued records
@@ -43,22 +58,32 @@ export the local log if the device or connection is in trouble.
 
 | Situation | Next step |
 |---|---|
-| You refresh or close the tab | Reopen the same browser and timer; check that retained records are present |
-| Signal drops | Keep recording if local saves are working; monitor the queue when connectivity returns |
-| The battery dies | Recharge the device and check its retained queue; compare with your backup record |
-| You switch to a spare device | The spare can load server records when connected; recover unsynced actions from the original device |
-| The server is unavailable | Local recording can continue; uploads need the service and connection to recover |
+| You refresh or close the tab | Open the same timer in the same browser profile and check the records. |
+| Signal drops | Check that crossings appear locally. Watch the queue when the signal returns. |
+| The battery dies | Recharge the device and compare the queue with your backup. |
+| You switch to a spare device | Reconnect the original device. The spare can only see records that reached the server. |
+| The server is unavailable | Check each local save and keep a backup until uploads resume. |
 
-## Uploads and retrying
+## When a record won't upload
 
-The open timing page retries automatically, including when connectivity returns
-or you switch back to the tab. Upload time depends on the connection, queue size,
-and any server or access errors. A closed or suspended tab is not a dependable
-way to finish uploading.
+Keep the timer open when you reconnect. Queued actions retry automatically.
+Tap the upload indicator to see the last error. Use **Retry now** to try the queue again.
 
-Tap the sync indicator to see **Sync status**. Review the last error and use
-**Retry now** after addressing it. A correction made offline can conflict with
-another operator's change; review that warning before discarding either record.
+<Frame>
+  <img src="/images/timing/sync-refused.webp" alt="Timing header showing one refused action beside the upload icon" />
+</Frame>
+
+**Refused by the server** needs your attention. Check the reason and export a
+backup before you change anything. Once you've resolved the problem, choose
+**Try again** while online. If your operator link lacks permission, ask someone
+with access to enter the action. Verify the result before you discard the local copy.
+
+If two operators corrected the same result, compare their changes with the finish
+judge's record before choosing which one to keep.
+
+<Frame caption="The server refused the finish for bib 142. Export a backup before resolving it.">
+  <img src="/images/timing/refused-details.webp" alt="Sync status showing Permission denied for a finish, Try again, and the CSV and JSON backup options" />
+</Frame>
 
 ## Export the local log
 

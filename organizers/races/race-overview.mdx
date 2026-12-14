@@ -1,64 +1,60 @@
 ---
 title: "Race overview & settings"
-description: "Edit one race in detail."
+description: "Check recent entries, change a start time, or close registration for one field."
 icon: "flag-checkered"
 ---
 
-Clicking a race opens its **Race overview**, with tabs for **Overview**,
-**Registrations**, **Pricing**, **Waivers**, and **Results**.
+Open **Races & categories** and select the race or category you want to change.
+Use **Edit** for the schedule and entry rules. The other tabs show
+[Registrations](/organizers/races/race-registrations), [Pricing](/organizers/races/race-pricing),
+[Waivers](/organizers/races/race-waivers), and [Results](/organizers/races/race-results).
 
-<Frame caption="Check the selected race before reviewing its entries and settings. Demo data.">
-  <img src="/images/organizers/race-overview.png" alt="Race overview with registration totals, recent entries, and race details" />
+## Check entries
+
+If you have access to registrations, **Recent registrations** shows the five newest entries.
+Choose **View all** for the full list. **Pending** has its own count.
+
+**Gross charges** adds up the original charges for confirmed and partially refunded
+entries. It excludes test entries and shows each currency separately. Use
+[Reconciliation](/organizers/pricing/reconciliation) to check refunds and proceeds.
+
+<Frame>
+  <img src="/images/organizers/race-overview.webp" alt="Three registered riders, one pending entry, and $75 in gross charges for Open" />
 </Frame>
 
-## Editable fields
+## Change the schedule
 
-- **Name** and **format**.
-- **Parent race** — the race this category belongs to, or **Standalone race**. See [Races and categories](/organizers/races/races-list).
-- **Capacity** — total seats.
-- **Gender restriction** — who may enter: open to everyone, men only, or women only.
-- **Score men and women separately** — see [Splitting one race into several results](#splitting-one-race-into-several-results).
-- **Team relay** — toggle.
-- **Registration disabled** — manual kill switch for this race.
-- **Cutoff days** — close registration N days before start.
-- **Explicit close** — exact close date/time.
-- **FAQ** — race-specific Q&A rendered on the public race page.
-- **Info links** — extra resources (rule book, course map).
-- **Contact** — name / email / phone shown on the public race page.
+Enter the start time in the time zone shown on the form. Set **Expected Duration (minutes)**
+to help riders spot overlapping races. To remove a start time, open **Start times**
+on the race list.
+
+Changing **Parent race** keeps the current format, start time, pricing, and waivers.
+Check the age groups after a move. The new parent may use different brackets.
+
+## Set registration limits
+
+Under **Registration & restrictions**, use **Follows race · Override** to make an
+exception for one category. Choose **Use race setting** to follow the parent again.
+
+<Frame>
+  <img src="/images/organizers/registration-controls.webp" alt="Registration controls with capacity set to 50 per category and inherited from the parent race" />
+</Frame>
+
+- **Registration** lets you stop new entries immediately.
+- **Rider list** controls whether riders can see the list of entries.
+- **Capacity** limits entries in this category. Two categories with a limit of 50 can take 100 riders between them.
+- **Cutoff days** closes registration a number of days before the start. Use **Close date** for a specific deadline. The earliest of those two deadlines and the start time wins.
+- **Eligibility** controls who can enter. Changing it leaves existing entries in place.
+
+Choose **Save category** or **Save race** when you're done. Edit public links, FAQs,
+and contact details under **Website → Race info**.
 
 ## Splitting one race into several results
 
-Two toggles let one race on the ground produce more than one result, so you
-don't have to build separate races and keep two sets of pricing, waivers, and
-timing config in step.
+Under **Scoring**, choose **Separate by gender** to keep one start list and publish separate placings.
+For separate age results, open **Age grouping** on the race list and select
+**Score & display age groups separately**. With both settings on, each age
+bracket has separate placings by gender.
 
-- **Age-group split** — score each age bracket separately. Brackets come from
-  the age-group set on the race or its group.
-- **Score men and women separately** — score each gender separately.
-
-Everybody registers for and starts the **same** race. Placement, gaps, and
-exports are computed per group, so each one gets its own leader and its own
-POS 1. Turn both on and you get a result per age bracket per gender.
-
-<Note>
-  **Score men and women separately** is independent of **Gender restriction**.
-  One decides how results are scored; the other decides who may enter at all. A
-  race that's already restricted to one gender has nothing to split.
-</Note>
-
-Riders with no gender on file are grouped under **Unspecified** rather than
-being folded into the men's or women's result. Unlike age — which drifts with
-the calendar and is frozen at registration — gender is read live from the
-rider's profile.
-
-The split carries through to [results](/organizers/races/race-results), live
-results, and the [printable results PDF](/timing/results/exports), which renders
-one section per group.
-
-## Recent registrations panel
-
-The right rail shows the last few registrants in this race with their bib, paid amount, and status. Click any row to open the registration editor.
-
-## Save & discard
-
-Any edit shows the **Save** button. Navigating away with unsaved changes prompts a confirm modal.
+Check the groups in [Results](/organizers/races/race-results) before you
+[export the results](/timing/results/exports).

@@ -56,20 +56,18 @@ app.
 
 ## Screenshots
 
-The December 2026 refresh includes focused captures of the local frontend
-components rendered in Chrome with fictional demo records and the app’s
-styles. These illustrate individual controls and states. They do not exercise
-a live checkout, send email or change events. Earlier demo captures are
-retained for screens where the illustrated task still applies. Sample names, addresses, contact details, license numbers, and
-join codes are examples; they do not come from customer accounts. Hardware
-readings are simulated where the caption says so. Results PDFs come from the
-application's PDF renderer with demo results.
+Use fictional records and the frontend's own styles. Capture the part of the
+screen someone needs for the task. For example, show both the selected races
+and the **Apply to** button when explaining how to set a shared start time.
 
-When replacing a screenshot, use demo data, include descriptive alt text, and
-check the final image for personal details, usable access links or QR codes,
-floating panels, and clipped controls. Keep the image focused on the task.
-Leave an `IMAGE NEEDED` comment when the requested view is unavailable; do not
-recreate a screen that the application does not provide.
+Keep screenshots in `images/` as lossless WebP. Write alt text that identifies
+the control or result. Add a caption when the example needs interpretation.
+Label simulated hardware readings and use invalid codes for invitation examples.
+Check for clipped controls, personal details, and usable links before committing.
 
-For timing history, show **Timing settings → Timing log and recovery**. The
-device log is the available review tool for original actions and corrections.
+The calendar, race settings, race selection, waitlist, and timing examples
+include captures from the local app with fictional data. The library also
+includes earlier demo captures and sample PDFs from the results renderer.
+These examples don't exercise live charges, mail delivery, or hardware.
+
+For a missing view, follow the screenshot instructions in `AGENTS.md`.

@@ -1,26 +1,22 @@
 ---
 title: "Check-in desk"
-description: "Turn a list of names into people wearing numbers, on a tablet, in a field, with one bar of signal."
+description: "Find a rider, check their entries, and resolve flags at the desk."
 icon: "clipboard-check"
 ---
 
-**Event → Check-in** is the desk on race morning: the twenty minutes where a
-roster becomes riders with plates on their bikes. Use it to record arrivals and review registration details.
+Open **Event → Check-in** on each device while you have a connection.
+Search for the rider by name, bib, or team. Check which races are visible
+before you mark them in.
 
-<Frame caption="All shown races applies only to the entries visible under the current roster filter. Demo data.">
-  <img src="/images/events/check-in.png" alt="Check-in desk with All shown races selected, one checked-in rider and two due to arrive" />
+<Frame caption="All shown races applies only to the entries visible under the current roster filter.">
+  <img src="/images/events/check-in.webp" alt="Check-in desk with All shown races selected, one checked-in rider and two due to arrive" />
 </Frame>
 
-## What the screen is
+## Find a rider
 
-One row per rider — not per entry. Somebody in three races is one card with
-three races listed on it, so the desk serves a person rather than a spreadsheet.
-
-Across the top: **in**, **part done**, **to come**, and **flagged**. Below that,
-the field.
-
-The whole field loads in one request and is filtered in your browser, so the
-search box keeps working when the signal doesn't. Load the roster while connected before using it offline.
+Each rider has one card. If a rider entered three races, all three appear
+on that card. Use the counts at the top to track arrivals and spot flagged
+entries. Once the roster loads, you can search it offline.
 
 | Control | What it does |
 |---|---|
@@ -245,13 +241,11 @@ a clipboard:
 - **Call-up sheet** — the order riders are called to the line.
 - **Podium sheet** — blank places for the awards tent.
 
-Pick the races you want — a whole group in one tap — and choose how they're
-broken up: split by age group, by gender, or both, each block on its own sheet,
-and a new sheet per race so different people can be handed different fields. The
-dialog estimates the page count as you go, since saving paper is the point. The
-podium sheet also asks how many places to leave room for.
+Select individual races or a whole group. You can start a new sheet for each
+race and split the list by age group, gender, or both. Check the page estimate
+before printing. For podium sheets, choose how many places to include.
 
-## What good looks like
+## Working across several tablets
 
 <Tip>
   Load the roster on each tablet while connected. Each device uses its own
@@ -261,7 +255,7 @@ podium sheet also asks how many places to leave room for.
 
 <Columns cols={2}>
   <Card title="Manual entry" icon="user-plus" href="/organizers/registrations/manual-entry">
-    The same form, from a desk chair.
+    Add an entry before race day.
   </Card>
   <Card title="Plate labels" icon="tag" href="/organizers/events/plate-labels">
     Print the sticker for the back of the plate.
