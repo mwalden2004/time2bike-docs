@@ -6,80 +6,43 @@ icon: "hashtag"
 
 A series plate gives a rider one number for the season. Each race's [bib source](/organizers/events/bibs) determines whether the rider uses that number at the event.
 
-
-
 Manage plates from the **Plates** tab of the series.
 
 <Frame>
   <img src="/images/organizers/series-plates.webp" alt="Series plate table with rider numbers, assignment status, and filters" />
 </Frame>
 
-## Assign a plate
+## Assign missing plates
 
-1. Open the **…** menu and click **Assign plate**.
-2. Enter the **plate number**.
-3. Search for the rider by name (filtered to participants who have registered for any event in the series).
-4. Click **Assign**.
+1. Open **More actions** (…). Use **Reserved ranges** to set aside numbers, for example 1 through 50 for the pro field.
+2. Choose **Auto-assign**. Enter a **Start number** if you want numbering to begin at a particular plate.
+3. Choose **Preview**. Check the proposed numbers and the reason for each skipped rider. Time2Bike skips reserved numbers.
+4. Check the count on the **Assign** button, then select it to issue the plates.
 
-Each plate can be held by exactly one rider at a time, and each rider can hold exactly one plate per series.
+<Frame>
+  <img src="/images/organizers/auto-plates.webp" alt="Auto-assign missing plates dialog with an optional starting number and Preview button" />
+</Frame>
 
-## Release a plate
+## Find or change a plate
 
-Select the trash icon on the rider's row to release the plate for reassignment.
+Search by rider name or plate number. The list opens on **Active**. Choose **Conflicts** or **In reserved ranges** to review numbers that need attention. Choose **All** to include retired plates.
 
-## Use across events
+- Use the pencil (**Change plate**) to give a rider a different number.
+- Use the trash icon (**Retire plate**) and confirm to end the assignment. To undo this, choose **Retired** and select **Restore plate**.
+- Open the history icon to see who changed the assignment and when.
 
-Choose **Series only** to use season plates for everyone in a race.
-With **Manual, fall back to series**, a bib assigned at the event takes
-precedence over the rider’s series plate.
+If one rider has two participant records, open **More actions → Merge duplicates**. Check both records before confirming the merge.
 
-## Filters and search
+## Import or export plates
 
-The table is paginated and supports:
+Open **More actions → Import CSV**. Choose a file or paste the rows. Use `plate,participantId` as the header and add `note` as a third column if needed. Check the import summary for conflicts and errors before handing out plates.
 
-- **Status** filter — `assigned`, `retired`, `conflict`, `reserved`, or `all`.
-- A single **search box** that matches participant name **or** plate number.
+Choose **More actions → Export CSV** to download the filtered list.
 
-## Auto-assign missing plates
+## Use plates at an event
 
-Click **Auto-assign** to fill in plates for participants who don't have one yet. You enter a **starting number** and Time2Bike previews the full plan (every proposed `participant → plate`, plus any skipped rows with a reason) before anything is committed. **Reserved ranges** are skipped automatically.
-
-## Reserved ranges
-
-From **Reserved ranges**, define ranges of plate numbers you don't want assigned (e.g. `1–50` for pros, `100–199` for staff). Both auto-assign and manual assign refuse to use plates inside a reserved range with a clear error.
-
-## Bulk import
-
-Click **Import CSV** to upload a `plate,participantId` CSV. Review any preview
-and confirmation offered before importing, then check the row-level results:
-
-- **Created** — new assignment.
-- **Updated** — participant's existing assignment changed.
-- **Skipped (conflict)** — that plate is already on another rider.
-- **Error** — bad row; reason is shown.
-
-## Merge participants
-
-If the same rider has been registered twice (e.g. as two different participants), **Merge** consolidates their plate history onto a single participant. The operation is audit-logged and requires typed confirmation.
-
-## History
-
-Click the history icon on a row to see every change to that plate — who, when, before, after, and an optional note.
+Set the race’s [bib source](/organizers/events/bibs) to **Series only** to use season plates. With **Manual, fall back to series**, a bib assigned at the event takes precedence. A rider without an event bib uses their series plate.
 
 ## What riders see
 
-The public series page carries a **Season plates** section. Anyone gets the
-policy — whether numbers are kept for the season, and what a replacement costs —
-and a signed-in rider also sees their own number, when they were first given it,
-and how many rounds they've used it at. They see only their own and those of
-riders they manage.
-
-That section only appears once a plate policy is set on the series. Without one,
-a rider holding number 143 all season has no way to look it up and emails you
-instead.
-
-→ [Series pages](/riders/finding-events/org-and-series-pages#season-plates)
-
-## Download CSV
-
-**Download CSV** streams the current filtered view. Works for large series (500+ plates).
+When you set a plate policy, the [public series page](/riders/finding-events/org-and-series-pages#season-plates) explains whether riders should bring their plate back and what a replacement costs. Signed-in riders can check their own number and the numbers of riders they manage.

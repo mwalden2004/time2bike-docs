@@ -4,7 +4,7 @@ description: "Enter a time by hand, paste a list, or upload a results file."
 icon: "trophy"
 ---
 
-**Race → Results** is for organizers who time manually or who want to publish results without using [Live Timing](/timing/overview).
+Open **Race → Results** to enter times by hand, upload a file or review results from [Live Timing](/timing/overview).
 
 <Frame caption="Check each rider’s time and status before publishing.">
   <img src="/images/organizers/race-results.webp" alt="Race results table with finish times, gaps, and publication status" />
@@ -20,13 +20,14 @@ Click **Add result** or **Bulk upload**, then choose **Single**, **Line by Line*
 
 ### Single rider
 
-1. Search for the rider by name.
-2. Enter their **Finish time (hh:mm:ss)** or pick a **status** (`dnf`, `dns`).
-3. Save.
+1. Search for the registered rider and select their name. If they didn’t register, use **Or enter name manually**.
+2. Check the bib number and choose **Finished**, **DNF**, **DNS** or **DQ**.
+3. For a finisher, enter the elapsed time in `hh:mm:ss` or use **Add lap** to record splits.
+4. Choose **Save Result**.
 
 ### Line by Line
 
-Paste one result per line using `Name, hh:mm:ss`, with an optional status:
+Paste one result per line in the format `Name, hh:mm:ss`. You can add a status after the time.
 
 ```text
 Rider 101, 01:02:00
@@ -38,7 +39,7 @@ Click **Upload Results** to add the rows.
 
 ### CSV File
 
-Upload a `.csv` or `.txt` file with columns in this order:
+Use this column order for a `.csv` or `.txt` file.
 
 ```text
 Name, Time, Bib, Status
@@ -51,23 +52,14 @@ supported.
 
 ## Split results
 
-If the race is set to score age brackets or men and women separately, results
-are grouped accordingly everywhere they appear — this table, live results, the
-public results page, and the printed PDF. Each group gets its own placement and
-its own time gaps.
+Enter each rider’s time once. If you [split results by age group or gender](/organizers/races/race-overview#splitting-one-race-into-several-results), each group gets its own places and time gaps.
 
-You don't enter anything differently. Everyone is one race with one set of
-finish times; the split only changes how they're scored and displayed.
+## Publish results
 
-→ [Splitting one race into several results](/organizers/races/race-overview#splitting-one-race-into-several-results)
+For results you entered or uploaded, choose **Publish results** to post provisional results. After reviewing any corrections, choose **Mark official**. Use **Revert to draft** to take those results off the public page.
 
-## Display & publish
-
-Results are **draft** until you click **Publish**. Drafts are visible only to
-your own organization; once published they appear on your public event page.
+For a timed race, correct times in the timing session. Finalizing the session leaves the results private until you publish them. Choose **Publish timing results** here or [publish from Live Timing](/timing/results/finalize-and-publish).
 
 <Frame>
   <img src="/images/events/public-results.webp" alt="Published results for demo riders" />
 </Frame>
-
-If you used Live Timing for this race, results appear here automatically once you finalize (see [Finalize & publish](/timing/results/finalize-and-publish)).

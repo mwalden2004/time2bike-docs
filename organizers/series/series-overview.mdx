@@ -4,40 +4,27 @@ description: "Manage the events that belong to a series."
 icon: "medal"
 ---
 
-The series **Overview** is the home screen for one series.
+Open **Events → Series** and select the series. Use **Overview** to check the season dates and linked events. Choose **Public page** to see what riders see.
 
 <Frame>
   <img src="/images/organizers/series-overview.webp" alt="Series overview with its date range and linked events" />
 </Frame>
 
-## Header
-
-Series name, web address, date range, and a **Public page** button. The
-public page shows the combined event calendar plus the series standings.
-
 ## Events in this series
 
-A list of every linked event with its name, date, venue, and a trash icon to remove it. Click **Add event** to attach an existing event from your organization.
+Click **Add event** to link an existing event. Select an event name to open it, or use the trash icon to remove it from the series.
 
-Each row links to the event overview.
-
-## Sub-tabs
-
-- [Season passes](/organizers/series/season-passes) — set one price for the remaining races and check what a purchase covers.
-
-- **Edit details** — change the name, web address, description, or dates (see [Edit a series](/organizers/series/series-edit)).
-- **Plates** — assign series-scoped plate numbers used as fallback bibs across every race in the series (see [Series plates](/organizers/series/series-plates)).
+- Set one price for the remaining races under [Season passes](/organizers/series/season-passes).
+- Use [Edit details](/organizers/series/series-edit) to change dates, scoring and plate fees.
+- Assign [series plates](/organizers/series/series-plates) for the season. Each race’s [bib source](/organizers/events/bibs) determines when those numbers apply.
 
 ## Standings
 
-**Series standings** appears on the public series page. Publish individual race
-results with linked rider profiles to start the table. Riders choose a **Field**,
-search for their name, and see their total alongside each round's points and
-placing. Each round links to its event results.
+Under **Edit details**, select **Enable series points** to review standings within your organization. The preview can include draft imports. Select **Show standings on the public series homepage** and save when you’re ready to share the table.
 
-Only **published** events contribute. Draft, unlisted, hidden, archived, deleted
-and taken-down events stay out, as do events belonging to suspended or deleted
-organizations. Relay team results do not contribute to individual standings.
+<Note>
+  Public standings include provisional and official results even if the linked event itself is unpublished. Keep results in draft until you’re ready for riders to see them.
+</Note>
 
 ### How rounds match
 
@@ -52,39 +39,19 @@ Use the same age-group set across the series. If an event has two races with
 the same matching details, those races stay separate across the series rather
 than sharing a season total. Give distinct fields distinct names.
 
-Each rider's results combine through their linked profile. A result entered
-with only a name still affects that race's placing, but cannot contribute to a
-rider's season total. The table shows how many results need a profile link.
+Use the same rider profile across rounds. Imported names can match across events even when spacing or capitalization differs. Check the results for namesakes and duplicate records. Relay teams need the same name and roster across rounds. A substitute lineup scores separately.
 
 ### Points and ties
 
-Standings use **Time2Bike points**, with this fixed scale:
+Choose **Scoring** under **Edit details → Series points**.
 
-| Place | Points |
-| --- | --- |
-| 1–5 | 100, 90, 82, 76, 72 |
-| 6–10 | 69, 67, 65, 63, 61 |
-| 11–20 | 60 down to 51, one fewer per place |
-| 21 onward | One fewer per place, with a minimum of 30 |
+- **Golf** gives one point for first, two for second and so on. The lowest total wins.
+- **Points table** awards the values you enter by place. Set **Points after the table ends** for later finishers. The highest total wins.
 
-Every race counts. There are no dropped rounds. Equal season totals share a
-place; the next place skips the tied riders, such as 1, 1, 3. This table uses
-Time2Bike's rules; your league's championship may score differently.
+Set **Minimum qualifying events** and **Best results to count**. For example, set both to 5 in a seven-round series to require five placed finishes and count each rider’s best five. Only one result per event counts in a field. A missed round, DNS, DNF, disqualification or unplaced finish won’t help a rider qualify.
 
-Published placings take precedence. When a race has no recorded placings,
-finishers are placed by completed laps and finish time; identical results share
-a place. If only some finishers have published placings, the others need a
-placing before earning points. Unplaced bracket runs stay unplaced.
-
-DNF, DNS, disqualified, recused and unplaced results earn zero. A rider with no
-published result for a round has a dash in that column and earns no points.
+Choose **Finale for tie-breakers**. Ties go first to the rider with more head-to-head wins, then more laps over the season, more laps in the finale and finally the faster finale time.
 
 ### Corrections and publication
 
-Both **provisional** and **official** results count. Provisional scores carry an
-asterisk, and their field says **Includes provisional results**. Results must
-have one of those publication states; draft results stay out.
-
-Correct or withdraw a result from your event's results tools. Standings rebuild
-when loaded, and the public page refreshes them every minute while open. There
-is no separate standings publish button.
+An asterisk marks a provisional result. Correct or withdraw a result on the event’s results page. Refresh the standings to check the change.

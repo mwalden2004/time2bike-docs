@@ -6,25 +6,9 @@ icon: "lock"
 
 ## Change your password
 
-At `time2.bike/account/settings/security`:
+Open [Security](https://time2.bike/account/settings/security). Enter your current password, then enter your new password twice. Use at least eight characters. Select **Update Password**.
 
-<Steps>
-  <Step title="Enter your current password">
-    Enter your current password to authorize the change.
-  </Step>
-  <Step title="Enter a new password">
-    Minimum 8 characters. Time2Bike doesn't enforce specific complexity
-    rules — pick something long and unique.
-  </Step>
-  <Step title="Confirm the new password">
-    Type it again to avoid typos.
-  </Step>
-  <Step title="Click Update Password">
-    On success, **every other session** on your account is signed out and
-    your current session keeps a fresh token. Other devices need to sign
-    in again.
-  </Step>
-</Steps>
+You’ll stay signed in on this device. You’ll need to sign in again on your other devices.
 
 <Frame>
   <img src="/images/riders/security.webp" alt="Password settings and text-message and email authentication controls." />
@@ -32,7 +16,7 @@ At `time2.bike/account/settings/security`:
 
 ## Multi-factor authentication (MFA)
 
-Time2Bike supports two MFA methods:
+Choose how to get your sign-in code.
 
 - **Text message (SMS)** — code sent to a verified phone number
 - **Email** — code sent to your account email
@@ -68,14 +52,14 @@ single-step password again.
 `time2.bike/account/settings/sessions` lists your account's active sign-in
 sessions. Device descriptions come from the browser information sent at sign-in.
 
-Each session shows:
+Check these details to identify a device.
 
-- The **device** (browser + OS, parsed from user agent)
+- The browser and operating system
 - The **IP address**
 - The **last active** timestamp
 
 <Frame>
-  <img src="/images/riders/sessions.webp" alt="Active browser sessions with example device information and documentation IP addresses." />
+  <img src="/images/riders/sessions.webp" alt="Active Chrome session with an example IP address and last active time." />
 </Frame>
 
 Click the trash icon (**Revoke session**) beside a device to sign it out.
