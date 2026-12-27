@@ -1,10 +1,11 @@
 ---
 title: "Orders"
-description: "Find an order and mark it fulfilled after pickup or shipping."
+description: "Pack, ship or hand over merch, and refund an order."
 icon: "box"
 ---
 
 **Store → Orders** lists every order placed in your store or as a registration add-on.
+Search by buyer, email or item, and filter by status or by shipping and pickup.
 
 <Frame>
   <img src="/images/organizers/orders.webp" alt="Merch orders with example customers, totals, and fulfillment status" />
@@ -13,8 +14,9 @@ icon: "box"
 ## Columns
 
 - **Placed** — order date.
-- **Customer** — buyer's email.
-- **Items** — total item count across the order.
+- **Buyer** — name and email.
+- **Items** — what they bought, with size and other options.
+- **Delivery** — **Ship**, or the event where they pick it up.
 - **Total** — amount charged (subtotal + service fee, post-discount).
 - **Status** — see below.
 
@@ -22,36 +24,40 @@ icon: "box"
 
 | Status | Meaning |
 |---|---|
-| **pending** | Checkout started; payment not yet confirmed. Inventory is reserved. |
-| **paid** | Stripe charge succeeded (or order was 100% discounted and skipped Stripe). Ready to fulfill. |
-| **fulfilled** | You marked it picked up / shipped. |
-| **cancelled** | Voided before payment. |
-| **refunded** | A refund has been recorded. Check Stripe for its payment status. |
+| **Not paid** | Checkout started; payment not yet confirmed. Stock is held. |
+| **To fulfil** | Paid, or discounted to $0. Ready to hand over or ship. |
+| **Fulfilled** | You marked it picked up or shipped. |
+| **Cancelled** | Voided before payment. |
+| **Refunded** | A refund has been recorded. Check Stripe for its payment status. |
 
 ## View an order
 
 Click **View** on any row to open the detail modal:
 
-- Customer email, order status, placed/paid timestamps.
+- Buyer, order status, and when it was placed, paid, fulfilled or refunded.
 - Line items — product name, option values (e.g. `Size: M · Color: Red`), quantity, unit price, line total.
-- Pricing breakdown — subtotal, service fee, total.
-- **Linked registrations**, when the order has registration associations.
-- Shipping address when fulfillment is `ship`.
+- Pricing breakdown — subtotal, any discount, service fee, total.
+- How many race entries it was bought with, if any.
+- The shipping address or the pickup event.
 
 ## Actions
 
-- **Mark fulfilled** — records that you fulfilled the order. Arrange any
-  pickup or shipping message separately.
-- **Refund** — requests a full refund of the order's linked Stripe charge and
-  returns committed items to inventory. Inspect what the linked charge
-  covers before using this action.
+- **Mark fulfilled** — records that you handed over or shipped the order. You can
+  add **Tracking** to a shipped order and a **Note** to any order. Only your team
+  sees them. The buyer isn't emailed, so tell them yourself. Change either one
+  later with **Save details**.
+- **Refund** — refunds the whole order and puts its items back into stock. If it
+  was bought with a race entry, the entry isn't refunded. You can't refund part of
+  an order. You need the **Refunds** permission.
   Check Stripe's refund status afterwards. If you handle a refund directly
   in Stripe, reconcile it with the order record.
 
 ## Free orders (100% discount)
 
-If a discount code reduces the total to zero, the order **skips Stripe entirely**, is marked `paid` immediately, and the buyer is sent straight to the order confirmation page. Inventory is committed and a discount redemption is recorded just like a paid order.
+If a discount code reduces the total to zero, the order **skips Stripe entirely**, is marked **To fulfil** immediately, and the buyer is sent straight to the order confirmation page. Inventory is committed and a discount redemption is recorded just like a paid order.
 
-## Picking lists
+## Packing list
 
-For pickup-fulfillment events, filter the table to `paid` and export to print a pickup sheet for the venue.
+Filter the orders you want, such as **To fulfil** and **Pick up**, then choose
+**Packing list**. The CSV has one row per item with its size, quantity, buyer, and
+pickup event or shipping address, so you can sort it and tick items off.

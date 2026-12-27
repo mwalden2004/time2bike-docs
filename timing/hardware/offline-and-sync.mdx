@@ -29,7 +29,7 @@ If the start list changes, download the timer again while you have a connection.
 
 | Status | Meaning | What to do |
 |---|---|---|
-| **Synced** | No actions are waiting to upload on this device | Check the other timing devices before finalizing |
+| **Synced** | No actions are waiting to upload on this device | Check the other timing devices before locking timing |
 | **1 queued** (or another count) | Actions are waiting to upload | Tap the indicator to check progress or errors |
 | **Offline** | The browser reports no connection | Check that each crossing appears locally |
 | **1 refused** (or another count) | The server rejected an action | Open **Sync status** and read the reason |
@@ -51,8 +51,16 @@ recorded entries and respond to storage or recording errors.
 </Warning>
 
 Browser storage can be cleared or evicted, and a full device can reject new
-writes. Treat storage warnings promptly. Avoid private browsing for timing, and
+writes. Avoid private browsing for timing, and
 export the local log if the device or connection is in trouble.
+
+If the timer says actions are **not saved to this device yet**, keep the page
+open, free some space, and choose **Retry**. They're saved with their original
+times. Closing the page or choosing **Discard** loses them.
+
+[Times waiting for a rider](/timing/screen/corrections#times-waiting-for-a-rider)
+haven't been recorded, so they don't count as queued. Settle them before you put
+the device away.
 
 ## What to expect
 
@@ -75,11 +83,12 @@ Tap the upload indicator to see the last error. Use **Retry now** to try the que
 
 **Refused by the server** needs your attention. Check the reason and export a
 backup before you change anything. Once you've resolved the problem, choose
-**Try again** while online. If your operator link lacks permission, ask someone
+**Try again** while online. If your crew link lacks permission, ask someone
 with access to enter the action. Verify the result before you discard the local copy.
 
-If two operators corrected the same result, compare their changes with the finish
-judge's record before choosing which one to keep.
+If someone else corrected the same result first, your correction is held back.
+Compare both with the finish judge's record. Choose **Try again** to use yours, or
+discard it to keep theirs.
 
 <Frame caption="The server refused the finish for bib 142. Export a backup before resolving it.">
   <img src="/images/timing/refused-details.webp" alt="Sync status showing Permission denied for a finish, Try again, and the CSV and JSON backup options" />

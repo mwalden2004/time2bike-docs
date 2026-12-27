@@ -15,7 +15,7 @@ Gather the following for your first event.
 - A **logo** (square, under 5 MB).
 - Your **waiver text**, or the PDF your insurer requires.
 - Your **bank details and business info** for Stripe.
-- The **race schedule**: categories, start times, and what you're charging.
+- The **race schedule**: races, start times, and what you're charging.
 
 ## 1. Create your organization
 
@@ -36,7 +36,8 @@ See [Create an organization](/organizers/organization/create-organization).
   <img src="/images/orgs/billing.webp" alt="Stripe connection controls for the selected organization" />
 </Frame>
 
-Open **Finance → Payments & payouts** and follow Stripe’s instructions.
+Open **Finance → Payments & payouts** and follow Stripe’s instructions. Skip this if every
+race is free.
 
 <Warning>
   You cannot publish a paid event until Stripe is connected and onboarding is
@@ -90,13 +91,13 @@ to authorized organization staff and Time2Bike staff.
 
 ## 6. Add your races
 
-Open **Event → Races & categories**. Choose **Standalone race** for one signup option, or **Add race** followed by **Add category** for each field within a parent race. Check the format, start time and capacity for each option.
+Open **Event → Races**. Choose **Add race** for each race riders can enter. If several share a course or start, choose **Add race group** first and add the races inside it. Check the format, start time and capacity for each race.
 
-<Frame caption="Open and Sport belong to Cross country. Junior has its own signup.">
-  <img src="/images/organizers/races-list.webp" alt="Cross country with Open and Sport categories and a standalone Junior race" />
+<Frame caption="Open and Sport belong to Cross country. Junior is on its own.">
+  <img src="/images/organizers/races-list.webp" alt="Cross country with Open and Sport inside it and Junior listed separately" />
 </Frame>
 
-→ [Races and categories](/organizers/races/races-list)
+→ [Races and race groups](/organizers/races/races-list)
 
 ## 7. Set pricing
 
@@ -106,13 +107,14 @@ Open **Event → Races & categories**. Choose **Standalone race** for one signup
 
 Open **Finance → Pricing → Price schedules**. Create a flat rate or a schedule
 with several tiers, then apply it under **Pricing** for each race. If you're
-offering discount codes, set them up under **Finance → Discounts**.
+offering discount codes, set them up under **Finance → Pricing → Discount codes**.
+A free race still needs a price schedule, with a single $0 tier.
 
 See [Price schedules](/organizers/pricing/price-schedules) and [Race pricing](/organizers/races/race-pricing).
 
 ## 8. Attach waivers and questions
 
-<Frame caption="Check each category’s waiver assignments.">
+<Frame caption="Check each race’s waiver assignments.">
   <img src="/images/organizers/race-waivers.webp" alt="Race waiver list with two assignments" />
 </Frame>
 
@@ -151,7 +153,7 @@ so this does not test a live Stripe charge or payout.
    in draft preview while review is pending.
 
 → [Test entries](/organizers/events/test-entries) ·
-[Event settings](/organizers/events/event-settings)
+[Publishing & visibility](/organizers/events/event-settings)
 
 <Frame>
   <img src="/images/riders/test-race.webp" alt="Public race list showing start times, remaining spots and entry prices" />
@@ -164,10 +166,10 @@ so this does not test a live Stripe charge or payout.
 </Frame>
 
 Open **Dashboard** to check setup and switch to **Race-day mode**. Use
-**Races & categories** to edit the schedule and **Participants** for entries.
+**Races** to edit the schedule and **Participants** for entries.
 
-- **Registration** includes waitlist, requests, rider messages, imports, questions and licenses.
-- **Race day** includes bibs, volunteers and print materials.
+- **Race day** includes check-in, bibs, live timing, results and volunteers.
+- **Registration** includes the waitlist, rider messages, imports, questions and licenses.
 - **Website** contains the event page, extra pages, sponsors and embeds.
 - **Reports** contains analytics and the [activity log](/organizers/events/activity-log).
 
@@ -175,7 +177,7 @@ Open **Dashboard** to check setup and switch to **Race-day mode**. Use
 
 <Steps>
   <Step title="Assign bib numbers">
-    Open **Race day → Bibs & plates**. Choose **Auto Assign** or **Import CSV**.
+    Open **Race day → Bibs**. Choose **Auto assign** or **Import CSV**.
 
     → [Bibs](/organizers/events/bibs)
   </Step>
@@ -186,18 +188,18 @@ Open **Dashboard** to check setup and switch to **Race-day mode**. Use
   </Step>
   <Step title="Set up timing">
     Open **Live Timing**, check the start list, and give each operator a
-    [timing link or QR code](/timing/crew/tokens-and-qr) for their station.
+    [crew link or QR code](/timing/crew/tokens-and-qr) for their station.
 
     → [Race-day runbook](/timing/race-day)
   </Step>
   <Step title="Print your start lists">
-    **Event → Check-in → Print roster** — start lists, a call-up sheet, and a
+    **Race day → Check-in → Print roster** — start lists, a call-up sheet, and a
     blank podium sheet for the awards tent.
 
     → [Check-in desk](/organizers/events/check-in)
   </Step>
   <Step title="Set up the check-in desk">
-    **Event → Check-in** on a tablet is the desk itself: tick riders off, sort
+    **Race day → Check-in** on a tablet is the desk itself: tick riders off, sort
     out unsigned waivers, missing licences and unpaid entries, and enter the
     people who turn up on the day. Load the roster while connected before
     using offline check-in, and verify that queued changes sync afterwards.
@@ -213,8 +215,8 @@ Open **Dashboard** to check setup and switch to **Race-day mode**. Use
 </Frame>
 
 <Steps>
-  <Step title="Finalize and publish results">
-    → [Finalize & publish](/timing/results/finalize-and-publish)
+  <Step title="Lock timing and publish results">
+    → [Lock & publish](/timing/results/finalize-and-publish)
   </Step>
   <Step title="Handle refunds and no-shows">
     → [Refunds](/organizers/pricing/refunds)

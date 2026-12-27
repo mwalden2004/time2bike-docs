@@ -10,7 +10,7 @@ Use this checklist after registration opens. If you’re still setting up the ev
 
 <Steps>
   <Step title="Assign bib numbers">
-    **Race day → Bibs & plates → Auto Assign**. Pick a starting number and let it fill.
+    **Race day → Bibs → Auto assign**. Pick a starting number and let it fill.
 
     A bib helps the operator match a crossing to a rider. If a number is unreadable,
     use **Capture without bib** where available and identify the rider in **Review**.
@@ -41,7 +41,7 @@ Use this checklist after registration opens. If you’re still setting up the ev
     the format you already picked on the Races page.
   </Step>
   <Step title="Issue links for your volunteers">
-    **Sharing → Operator tokens**. Create one per device, labelled so you
+    **Sharing → Crew links**. Create one per device, labelled so you
     know which is which: "Finish line 1", "Halfway split", "Backup".
 
     You see each link and QR code once, so screenshot or print them now. Put
@@ -66,10 +66,10 @@ Use this checklist after registration opens. If you’re still setting up the ev
   one. Test battery life for the expected race duration and conditions.
 - **Save the timing screen for offline use** on each device, under **Timing settings → Download for offline**. Test reopening the screen on that device
   without a connection while you still have time to resolve problems.
-- **Print your start lists** — **Event → Check-in → Print roster** gives you
+- **Print your start lists** — **Race day → Check-in → Print roster** gives you
   start lists, a call-up sheet and a blank podium sheet, split by age group or
   gender if that's how you're scoring. You want paper if everything else fails.
-- **Print the bib list** — **Race day → Bibs & plates → Download CSV**. Your finish-line
+- **Print the bib list** — **Race day → Bibs → Export CSV**. Your finish-line
   volunteer will want to look up an unreadable number.
 - **Set devices to never sleep** while plugged in.
 
@@ -92,11 +92,11 @@ Use this checklist after registration opens. If you’re still setting up the ev
     reach the server afterwards.
   </Step>
   <Step title="Top up bib numbers for overnight registrations">
-    Run **Auto Assign** again. It only fills empty numbers and won't touch
+    Run **Auto assign** again. It only fills empty numbers and won't touch
     what's already assigned.
   </Step>
   <Step title="Open the check-in desk on the registration tablet">
-    **Event → Check-in** loads the roster for the desk. Check its connection
+    **Race day → Check-in** loads the roster for the desk. Check its connection
     and queued-action status; use it to review walk-ups, unsigned waivers,
     missing licences, and unpaid entries. New information from other devices
     needs a connection.
@@ -117,7 +117,8 @@ Use this checklist after registration opens. If you’re still setting up the ev
 | The gun went and nobody pressed it | **Set start time** — type when it actually went |
 | A rider crosses | Type the bib and press **Enter**, or choose **Record** on the rider’s row |
 | You can't read a bib | Use **Capture without bib**, then match the crossing in **Review** |
-| You just made a mistake | Press **Undo** |
+| You just made a mistake | Press **Undo**. It takes back the one action it names |
+| The race was stopped too soon | **Resume recording** — the original start time is kept |
 | A rider quits | Select their name and verify the withdrawal before choosing **DNF** |
 | Someone turns up on the day | **Check-in → Walk-up Registration** while connected, or use [check-in](/organizers/events/check-in) |
 | Course hold | Check the pause setting. **Freeze all clocks** affects every race in the session. |
@@ -156,8 +157,8 @@ disputed time when the rider is standing in front of you.
     Anyone registered who didn't line up should be DNS, or they'll sit in the
     results unaccounted for.
   </Step>
-  <Step title="Finalize">
-    Blocks new timing actions until reopened. This device blocks finalization while its own records are waiting to upload
+  <Step title="Lock timing">
+    Blocks new timing actions until reopened. This device won't lock while its own records are waiting to upload
     or captured crossings still need riders. Confirm every other device has
     synced too.
   </Step>
@@ -165,7 +166,11 @@ disputed time when the rider is standing in front of you.
     Publish the reviewed results, then check the event’s public Results page
     and rider records. Follow your event’s process for announcing results.
 
-    → [Finalize & publish](/timing/results/finalize-and-publish)
+    → [Lock & publish](/timing/results/finalize-and-publish)
+  </Step>
+  <Step title="Mark each race official">
+    Published results stay provisional until you do. Wait until your protest
+    process is done, then use **Results → Official status**.
   </Step>
 </Steps>
 
@@ -174,8 +179,8 @@ disputed time when the rider is standing in front of you.
 - **Post a PDF** for the awards tent, using **Results PDF** or the combined
   event PDF for the whole weekend on one sheet.
   → [Exports](/timing/results/exports)
-- **Handle protests.** You can reopen a finalized timer, correct it, and publish
-  again. Use retained timing records and your backup evidence for the review.
+- **Handle protests.** You can reopen locked timing and correct it. Published
+  results update as you go. Use retained timing records and your backup evidence for the review.
 - **Process refunds** for no-shows if your policy allows.
   → [Refunds](/organizers/pricing/refunds)
 - **Check your numbers** — **Reports → Analytics**.
@@ -183,13 +188,13 @@ disputed time when the rider is standing in front of you.
 ## If something goes wrong
 
 <AccordionGroup>
-  <Accordion title="A volunteer's device says 'session not found'" icon="triangle-exclamation">
-    Check the event and link, including expiry and revocation. If a replacement
-    link is needed, issue it from **Operator tokens**. Preserve the original
+  <Accordion title="A volunteer's crew link doesn't work" icon="triangle-exclamation">
+    The page says whether the link has expired or was turned off. Create a
+    replacement from **Sharing → Crew links**. Preserve the original
     device’s queued records and check that they upload with valid access.
   </Accordion>
   <Accordion title="Nobody pressed Start" icon="triangle-exclamation">
-    Keep recording finishes. They'll show as "awaiting start". Use **Set the start
+    Keep recording finishes. They'll show as "awaiting start". Use **Set start
     time** and enter the actual start from your backup record.
   </Accordion>
   <Accordion title="Finishes went into the wrong race" icon="triangle-exclamation">

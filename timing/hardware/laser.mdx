@@ -85,7 +85,25 @@ Speed is estimated from a detected wheel gap and the configured wheelbase
 the estimate. Missing or unclear wheel detections can leave a pass without a
 speed reading; check the timing record separately.
 
+## Beam times nobody could use
+
+In interval starts and dual slalom, a beam can fire when there's nobody to give
+the time to: no rider staged, no run on course, or a lane that already finished.
+The time isn't lost. It joins a list of times waiting for a rider.
+
+- For a start, stage the rider and use the time.
+- For a finish, choose the rider. In dual slalom, use **Finish red at this time**
+  or **Finish blue at this time**. If a false break finished the lane first,
+  clear that finish before you use the later time.
+- Use the bin, or **Discard all**, for breaks that weren't a rider.
+
+The list stays on this device through a reload. Other devices can't see it.
+
 ## Watch the alerts
+
+If the base station drops out, a message stays on screen: **Base station
+disconnected. Beam breaks are not being timed. Reconnect it in Devices.** Time by
+hand until it's back.
 
 | State | What to check |
 |---|---|

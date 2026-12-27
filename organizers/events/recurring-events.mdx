@@ -14,10 +14,10 @@ For a championship with standings across several events, [create a series](/orga
 ## Scheduling the next one
 
 [Create your first event](/organizers/events/create-event) if you haven't already.
-Open it and choose **Event details → Does this race happen again? → Schedule the next one**.
+Open it and choose **Event details → Does this event happen again? → Schedule the next one**.
 
 <Frame>
-  <img src="/images/events/recurring-settings.webp" alt="Does this race happen again settings panel" />
+  <img src="/images/events/recurring-settings.webp" alt="Event details panel for scheduling the next running" />
 </Frame>
 
 Confirm the suggested date or pick one if you haven't set a schedule.
@@ -25,7 +25,7 @@ Time2Bike creates a linked draft. Check what carries over before you publish.
 
 | Carries over | Starts empty |
 |---|---|
-| Race categories and the races inside them | Registrations and the start list |
+| Race groups and the races inside them | Registrations and the start list |
 | Registration questions | Results and timing data |
 | Pricing schedules | Bib and plate assignments |
 | Waivers | Capacity counts and waitlists |
@@ -109,11 +109,25 @@ Two different things, under **Settings**:
 When there's no next date announced, and you've left the "Tell me when it's on"
 form switched on, riders can leave their email on the race page or on any
 finished running's page. You'll see the count on the race in
-**Events → Recurring events**, and they're reachable from **Messaging** like any
-other audience.
+**Events → Recurring events**.
 
 The interest list records requests to hear about the next date; it does not
 represent confirmed entries.
+
+## Message riders about the next one
+
+Open the recurring event and choose **Message riders**. The email goes to
+everyone who has raced it and everyone who asked to hear about the next one. The
+form counts each group before you send.
+
+- If the next date is scheduled, **Leave out riders already entered** is on.
+  Clear it to write to them too.
+- People who asked are told once. After you send, they come off the waiting list.
+- Anyone who has stopped emails about this race is left out.
+- Anyone who asked to hear about the race gets a link to stop those emails.
+
+You need the **Messaging** permission, and your organization must be able to
+[send email](/organizers/organization/settings-messaging).
 
 ## Grouping events you've already run
 
@@ -126,12 +140,13 @@ Accepting groups them, and the whole history appears at once — the archive is
 populated from the linked events.
 
 It only ever asks. Nothing is grouped automatically, because a wrong guess would
-put one race's history on another race's public page.
+put one race's history on another race's public page. A suggestion you dismiss
+stays dismissed on that browser unless another running joins the group.
 
 <Tip>
   Got it wrong, or accepted a grouping you shouldn't have? Open the race and
-  choose **Not this race** beside any running. It's removed from the group and
-  nothing else changes — the event keeps its address, entries and results.
+  choose **Not this race** beside any running, then **Take it out**. The event
+  keeps its entries and results, and you can add it back with **Add a running**.
 </Tip>
 
 ## What happens to your existing links
@@ -257,7 +272,7 @@ When another organization takes over, it receives the name, web address,
 results archive, and list of riders waiting for news. The original organization
 keeps its past events, entries, and payouts.
 
-## Clone or schedule another date?
+## Copy or schedule another date?
 
 Choose **Schedule the next one** to keep the same public link and results
-history. Use **Clone event** to copy the setup for an unrelated event.
+history. Use **Copy event** to copy the setup for an unrelated event.

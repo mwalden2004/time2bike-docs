@@ -4,7 +4,7 @@ description: "Find a rider, check their entries, and resolve flags at the desk."
 icon: "clipboard-check"
 ---
 
-Open **Event → Check-in** on each device while you have a connection.
+Open **Race day → Check-in** on each device while you have a connection.
 Search for the rider by name, bib, or team. Check which races are visible
 before you mark them in.
 
@@ -47,6 +47,12 @@ you checked in. Choose **Undo** in that confirmation to reverse the action.
 - **Undo keeps the record.** Undoing a check-in marks it undone rather than
   deleting the original check-in record.
 
+## Give a rider a bib
+
+A rider without a number shows **No bib** on their card. While you're online,
+select it to assign one, if you have the **Bibs & plates** permission. See
+[Bibs](/organizers/events/bibs).
+
 ## It works offline
 
 This is the screen most likely to be run in a field with no signal, so it's
@@ -76,7 +82,7 @@ A flag is something worth a second look before a rider starts. There are four:
 |---|---|
 | **Waiver** | A race requires waivers and the entry has no recorded signature or paper-signing resolution |
 | **Licence** | Recorded license and fee information does not cover the race date |
-| **Unpaid** | The entry is not paid |
+| **Unpaid** | The entry is not paid. A partly refunded entry counts as paid |
 | **Minor** | The stored birthday places the rider under 18 on race day |
 
 Two rules keep the colour worth reading.
@@ -196,6 +202,9 @@ running in race-morning mode, and it adds four things:
 
     The number comes from the race's day-of rate where one is set, and otherwise
     from whatever price tier resolves today, rather than refusing to quote.
+
+    A rider entering several races pays each race's own price. Type over one to
+    change it, or fill in **Same price for every race** to charge one price.
   </Step>
   <Step title="The rules this entry would cross, named">
     Registration closed. The race is full. There are people on the waitlist who

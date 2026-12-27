@@ -4,7 +4,7 @@ description: "Check who can manage events, change entries, and work on results."
 icon: "user-lock"
 ---
 
-If a tool is missing, check which account you’re using and whether you opened the event through an operator link. Your organization permissions and timing link can give you different access.
+If a tool is missing, check which account you’re using and whether you opened the event through a crew link. Your organization permissions and crew link can give you different access.
 
 ## Account
 
@@ -33,9 +33,9 @@ Access is made of three things:
 
 | Permission | Lets them |
 |---|---|
-| **Create events** | Create new events and clone existing ones. |
-| **View events** | Open events, races, categories, questions and pages. Almost everything else needs this too. |
-| **Edit events** | Change event details, races, categories, questions, the event page and custom pages. |
+| **Create events** | Create new events and copy existing ones. |
+| **View events** | Open events, races, race groups, questions and pages. Almost everything else needs this too. |
+| **Edit events** | Change event details, races, race groups, questions, the event page and custom pages. |
 | **Publish & delete events** | Submit for review, and delete events. |
 | **View registrations** | See who is registered, licences, start lists and reports. |
 | **Manage registrations** | Add, edit, move, transfer and cancel registrations. |
@@ -53,7 +53,7 @@ Access is made of three things:
 | **Messaging** | Email and text riders, organization-wide or per event. |
 | **Analytics** | View organization, event and pricing analytics. |
 | **Imports** | Import contacts, registrations and results. |
-| **Pricing** | Price schedules, templates and discount codes. |
+| **Pricing** | Price schedules and discount codes. |
 | **Refunds** | Refund registrations, plates and merch orders. |
 | **Series & plates** | Series, bundles and series plates. |
 | **Recurring events** | Create and roll over recurring events. |
@@ -105,6 +105,8 @@ number of affected entries before confirming.
 | **Refund all** — submit refunds for eligible paid entries on an event or race | [Editing and refunds](/organizers/registrations/editing-and-refunds) |
 | **Clear entries → Everything** — delete every registration on an event | [Test entries](/organizers/events/test-entries) |
 
+The owner can also [transfer or delete the organization](/organizers/organization/settings-team#transfer-ownership).
+
 Clearing **test entries only** is routine setup work, so anyone with
 **Manage registrations** can do that one.
 
@@ -113,20 +115,20 @@ Support may need to verify ownership and authority before taking action.
 
 ## Timing access
 
-Timing links grant access to a specified timing session. Give each operator the
-role they need and revoke links that are no longer in use. See
+Crew links grant access to one event's timer. Give each operator the
+role they need and turn off links that are no longer in use. See
 [Who can do what](/timing/crew/roles).
 
 | Role | Capabilities |
 |---|---|
 | **View** | Watch the timing screen, change nothing. |
-| **Timer** | Record finishes, add day-of riders, undo their own entries. |
-| **Marshal** | Above, plus DNF / DNS / DSQ and typing times in by hand. |
-| **Admin** | Above, plus finalize and reopen the timing session. |
+| **Timer** | Record starts and finishes, undo what their own link recorded. |
+| **Marshal** | Above, plus DNF / DNS / DSQ, typing times in by hand, adding unidentified riders, and undoing other people's actions. |
+| **Admin** | Above, plus lock and reopen timing. |
 | **Refund** | Reserved for a future release. |
 
-Publishing results, changing live visibility, and issuing or revoking timing
-links require the appropriate organization access. A timing link does not
+Publishing results, changing live visibility, and creating or turning off crew
+links require the appropriate organization access. A crew link does not
 grant those organization permissions. Anyone holding a valid link can use
 its assigned role, so share it only with the intended crew member.
 

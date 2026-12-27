@@ -52,9 +52,10 @@ Extra columns are ignored.
 
 ## Importing a file from a race that already happened
 
-Reads that predate the recorded start are held for review. The panel can
-suggest moving the start to the first crossing in the file so those reads can
-be applied.
+Reads from before the recorded start are kept but not counted. The panel says
+how many there are and offers **Start the race from this file**, which moves the
+start to the first crossing in the file. If riders were just rolling over the
+mat before the gun, ignore it.
 
 Check that proposed time against the actual gun before accepting it. A first
 read can be a warm-up, a start-line read, or a finish well after the gun; it does
@@ -69,8 +70,8 @@ backup record when the suggested time is wrong, then review the imported results
     The watcher stores its file position in this browser. That position can
     be lost if browser data is cleared.
 
-    **Reset cursor** re-reads the file from the top. Duplicate detection
-    recognizes matching read identifiers, but changed timestamps, bib mappings,
+    **Reset cursor** re-reads the file from the top. Reads already recorded
+    aren't added twice, but changed timestamps, bib mappings,
     or file contents can produce different records. Check the resulting counts
     and any duplicate flags.
   </Accordion>
@@ -79,7 +80,8 @@ backup record when the suggested time is wrong, then review the imported results
     Reads are matched to bibs on those start lists.
   </Accordion>
   <Accordion title="Unknown bibs need attention" icon="circle-question">
-    Reads for bibs outside the start lists are held. The panel lists those
+    Reads for bibs outside the start lists are held on this device, and a reload
+    doesn't lose them. The panel lists those
     bibs and offers **Add riders as unidentified** so you can keep their
     crossings and identify them later. Tags with no bib need to be mapped
     in the reader software.

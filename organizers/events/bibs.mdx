@@ -4,45 +4,59 @@ description: "Assign numbers to riders and check for conflicts."
 icon: "hashtag"
 ---
 
-Open **Race day → Bibs & plates**. Each row shows one race entry.
+Open **Race day → Bibs**. Each row shows one race entry.
 A bib identifies a rider at this event. A series plate stays with the rider
 for the season. Check which number the race uses before handing out bibs.
 
 <Frame>
-  <img src="/images/orgs/bibs.webp" alt="Bib Assignments with two of four entries assigned and a bib source selector for each race" />
+  <img src="/images/orgs/bibs.webp" alt="Bib table with two of four entries assigned and a bib source selector for each race" />
 </Frame>
 
-## Bib source per race
+## Where bibs come from
 
-Under **Bib source per race**, choose how each race gets its numbers.
+Under **Where bibs come from**, choose how each race gets its numbers. Most
+races use event numbers.
 
 | Option | Number used on race day |
 |---|---|
-| **Manual only** | The number assigned at this event |
-| **Series only** | The rider's [series plate](/organizers/series/series-plates), even if someone assigned an event bib |
-| **Manual, fall back to series** | The event bib if assigned, otherwise the series plate |
+| **Event numbers** | The number assigned on this page |
+| **Season plates only** | The rider's [season plate](/organizers/series/series-plates). Numbers assigned on this page are ignored |
+| **Event numbers, then season plates** | The number assigned here, or the season plate for riders without one |
 
-## Auto-assign
+A **Season plate** label marks a number that comes from the season. Change that
+plate on the series.
 
-Select **Auto Assign** to fill missing numbers. Under **Bib scope**, choose
-how many numbers a rider needs.
+## Auto assign
+
+Select **Auto assign** to fill missing numbers. Riders with a bib or a season
+plate keep it, and no number is used twice. Under **Bib scope**, choose how many
+numbers a rider needs.
 
 - **Same bib across all races** gives a rider one number for the whole event.
-- **Different bib per group** lets a rider keep the same number within a group.
+- **Different bib per race group** gives a rider one number within each [race group](/organizers/races/races-list).
 - **Different bib per race** gives each entry its own number.
 
 <Frame>
-  <img src="/images/events/auto-assign.webp" alt="Auto Assign Bib Numbers with Same bib across all races and Sequential selected" />
+  <img src="/images/events/auto-assign.webp" alt="Auto assign dialog with Same bib across all races and sequential order selected" />
 </Frame>
 
-Choose one race or leave **All Races** selected. Enter **Start Number**, pick
-**Sequential** or **Random**, and select **Assign Numbers**.
+Choose one race or leave **All races** selected. Enter **Start number**, set
+**Order** to **In order** or **Random**, and select **Assign bibs**.
+
+The confirmation says how many bibs were assigned and why anyone was left out:
+
+- Their race uses season plates only, and they don't have one yet.
+- You numbered by race group, and their race isn't in one.
+- The rider hasn't finished their entry details.
 
 ## Assign or change one bib
 
-Find the rider and select **Assign** or **Change**. Enter the **Plate Number**.
-Choose **Whole event**, **This group** if available, or **Just this race**.
-Select **Assign Bib**.
+Find the rider and select **Assign** or **Change**. Enter the **Bib**.
+Choose **Whole event**, **This race group** if available, or **Just this race**.
+Select **Assign bib**.
+
+If the rider has a season plate, a bib set here replaces it for this event only.
+In a race that uses season plates only, a bib set here won't show.
 
 <Frame>
   <img src="/images/events/assign-bib.webp" alt="Assign Bib Number dialog for a rider in Open with three scope options" />
@@ -53,8 +67,10 @@ a number for the whole event.
 
 ## Handing out plates on the day
 
-Use **Assign & print labels** when you have a stack of numbered plates at
-check-in. See [Plate labels](/organizers/events/plate-labels).
+Use **Bib desk** when you have a stack of numbered plates at
+check-in. See [Plate labels](/organizers/events/plate-labels). You can also
+select **No bib** beside a rider at the [check-in desk](/organizers/events/check-in)
+to give them a number.
 For walk-ups, check the suggested number before giving a returning rider
 another plate.
 

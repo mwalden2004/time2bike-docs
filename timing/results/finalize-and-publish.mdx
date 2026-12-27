@@ -1,28 +1,28 @@
 ---
-title: "Finalize & publish"
-description: "Review flagged results, lock timing, and publish results on the event page."
+title: "Lock & publish"
+description: "Review flagged results, lock timing, publish, and mark races official."
 icon: "circle-check"
 ---
 
 Lock timing when you've finished checking results. This stops new timing
-entries until you reopen the session. Publish when you're ready to show
-the results on the event page.
+entries until you reopen it. Publish when you're ready to show the results on
+the event page. Locking is optional, and you can publish without it.
 
 Follow your event’s result-review and protest process when deciding when to
-finalize and publish. These controls do not certify a result: official approval
+lock and publish. These controls do not certify a result: official approval
 rests with the organizer or sanctioning body. See the
 [timing and results terms](https://time2.bike/legal/terms#results).
 
-## Before you finalize
+## Before you lock timing
 
 <Steps>
   <Step title="Press Stop on each race">
-    Stops the clock. Review results and make permitted corrections before finalizing.
+    Stops the clock. Review results and make permitted corrections before locking.
   </Step>
   <Step title="Work through anything flagged">
     Review the issues the screen flags, and compare the list with your backup:
 
-    - A rider recorded **twice**. Pick which time is right.
+    - A rider recorded **twice**. Both times are listed. Choose **Use this one** on the right one.
     - A finish **awaiting start**, meaning nobody pressed Start for that race.
     - Riders with a recorded start but no finish. Check for a missed time or
       withdrawal before assigning DNF.
@@ -45,10 +45,10 @@ rests with the organizer or sanctioning body. See the
 </Tip>
 
 <Frame>
-  <img src="/images/timing/review-flags.webp" alt="Finalize review with two flagged demo results to check" />
+  <img src="/images/timing/review-flags.webp" alt="Timing review with two flagged demo results to check" />
 </Frame>
 
-## Finalize
+## Lock timing
 
 <Frame caption="Timing is open here. Review any flagged records before you lock it.">
   <img src="/images/timing/results-tools.webp" alt="Results and exports with Results PDF and Review and lock timing" />
@@ -57,35 +57,77 @@ rests with the organizer or sanctioning body. See the
 Click **Results → Review and lock timing…** to review the results before locking them.
 The review lists flagged times, unidentified riders, duplicate bibs within a race,
 and riders without a recorded outcome. Select a result to open its correction
-controls. You decide whether a missing outcome means DNS, DNF, or a missed time.
+controls. Use **Previous** and **Next** to work through the list. You decide
+whether a missing outcome means DNS, DNF, or a missed time.
 
-Assign or discard unidentified crossings before finalizing. Then choose
-**Finalize**. The server rejects new timing actions while the session is
-finalized. An offline device can still hold queued actions, which is why you
+Assign or discard unidentified crossings before locking. Then choose
+**Lock timing**. The server refuses new timing actions while timing is
+locked. An offline device can still hold queued actions, which is why you
 need to check each device first.
 
-Finalization needs the **admin** timing role or organization access. Publishing
-requires organization access; a volunteer timing link cannot publish.
+Locking needs the **admin** timing role or organization access. Publishing
+requires organization access; a crew link cannot publish.
 
-**Made a mistake?** Click **Results → Reopen timing…**, fix it, and finalize
-again. Reopening returns the session to *stopped* without resetting its timing
-data. It does not recover records previously removed by a reset or lost before upload.
+**Made a mistake?** Click **Results → Reopen timing…**, fix it, and lock it
+again. Reopening returns timing to *stopped* without resetting anything
+recorded. It does not recover records previously removed by a reset or lost before upload.
 
 ## Publish
 
-Open **Sharing → Publish results…**. Publishing has two effects.
+Open **Sharing → Publish results…**. Before you confirm, the dialog counts the
+finishers and the DNF, DNS, and DSQ results. It also warns you about riders
+still on course, crossings waiting for a rider, and actions this device hasn't
+uploaded. Publishing has two effects.
 
 - Puts results on your public event page, at the same **Results** link
   spectators were already watching.
 - Adds each result to that rider's profile and race history.
 
+You can publish while riders are still out. The page keeps updating as you
+record, and corrections you make later show up there too.
+
 Check the public page after publishing. Publication is separate from notifying
 riders; follow your event’s results-announcement process.
 
-**Sharing → Unpublish results…** removes this session’s published results from the event’s result
-records. Check the public page afterwards; other imported results or live-sharing
+### When a published race stops being live
+
+A published timer still shows as live while a race is running or paused. It
+stops being live when any of these happens:
+
+- Its races are stopped, or timing is locked.
+- Every race in it is marked official.
+- 36 hours pass since the last start or since you published.
+
+### Unpublish
+
+**Sharing → Unpublish results…** takes this timer's results off the public page.
+Nothing recorded is deleted, and you can publish again. Any race you marked
+official needs marking again.
+
+Check the public page afterwards; other imported results or live-sharing
 settings can still make event results visible. Copies already downloaded or
 shared by spectators are not recalled.
+
+## Mark a race official
+
+Published results start as **Provisional**. When your protest process is done:
+
+1. Open **Results** and find **Official status**.
+2. Choose **Mark official** beside the race, then confirm.
+
+The public page and exports stop saying provisional for that race. Later
+corrections keep the status. Choose **Set back to provisional** if you need to
+reverse it; the results stay public.
+
+**Mark the whole event official** covers every published result on the event,
+including imported ones. Locking timing doesn't make a race official.
+
+## Edit published results in timing
+
+Results that come from the timer can only be corrected on the timing screen.
+On the event's results list, those rows show **Open timing** in place of the edit
+and remove buttons. **Revert to draft** leaves them public too. To take them down, unpublish
+the timer.
 
 ## What riders and spectators see
 
@@ -96,14 +138,14 @@ shared by spectators are not recalled.
 
 ## Handling a protest after publishing
 
-1. Click **Reopen timing…**. If the results are still published this takes them
-   off the site first, and the dialog says so before you confirm.
-2. Check the public page after reopening, then review the timing devices.
-   Reopening puts the session back to *stopped*; no race starts running again on
-   its own.
-3. Make the correction using the available timing records and your backup
-   evidence. The result menu does not provide an expanded audit-history view.
-4. Finalize and publish again.
+1. If you want the results down while you work, use **Sharing → Unpublish
+   results…** first. Otherwise they stay public, and each correction updates the
+   page as you make it.
+2. If timing is locked, click **Results → Reopen timing…**. No race starts
+   running again on its own.
+3. Select the rider and choose **Show history** to see what was recorded, when,
+   and by whom. Make the correction using those records and your backup evidence.
+4. Lock timing again. Publish again if you unpublished.
 
 ## Next
 

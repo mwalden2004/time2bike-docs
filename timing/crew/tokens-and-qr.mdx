@@ -1,45 +1,47 @@
 ---
-title: "Tokens & QR codes"
+title: "Crew links & QR codes"
 description: "Give a volunteer access to a timer with a link or QR code."
 icon: "qrcode"
 ---
 
-A **timing link** grants event timing access on a supported device. Your
+A **crew link** grants event timing access on a supported device. Your
 volunteer scans a QR code and starts timing, without needing an account or password. The link exposes the event’s timing
 roster and results, so share it privately with the intended operator.
 
 <Frame caption="This example code won’t open a timer.">
-  <img src="/images/timing/qr-invite.webp" alt="Example operator token QR code for joining a timing session" />
+  <img src="/images/timing/qr-invite.webp" alt="Example crew link QR code for joining a timing session" />
 </Frame>
 
 ## Create one
 
 <Steps>
-  <Step title="Open Sharing → Operator tokens">
-    Use your organization account with the required event access. Volunteer
-    timing links, including those with **Admin**, cannot issue more links.
+  <Step title="Open Sharing → Crew links">
+    Use your organization account with the required event access. Crew links,
+    including those with **Admin**, cannot create more links.
   </Step>
-  <Step title="Click Issue new token">
+  <Step title="Click New crew link">
     Fill in:
 
     | Field | What to put |
     |---|---|
     | **Label** | For you, not them — "Finish line phone 1", "Backup phone" |
     | **Roles** | What they're allowed to do. **Timer** for most volunteers — see [Who can do what](/timing/crew/roles) |
-    | **Expires in** | Hours from now. Allow time after the event for devices to finish syncing |
-    | **Allowed races** | Optional. Restricts which races their timing actions can target |
+    | **Expires in (hours)** | Hours from now. Allow time after the event for devices to finish syncing |
+    | **Restrict to specific races** | Optional. Limits which races their timing actions can target. If you tick it, choose at least one race |
+
+    Then choose **Create link**.
   </Step>
   <Step title="Save the QR code before you close the dialog">
     You see the link and QR code **once**. Screenshot it, print it, or copy it
     somewhere now.
 
-    If you lose it, revoke it and issue another. Preserve any queued records
+    If you lose it, turn it off and create another. Preserve any queued records
     on a device using the old link and confirm upload with replacement access.
   </Step>
 </Steps>
 
 <Tip>
-  Issue one link **per phone**, not per person. If a volunteer's phone dies and
+  Create one link **per phone**, not per person. If a volunteer's phone dies and
   they borrow another, you want to be able to switch off the dead one without
   cutting off everyone else.
 </Tip>
@@ -51,7 +53,7 @@ Ask them to check the event and role and try the assigned controls before the st
 
 ## What your volunteer sees
 
-After scanning the code, check the organization, event, and device label.
+After scanning the code, check the organization, event, link name, and races.
 Choosing **Continue to Live Timing** replaces the current Time2Bike sign-in in
 that browser. Use a separate browser profile if you also need organizer access.
 
@@ -65,29 +67,38 @@ again. Otherwise you'll need the link again if you reload or close the tab.
 The browser stores the link locally while that data is retained. Keep a copy
 available, check its expiry, and test offline access before leaving coverage.
 
+### If the link doesn't open
+
+| Message | What to do |
+|---|---|
+| **This crew link has expired** | Ask the organizer for a new crew link |
+| **This crew link was turned off** | Ask the organizer for a new crew link |
+| **This crew link is not valid** | Check you opened the whole link, or ask for a new one |
+| **Could not check this link** | Check your connection and choose **Try again** |
+
 ## Switching one off
 
-Click **Revoke** next to the link. Subsequent authenticated requests using it
-are rejected. Cached information can remain on an open or offline device;
-revocation does not erase it remotely.
+Open **Sharing → Crew links**, click the **Turn off** bin beside the link, and
+confirm. Anyone using it is locked out. Information already loaded can remain on
+an open or offline device; turning the link off does not erase it remotely.
 
-Revocation does not delete uploaded timing records. It can prevent a device’s
+Turning a link off does not delete uploaded timing records. It can stop a device’s
 queued actions from uploading, so coordinate replacement access and preserve
 its local records when timing is still in progress.
 
-## What a timing link can't do
+## What a crew link can't do
 
 - Grant general organization membership.
-- Publish or unpublish results, or change live sharing.
+- Publish or unpublish results, mark a race official, or change live sharing.
 - Reset timing data.
-- Issue or revoke other timing links.
+- Create or turn off other crew links.
 
-An **Admin** timing link can configure the session and finalize or reopen it.
+An **Admin** crew link can configure timing and lock or reopen it.
 Other recording and correction permissions depend on the assigned roles. See
 [Who can do what](/timing/crew/roles).
 
 ## Next
 
 <Card title="Race-day runbook" icon="clipboard-list" href="/timing/race-day">
-  Where issuing links fits into the rest of race week.
+  Where creating links fits into the rest of race week.
 </Card>

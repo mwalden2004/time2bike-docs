@@ -94,15 +94,8 @@
               "teams/roster",
               "teams/invites-and-codes",
               "teams/applications",
-              "teams/emergency-info"
-            ]
-          },
-          {
-            "group": "League season",
-            "pages": [
-              "teams/league",
-              "teams/league-riders",
-              "teams/coach-requirements"
+              "teams/emergency-info",
+              "teams/announcements"
             ]
           },
           {
@@ -301,6 +294,47 @@
             "pages": [
               "timing/how-times-stay-accurate",
               "timing/history-and-audit"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Leagues",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "leagues/overview"
+            ]
+          },
+          {
+            "group": "Running a league",
+            "pages": [
+              "leagues/set-up",
+              "leagues/seasons",
+              "leagues/teams",
+              "leagues/members",
+              "leagues/races",
+              "leagues/standings",
+              "leagues/dues",
+              "leagues/public-page",
+              "leagues/announcements",
+              "leagues/discipline"
+            ]
+          },
+          {
+            "group": "In a league",
+            "pages": [
+              "teams/league",
+              "teams/league-riders",
+              "teams/coach-requirements",
+              "leagues/riders"
+            ]
+          },
+          {
+            "group": "For organizers",
+            "pages": [
+              "leagues/get-sanctioned"
             ]
           }
         ]

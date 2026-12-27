@@ -1,11 +1,11 @@
 ---
-title: "Event settings"
-description: "Choose who can see the event and which organizations can help run it."
+title: "Event details and visibility"
+description: "Set dates, time zone and co-hosts, and choose who can see the event."
 icon: "gear"
 ---
 
-Use **Event details** for the venue, sanctioning and co-hosts. Open
-**Publishing & visibility** to request publication or change who can open the event.
+Use **Event → Event details** for dates, venue, sanctioning and co-hosts. Open
+**Event → Publishing & visibility** to request publication or change who can open the event.
 
 <Frame caption="Choose who can find the event after approval.">
   <img src="/images/events/event-status.webp" alt="Draft event showing Public and Unlisted options, a test entry warning and Submit for review" />
@@ -51,16 +51,43 @@ Registration is closed and the public event page is unavailable. If you want
 spectators to keep accessing an event's results, review its public page before
 changing it to **Archived**.
 
+## Web address
+
+**Web address** sets the short link, such as `time2.bike/spring-classic`. If you
+change it, links that use the old one stop working. See [Web addresses](/platform/slugs).
+
+## Time zone
+
+Every date and time on the event is shown in its **Time zone**. This card saves
+on its own, so **Save changes** doesn't affect it. Pick the zone, choose what
+happens to start times, closing times and volunteer shifts, then select
+**Change time zone**.
+
+| Option | Use it when |
+|---|---|
+| **Keep clock times** | The zone was set wrong. An 8:00 AM start stays 8:00 AM. |
+| **Keep exact moments** | The times are right and should only read differently in the new zone. |
+
+You can't change the zone once timing has started. Only the owning organization
+can change it.
+
+## Age groups
+
+Riders' ages are measured on the event's start date by default. Choose
+**A fixed date for this event** to use another date. When you save a new date,
+Time2Bike asks whether to update riders already entered. Select **Update riders**
+to move them, or **Not now** to use the new rule for new entries only.
+
 ## Postponing or cancelling
 
 Changing the date here does not email anyone. To move or call off an event, use
 [Postpone or cancel](/organizers/events/postpone-or-cancel).
 
-## Permitting & sanctioning
+## Permits and sanctioning
 
-If your event is sanctioned, set the **Permit issuer** and (optionally) **Permit ID** here. Supported issuers: `USAC`, `UCI`, `T2B`, or a `CUSTOM` issuer name you provide.
+If your event is sanctioned, choose the body under **Sanctioned by** and (optionally) enter the **Permit ID** here. Choose USA Cycling, UCI, or a custom body you name.
 
-Setting a permit issuer:
+Setting a sanctioning body:
 
 - Adds a **Sanctioned** badge to the public event page.
 - Enables the **License** check on the registration **Review & Pay** step. See
@@ -71,10 +98,13 @@ Setting a permit issuer:
 Selecting UCI disables one-day license purchase in Time2Bike. Confirm the
 license requirements for your event with the relevant sanctioning body.
 
+**A league on Time2Bike** works differently. You send the league a request, and nothing changes
+until it approves. See [Have a league sanction your event](/leagues/get-sanctioned).
+
 ## Collaborating organizations
 
 <Frame>
-  <img src="/images/events/event-cohosts.webp" alt="Co-hosting Organizations with one collaborator" />
+  <img src="/images/events/event-cohosts.webp" alt="Co-hosting organizations with one collaborator" />
 </Frame>
 
 You can give another organization editing access to this event by entering
@@ -87,4 +117,21 @@ Collaborators can edit everything except settings/billing-level fields. Useful f
 - Two clubs co-presenting a race.
 - A timing company managing race-day data on your behalf.
 
-Only the owning organization (the one that created the event) shows in the **Event owner** label; collaborators see the event in their own dashboard alongside their owned events.
+Only the owning organization (the one that created the event) shows in the **Event owner** label; collaborators see the event in their own dashboard alongside their owned events. Only the owner can change the co-host list.
+
+## Copy or delete an event
+
+Under **Copy or delete**, choose **Copy event** to start a different event from
+the same races, race groups and questions. The copy is a draft. Registrations,
+results and the web address are not copied. To run the same event again, use
+[Schedule the next one](/organizers/events/recurring-events#scheduling-the-next-one).
+
+Deleting takes the event off your dashboard and public pages, and closes
+registration. Only the owning organization can delete, and you need to contact
+support to get an event back.
+
+<Warning>
+  You can't delete an event that has paid entries. Use
+  [Postpone or cancel](/organizers/events/postpone-or-cancel) to tell riders and
+  handle their refunds.
+</Warning>

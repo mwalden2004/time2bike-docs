@@ -5,8 +5,7 @@ icon: "gear"
 ---
 
 The **Settings** tab is admin-only. Everything on it saves with the **Save
-changes** button at the bottom, except the join codes and league affiliation,
-which act immediately.
+changes** button at the bottom, except the join codes, which act immediately.
 
 <Frame>
   <img src="/images/teams/settings.webp" alt="Basic info and visibility and joining settings." />
@@ -36,7 +35,7 @@ which act immediately.
 |---|---|
 | **Invite only** | Only via an invite you send |
 | **Application required** | Anyone can apply; an admin decides. Puts an **Apply to join** button on your public page |
-| **Open** | Anyone can join instantly |
+| **Open** | Anyone signed in can add their rider without being checked, from the **Join team** button on your public page. They can then see the full roster and the practice schedule |
 
 <Note>
   The join code works **regardless of join policy**, because holding the code
@@ -52,18 +51,11 @@ which act immediately.
 Two separate codes, each with its own card:
 
 - **Join code** — your rider code. Generate it, copy it, copy the share link,
-  choose what role it grants, disable it, or rotate it.
+  choose what role it grants, disable it, or replace it.
 - **Staff join code** — for coaches and managers, off until you turn it on.
 
 Full detail in [Invites & join codes](/teams/invites-and-codes).
 
-## League affiliation
-
-Select **Find a league to join** to apply for a season. For an existing affiliation, open **League**. See [Join a league](/teams/league).
-
-<Frame caption="An unaffiliated team can start from Settings.">
-  <img src="/images/teams/affiliation.webp" alt="League affiliation card with Find a league to join" />
-</Frame>
 
 ## Branding
 
@@ -72,16 +64,24 @@ Select **Find a league to join** to apply for a season. For an existing affiliat
 </Frame>
 
 - **Logo** — square image works best.
-- **Banner** — wide image, around 1600×400.
+- **Banner** — wide image, around 1600×400. A **Header image** set under **Public page** replaces it there.
 
 Both are used on your public page, in the team management header, and on the
 team card in your teams list.
 
-## Danger zone
+## Admins and ownership
 
-**Delete team** removes the team from normal access and public pages. It does
-not erase all associated records or copies already downloaded. You're asked for
-an optional reason.
+This card lists the owner and admins. Only the owner can change it.
+
+- **Add an admin** — choose someone on the roster who has an account. To add someone new, send an admin invite from **Invites**. Admins can change settings, manage the roster and see emergency details.
+- **Remove admin** — they keep their place on the roster.
+- **Transfer ownership** — choose the new owner and type the team name to confirm. They take full control. You stay on as an admin, and only they can give the team back.
+
+## Delete the team
+
+Only the owner sees **Delete team**. Members lose access right away. Their own
+profiles and results stay. Deleting does not erase all associated records or
+copies already downloaded. You're asked for an optional reason.
 
 <Warning>
   There's no self-service undo. If you delete a team by mistake, contact
@@ -94,11 +94,12 @@ an optional reason.
 | | Owner | Admin | Member |
 |---|---|---|---|
 | Edit settings | ✅ | ✅ | – |
-| Generate / rotate codes | ✅ | ✅ | – |
-| See and copy the join link | ✅ | ✅ | – |
+| Generate / replace codes | ✅ | ✅ | – |
+| See and copy the join link | ✅ | ✅ | ✅ |
 | Manage the roster | ✅ | ✅ | – |
-| Remove their own profiles | ✅ | ✅ | ✅ |
-| Delete the team | ✅ | ✅ | – |
+| Remove their own riders | ✅ | ✅ | ✅ |
+| Add or remove admins | ✅ | – | – |
+| Transfer or delete the team | ✅ | – | – |
 
 ## Next
 

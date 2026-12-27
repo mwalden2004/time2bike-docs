@@ -1,10 +1,11 @@
 ---
 title: "Editing & refunds"
-description: "Correct an entry or refund a rider."
+description: "Correct an entry, move or transfer it, refund a rider, or remove them."
 icon: "pen-to-square"
 ---
 
-Open any registration from **Event → Participants** to edit or refund it.
+Open **Event → Participants** and use the menu at the right of an entry's row.
+You need the **Manage registrations** permission, and **Refunds** to send money back.
 
 <Frame caption="Verify the race and payment status before saving a change.">
   <img src="/images/organizers/editing-and-refunds.webp" alt="Edit registration dialog showing race, status, payment, and profile editing limits" />
@@ -12,15 +13,48 @@ Open any registration from **Event → Participants** to edit or refund it.
 
 ## Edit a registration
 
-Click the pencil icon (**Edit registration**) to change the race, status, recorded amount paid, internal notes, or team / club. Changing the status does not issue a refund.
+Choose **Edit** to change the status, amount paid, notes, or team / club.
 
-You can also edit personal details for a profile that has not been claimed by an account. If a registered user owns the profile, the dialog explains that only that rider can change their personal details.
+- **Status** can be **Confirmed (paid)**, **Payment pending** or **Cancelled**. Changing it never sends a refund. You can't cancel an entry here while its card payment can still be refunded. Refund it, or [remove the entry](#remove-an-entry) and choose what happens to the money.
+- **Amount paid (USD)** can only be changed on entries that weren't paid by card. For a card payment, use **Refund** to give money back.
+- To change the race, use [Move to another race](#move-to-another-race).
 
-Click **Save Changes** to apply your edits. Edit a bib directly from the **Bib** cell in the table.
+You can also edit personal details for a rider who doesn't have their own account. If the rider manages their own profile, only they can change their details. When you correct a birthday, the entry's age group is worked out again.
+
+Click **Save changes** to apply your edits. Edit a bib directly from the **Bib** cell in the table.
+
+## Move to another race
+
+You can't move or transfer an entry while its payment is pending. Record the payment
+or choose **Waive payment** first.
+
+Use **Move to another race** for a confirmed entry that should be in a different
+race at the same event. Choose the race under **Move to** and compare what the
+rider paid with the new race's price.
+
+| If the rider | You can |
+|---|---|
+| Owes more | Choose **Don’t charge the difference**, or record it as paid by hand after you take the money yourself. |
+| Overpaid | Refund the difference to the card they paid with, or choose **Don’t refund the difference**. |
+
+The rider's saved card is never charged for a move. The refund is the entry
+price difference only, up to what is still refundable, and it needs the
+**Refunds** permission. If the refund fails, the rider has still moved. The page
+tells you, and you can refund them from their row.
+
+Then choose the bib:
+
+- **Keep the current bib** is the default.
+- **Use the new race’s numbers** gives the bib the new race or its group would assign.
+- **Choose a bib** lets you type one. You can't use a number someone else wears in that race.
+
+If the race is full, tick the box to move them in anyway. A rider who leaves a
+relay race also leaves their relay team. Select **Move rider** to finish.
 
 ## Refunds
 
-Open the **Refund** action.
+Open the **Refund** action. It appears on entries paid by card that still have
+money to return. If the rider paid you another way, pay them back yourself.
 
 - **Full refund** — submits the remaining refundable amount to the original
   payment method. This can be less than the total charge.
@@ -40,8 +74,9 @@ The registration changes to `refunded` when its refundable balance is exhausted.
 A partial refund can leave an amount still refundable. Check the refund record
 and Stripe payment status before telling the rider it is complete.
 
-Bank processing times vary. Refunds can remain pending or fail; if a request
-times out or its result is unclear, check Stripe before retrying. See
+Bank processing times vary. If Stripe doesn't answer, the refund may still have
+gone through. The amount stays held, so check it on the
+[Refunds](/organizers/pricing/refunds) page before you try again. See
 [Stripe's refund guidance](https://docs.stripe.com/refunds).
 
 ## When a rider asks to cancel
@@ -63,10 +98,32 @@ To answer one:
 - **Refund** from the panel or the row action. Refunding closes the request automatically and the rider's dashboard shows what came back.
 - **Mark handled** when you are not refunding, or have already sorted it by email. You can leave a note; the rider sees it on their dashboard.
 
-## Transfer
+## Transfer to another rider
 
-The **Transfer** action moves the registration's race entry from one rider account to another. Payments stay with the original payer; only the racer identity changes. Confirm that the transfer is permitted under your event's rules.
+Use **Transfer to another rider** to give one confirmed entry to someone else.
+Check that your event's rules allow it.
 
-## Delete
+1. Enter the **New rider’s name** and **New rider’s email**, then select **Transfer entry**.
+2. The new rider gets an email with a link to add their details and sign the waiver. If the email doesn't go out, copy the link and send it yourself.
+3. The entry shows **Details needed**, and the waiver as outstanding, until they finish.
 
-Manager-only. Removes the registration record. The Stripe charge is **not** automatically refunded — issue the refund first if needed.
+The payment stays with whoever paid, and any refund goes back to them. The first
+rider's waiver, answers, team and check-in come off the entry. If a one-day
+license was already filed for the first rider, correct it with the sanctioning
+body.
+
+You can't transfer an entry after the rider has a result in that race. If they're
+checked in, undo the check-in first.
+
+## Remove an entry
+
+**Remove entry** takes the rider off the start list and opens their place. If the
+race has a waitlist, the next rider is offered the spot.
+
+If part of a card payment can still be refunded, choose what happens to it:
+
+- **Refund and remove** sends back the amount shown on the button, then removes the entry. If the refund is refused, the entry stays. The service fee is not refunded.
+- **Remove without refund** keeps the money.
+
+Money recorded by hand is never refunded for you. Return it yourself if you need
+to. If a rider may still be checking out, wait a day before removing their entry.

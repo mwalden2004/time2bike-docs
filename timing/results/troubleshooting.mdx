@@ -28,11 +28,32 @@ Open **Sync status** and read the reason. A refused action stays on this device
 until you address it. [Export a backup and review the action](/timing/hardware/offline-and-sync#when-a-record-wont-upload)
 before retrying or discarding it.
 
-## A volunteer's device says "session not found"
+## The timer says actions are not saved to this device yet
 
-Check that the link belongs to this event and has not expired or been revoked.
-An organization operator can issue a replacement from **Sharing → Operator tokens**. Keep the original device and any queued actions available; confirm
-that they upload with valid access before putting it away.
+The device couldn't write to its own storage. The banner lists when each action
+was pressed. **Keep the page open**: the times exist only there.
+
+1. If the banner says the device is out of storage, free some space.
+2. Choose **Retry**. The actions are saved with their original times.
+3. If retrying keeps failing, choose **Download backup (JSON)** and write the times down.
+
+**Discard** deletes those times for good. They can't be recovered.
+
+## A volunteer's crew link doesn't work
+
+The page says whether the link has expired, was turned off, or isn't valid. An
+organization member can create a replacement from **Sharing → Crew links**.
+
+If a timer that was already open says **You are signed out, or your crew link has
+ended**, anything recorded on that device is still saved there. Keep the device
+and any queued actions available. Confirm that they upload with valid access
+before putting it away.
+
+## A race didn't start automatically
+
+Automatic start only works while an operator has the timer open. If nobody did,
+the timer says the race did not start automatically. Choose **Set start time**
+and enter when it actually started.
 
 ## Nobody pressed Start
 
@@ -42,21 +63,31 @@ backup record. Review the recalculated elapsed times.
 Pressing **Start race** now stamps the current time. If riders already finished,
 it does not reconstruct their earlier start.
 
+## Somebody stopped the race too early
+
+Choose **Resume recording**. The race keeps its original start time, so nobody's
+time changes. **Restart race…** is for running the race again: it sets a new
+start and re-times every finish against it.
+
+## A time was captured but the bib was wrong or shared
+
+The timer holds the time until you choose the rider. See
+[Times waiting for a rider](/timing/screen/corrections#times-waiting-for-a-rider).
+
 For a wave nobody released, use the wave board’s clock control. See
 [Waves](/timing/screen/waves).
 
 ## Finishes went into the wrong race
 
 Select the correct race for new recordings. Preserve the original crossing times
-before correcting the misplaced entries. Reassignment, where available, keeps
-the crossing time; deleting and re-recording stamps a new action time.
+before correcting the misplaced entries. Deleting and re-recording stamps a new action time.
 Use a verified elapsed time when making a manual correction.
 
 ## Two devices recorded the same rider
 
-A separate second finish can produce a **duplicate** flag. Compare the candidate
-records and finish-judge evidence, then correct the result. The flag itself does
-not identify which recording is right.
+Open the rider's result. **Two finish times recorded** lists both. Compare them
+with the finish judge's record and choose **Use this one** on the right time. This
+needs marshal or higher access.
 
 ## The queued count is not going down
 
@@ -105,25 +136,26 @@ Set the device to stay awake while plugged in, where supported. The timing scree
 requests a wake lock, but browser support and device settings affect whether it
 is granted.
 
-## I finalized too early
+## I locked timing too early
 
-With the required access, reopen the session, correct it, and finalize again.
-Check all devices for queued actions and republish if appropriate. Reopening
+With the required access, choose **Results → Reopen timing…**, make the
+correction, and lock it again. Check all devices for queued actions. Published
+results stay public the whole time and update as you correct them. Reopening
 does not restore data removed by a reset.
 
 ## A rider says their time is wrong
 
-Review the current result, its start, available timing logs, and backup evidence.
-The result menu does not show a full audit history. Record the reason for your
-decision with the event’s review records, and use **Set manual time** if a
-correction is justified. Follow the organizer’s protest process before publishing
+Select the rider and choose **Show history** to see what was recorded, when, and
+by whom. Compare it with the race start and your backup evidence. Record the
+reason for your decision with the event’s review records, and enter a new
+**Elapsed time** if a correction is justified. Follow the organizer’s protest process before publishing
 revised results.
 
 ## Timing is unavailable and the race is starting
 
 Use the event’s backup timing plan and tell the race director. Record starts and
 crossings on paper or another tested method. Once the timer is available, enter
-verified elapsed times with **Set manual time** and review the results before
+verified elapsed times with **Results → Enter a bib and a time by hand** and review the results before
 publishing.
 
 ## Something else

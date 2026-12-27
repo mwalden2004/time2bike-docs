@@ -4,7 +4,7 @@ description: "Limit a discount to specific entries and set how often riders can 
 icon: "tag"
 ---
 
-Open **Finance → Discounts**. You can offer a code across your organization
+Open **Finance → Pricing → Discount codes**. You can offer a code across your organization
 or limit it to a series, event, or race.
 
 <Frame>
@@ -15,34 +15,39 @@ or limit it to a series, event, or race.
 
 1. Click **New code**.
 2. Set:
-   - **Code** — what riders type (case-insensitive).
-   - **Kind**:
-     - **Percent** off, stored as basis points (`1000` = 10%, `2500` = 25%).
-     - **Amount** off, a flat dollar amount.
-   - **Applies to**: anything you sell, or just one series, event, or race.
-     Narrowing it reveals a picker for which one.
-   - **Eligibility**, meaning **where the code can be redeemed**:
-     - **Registration** (default), for race entry fees only.
-     - **Merch**, for storefront merch and registration add-ons only.
-     - **Both** — either / combined.
-   - **Max uses** — total redemptions allowed across all riders. Blank = unlimited. See [Usage limits](#usage-limits).
-   - **Per-user limit** — how many times a single rider can use it.
-   - **Valid from / to** — optional date window.
-3. **Save**.
+   - **Code** — what riders type (case-insensitive). **Generate** makes one up for you.
+   - **Type** — **Percentage**, from 0.01 to 100, or **Fixed amount** in dollars.
+   - **Applies to** — everything in the organization, or one series, event, or race.
+     If you narrow it, choose which one. You can't save the code until you do.
+   - **Eligible for** — where the code can be used:
+     - **Registration only** (default), for race entry fees.
+     - **Merch only**, for store orders and registration add-ons.
+     - **Both**.
+   - **Also discount** one-day license fees or series replacement plate fees, if
+     you want the code to cover them. Both are off by default.
+   - **Valid from** and **Valid until** — optional dates and times. Leave either
+     blank for no limit.
+   - **Max uses** — how many times the code works in total. Blank means no limit. See [Usage limits](#usage-limits).
+   - **Limit per rider account** — how many uses one account gets.
+3. Click **Create code**.
 
-Codes created before the eligibility flag existed default to **Registration** so old codes keep working.
+You can use the same text for two codes only if their dates don't overlap.
 
 ## How it's applied
 
-At checkout the rider enters the code on the **Review** step (or in the cart for merch). Time2Bike validates server-side: code exists, eligibility matches the cart type, scope matches the cart, within date window, max uses not exhausted, per-user limit not exhausted.
+At checkout the rider enters the code on the **Review** step (or in the cart for merch). Time2Bike checks that the code exists, covers what's in the cart, is within its dates and has uses left.
 
-- **Percent codes** apply to the subtotal of eligible lines.
-- **Amount codes** apply once, capped at the subtotal so they never go negative.
+- **Percentage** codes come off each entry they cover.
+- **Fixed amount** codes come off **each** entry they cover, never below $0. A $10
+  code on a cart with two entries takes off $20. On merch, the amount comes off
+  the order once.
 
 ## Usage limits
 
-**Max uses** and **Per-user limit** are enforced on race registration as well as
-merch. A code with nothing left is refused outright.
+Each race entry a code discounts is one use. A merch order is one use. A code
+with nothing left is refused outright.
+
+**Limit per rider account** covers race registration and store orders.
 
 ### Carts bigger than the code
 
@@ -58,6 +63,9 @@ two people checking out at the same time could both spend the last use of a
 single-use code. Registrations that are still pending now hold a use for up to
 **60 minutes**, so the second checkout sees the code as exhausted.
 
+If two checkouts still take the last use at the same moment, the rider is told
+the code was just used and isn't charged.
+
 An unpaid checkout's hold expires after that window. Review pending checkouts
 and redemptions if a code still appears exhausted.
 
@@ -67,7 +75,7 @@ and redemptions if a code still appears exhausted.
   checkout can't burn a volunteer's free-entry credit.
 </Note>
 
-Per-user limits only apply when Time2Bike knows who's buying. An anonymous
+The limit per account only applies when Time2Bike knows who's buying. An anonymous
 checkout has no account to count against, so **Max uses** carries the limit
 there.
 
@@ -78,11 +86,10 @@ The **service fee is computed on the net subtotal after the discount**, so reduc
 
 ## Merch storefront vs registration add-ons
 
-- A code set to **Merch** or **Both** works in your public store only if
-  **Applies to** is set to **any**. A code tied to a specific series, event, or
-  race can't apply to a plain store order, because there's no race to match it
-  against.
-- When merch is purchased as an **add-on inside a registration**, event-scoped codes can apply as long as the registration is for that event.
+- A code set to **Merch only** or **Both** works in your public store only if
+  **Applies to** is set to **Everything in this organization**.
+- When merch is bought as an **add-on inside a registration**, a code for one series, event or race also works, as long as the cart has an entry it covers. The code still has to be set to **Merch only** or **Both**.
+- A code for one series, event or race never works in your store.
 - The cart checks a code as the rider types it, so they see "applied" or
   "invalid" straight away. It re-checks whenever the cart changes, so an
   amount-off code can't end up worth more than the order.
@@ -101,8 +108,9 @@ percent or amount reward). See [Volunteers](/organizers/events/volunteers#reward
 
 ## Lifecycle
 
-- **Edit** — change kind/amount/scope/eligibility/limits.
+- **Edit** — change any setting. Clear a date or limit to remove it.
 - **Copy code** — copies to clipboard for sharing.
+- **View redemptions** — shows who used this code.
 - **Delete** — disables the code for future use. Past redemptions stay on the registrations and orders they applied to.
 
 See [Coupons & pricing](/riders/registering/coupons-and-pricing) for the rider's view.

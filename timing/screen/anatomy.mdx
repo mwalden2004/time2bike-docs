@@ -52,9 +52,10 @@ and lap target when configured. Use **Start race**, **Stop race**, or
 **Correct start** as needed. Pause controls name their scope: **Pause all
 entries** or **Freeze all clocks** applies across the session.
 
-To fix a late gun, use **Correct start**. Restarting creates a new start time
-and asks for confirmation. **Undo start** is available only before timing
-records depend on that start.
+To fix a late gun, use **Correct start**. If the race was stopped too soon,
+**Resume recording** carries on with the original start time. **Restart race…**
+sets a new start and asks for confirmation. **Undo start** is available only
+before timing records depend on that start.
 
 Interval and dual-slalom starts happen through their rider and lane controls.
 
@@ -68,8 +69,11 @@ Type a bib and press **Enter**. The selected recording point determines
 whether that records a finish, lap, split, or check-in. Type a rider name in
 the same field to find them. Use the arrow keys and Enter to pick a match.
 
-**Undo** names the supported recent action it can reverse. Where available,
-**Capture without bib** saves a crossing for assignment afterwards.
+**Undo** names the recent action it will take back. Where available,
+**Capture without bib** saves a crossing for assignment afterwards. If a bib is
+unknown or shared, the timer
+[holds the time](/timing/screen/corrections#times-waiting-for-a-rider) until you
+choose the rider.
 
 The latest crossing appears below the entry field. Select it to inspect the
 result. Entering a correction does not replace the original capture in the log.
@@ -146,10 +150,10 @@ connected to the timing hardware.
 | **Bibs** | Assign numbers and match riders to entries. |
 | **Teams** | View relay lineups, edit membership and assign legs for a relay race. |
 | **Riders** | Inspect red and blue lane runs for the selected dual-slalom field. |
-| **Sharing** | Share live results, copy the spectator link, publish results, and manage operator tokens. |
+| **Sharing** | Share live results, copy the spectator link, publish results, and manage crew links. |
 | **Imports** | Choose **Race results** or **Registrations**, upload a file, review the mapping and preview, then commit the import. |
 | **Timing settings** | Configure recording points, start mode, and race settings. Download the timer for offline use, export device logs, or reset timing data. |
-| **Results** | Print or export results, enter a verified time, record a prime, or review and lock timing. |
+| **Results** | Print or export results, mark races official, enter a verified time, record a prime, or review and lock timing. |
 
 The page URL opens the same task after a reload. Access depends on the operator’s role.
 Walk-up entries use the event’s registration form and check-in desk pricing.

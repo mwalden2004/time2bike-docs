@@ -1,32 +1,35 @@
 ---
 title: "Race pricing"
-description: "Apply a pricing template to a race."
+description: "Choose what riders pay for a race, or make it free."
 icon: "dollar-sign"
 ---
 
-Each race has its own price schedule. Pick from your organization's templates (see [Price schedules](/organizers/pricing/price-schedules)) under **Race → Pricing**.
+Every race uses a **price schedule**, a reusable set of price tiers you can share across races. Choose one under **Race → Pricing**. To create or edit them, see [Price schedules](/organizers/pricing/price-schedules).
 
 <Frame>
-  <img src="/images/organizers/race-pricing.webp" alt="Race pricing with the applied price tiers and template choices" />
+  <img src="/images/organizers/race-pricing.webp" alt="Race pricing with the applied price tiers and the choices below" />
 </Frame>
 
-## Apply a template
+## Apply a price schedule
 
 1. Open **Pricing** under the race.
-2. Select a card under **Choose a template**.
-3. Click **Apply template**.
+2. Select a card under **Choose a price schedule**.
+3. Click **Apply price schedule**.
 
-The race uses the selected template. Editing that template updates prices for future registrations on every race that uses it. Existing registrations keep the price they were charged.
+The race uses the selected price schedule. Editing it later updates prices for future registrations on every race that uses it. Existing registrations keep the price they were charged.
 
-## Tier model
+## Check the tiers
 
-The **Currently applied** section shows the schedule's mode and price tiers.
+The **Currently applied** section shows the pricing mode and price tiers.
 The preview lists each tier's name, when it applies, any cap, and its price.
 
-Templates support **Flat rate**, **Days before event**, and **By registration
-count** pricing. See [Price schedules](/organizers/pricing/price-schedules) to
-configure a template.
+Prices can be flat, rise as the event approaches, or rise as more riders
+register. See [Price schedules](/organizers/pricing/price-schedules).
 
 ## Free races
 
-To make a race free, apply a template with a single $0 tier, or set the price to 0 on the schedule. Free races still go through the cart and confirmation flow; Stripe isn't charged.
+To make a race free, apply a price schedule with a single $0 tier. Riders still
+go through the cart and confirmation, and nothing is charged.
+
+You don't need to connect Stripe for a free event. You do if any race has a
+paid tier, a paid day-of price, or a one-day license fee.

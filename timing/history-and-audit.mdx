@@ -20,12 +20,21 @@ recorded the crossing. Choose **Event log (CSV)** for a spreadsheet or
   <img src="/images/timing/timing-log.webp" alt="Timing settings with Event log CSV and JSON downloads above Reset timing data" />
 </Frame>
 
+## See what happened to one result
+
+Select a rider's name and choose **Show history**. It lists what was recorded
+about that result, with the time of each action and who recorded it. Actions
+that were taken back are crossed out and marked **undone**.
+
+Organization members see the person's name or the crew link's label. Someone
+using a crew link sees **Organizer** or **Crew link** instead. History needs a
+connection.
+
 ## Deleting a result and resetting timing are different
 
 Deleting a result removes it from the current results. That correction does not
-itself erase the earlier action from the timing log. The current operator screen
-shows the result and its correction controls, not a full history or a general
-**Restore** button.
+itself erase the earlier action from the timing log. Open the deleted result and
+choose **Restore result** to bring it back.
 
 **Reset timing data** removes timing records for the selected race or session.
 It is not an ordinary correction and cannot be reversed with **Undo**. Export
@@ -34,24 +43,38 @@ Cleared browser storage can also remove actions that have not uploaded.
 
 ## Recent corrections
 
-**Undo** applies to supported recent actions recorded on the current screen,
-subject to your timing role. The recent-action list is not retained through a
-page reload. For other corrections, use the rider's result menu and check the
-updated result against your backup record.
+**Undo** takes back the one action it names. Anything recorded before or after
+it stays. The list covers recent actions on the current screen and clears when
+you reload the page.
+
+For anything older, or recorded on another device, open the rider's result.
+**Undo finish**, **Undo DNF**, **Undo DNS**, **Undo DSQ**, and **Restore result**
+work there after a reload and on other devices.
+
+### Who can undo what
+
+| Access | Can take back |
+|---|---|
+| **Timer** link | Actions recorded with that same link, of a kind a timer can record |
+| **Marshal** link | Anything a marshal can record, on any device |
+| **Admin** link or organization member | Any action that can be undone |
+
 
 See [Edits & corrections](/timing/screen/corrections).
 
 ## Two devices record the same rider
 
-Separate finish recordings can produce a duplicate flag. Compare the candidate
-times and identify the intended crossing before correcting the result. A flag
-helps identify a possible issue; it does not decide which record is right.
+When a rider has two finishes, the result shows **Two finish times recorded**
+and lists both. **In results now** marks the one that counts. Compare them with
+your backup record and choose **Use this one** if the other is right. The time you
+don't use stays in the log. Choosing needs marshal or higher access.
 
 ## Offline corrections
 
 When a device reconnects, its queued actions are uploaded using their recorded
-timestamps. A queued correction can conflict with a change already made on
-another device. Open **Sync status** and review any conflict warning.
+timestamps. If someone else corrected the same result first, your correction is
+held back and theirs stays. Open **Sync status**, check their change, then choose
+**Try again** to use yours or discard it to keep theirs.
 
 → [Timing without signal](/timing/hardware/offline-and-sync)
 

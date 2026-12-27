@@ -1,6 +1,6 @@
 ---
 title: "Event registrations"
-description: "Find a participant across races and review waitlist or cancellation requests."
+description: "Find a participant, manage the waitlist and answer cancellation requests."
 icon: "table-list"
 ---
 
@@ -14,9 +14,27 @@ Open **Event → Participants** to search entries by name, email, bib, or race.
 
 Starting from your organization? Choose [People → Participants](/organizers/organization/people), then select the event.
 
-Open **Registration → Waitlist** in the event to check the race, join time
-and whether a place has been offered. Use **Registration → Requests** to
-open the participants list filtered to cancellation requests.
+A number beside **Participants** in the event menu counts open cancellation
+requests. They're listed at the top of the page. See
+[When a rider asks to cancel](/organizers/registrations/editing-and-refunds#when-a-rider-asks-to-cancel).
+
+## Manage the waitlist
+
+Open **Registration → Waitlist** to check the race, join time and whether a spot
+has been offered. Riders can join once a race with an entry limit is full.
+
+When a spot opens, the next rider in line is emailed an offer that holds it for
+24 hours. You can also act yourself:
+
+- **Offer next spot** offers a free spot to the front of a race's queue.
+- **Offer a spot** beside a rider offers it to them, ahead of anyone who joined before them.
+- **Message** writes to one rider or to a race's whole queue.
+- **Remove** takes a rider off the list. They aren't told. If they held an offer, it stops working and the spot goes to the next rider.
+
+You can only offer a spot that's free. If the race is full, raise its
+[entry limit](/organizers/races/race-overview#set-registration-limits) first.
+Offering and removing need the **Manage registrations** permission. **Message**
+needs **Messaging**.
 
 <Frame caption="Offered means the rider still has time to complete registration.">
   <img src="/images/events/waitlist.webp" alt="An offer for Open that expires June 11 and a rider still waiting for Sport" />
@@ -26,12 +44,25 @@ open the participants list filtered to cancellation requests.
 
 - **Participant** shows the rider and available contact details.
 - **Race** identifies the entry. In **One per rider**, **Races** groups the rider’s entries.
-- **Team**, **Age Group** and **Relay Team** appear when applicable.
+- **Team**, **Age group** and **Relay team** appear when applicable.
 - **Bib**, **Amount**, **License**, **Status** and **Registered** help you check the entry.
+
+A **Details needed** tag means the rider hasn't added their details or signed
+the waiver yet, usually after an invite or a transfer.
 
 Staff entries made in a draft carry a **Test** badge. [Clear test entries](/organizers/events/test-entries) before you publish.
 
 Select a column heading to sort the table.
+
+## Approve a result claim
+
+When a rider asks to claim a result, a **participant claim** panel appears above
+the table on **Participants**. It shows who is asking, which rider record they want, and their note.
+
+Select **Approve** only if you're satisfied it's really them. If they chose a
+profile they already have, approving merges the record into it, and that can't be
+split apart again. The **X** button rejects the claim. See
+[Claim a result](/riders/race-day/final-results#claim-a-result) for what the rider does.
 
 ## One row per rider
 
@@ -58,18 +89,23 @@ Opening a history needs the **Contacts & participant records** permission.
 
 ## Row actions
 
-Use the icons at the right of a row to view:
+Open the menu at the right of a row. What you see depends on the entry and your
+[permissions](/platform/roles-and-permissions).
 
-- **Custom question answers** (see [Custom questions](/organizers/events/questions)).
-- **Waiver signatures** with version, initials, signed-at, IP, and content hash.
-- **Emergency contact** and **address** (if collected).
+| Action | What it does |
+|---|---|
+| **Answers, waivers and history** | Shows [question answers](/organizers/events/questions), waiver signatures, and any moves or transfers. |
+| **Contact info** | Shows how to reach the rider. |
+| **Edit** | Changes the [status, amount, notes, team or rider details](/organizers/registrations/editing-and-refunds#edit-a-registration). |
+| **Relay team** | Manages the team, for relay races. |
+| **Move to another race** | [Moves the entry](/organizers/registrations/editing-and-refunds#move-to-another-race) and settles any price difference. Paid entries only. |
+| **Transfer to another rider** | [Gives the entry](/organizers/registrations/editing-and-refunds#transfer-to-another-rider) to someone else. Paid entries only. |
+| **Waive payment** | Confirms an entry that is waiting for payment, without charging it. |
+| **Merge duplicate rider** | Combines two records for the same person. |
+| **Refund** | [Returns money](/organizers/registrations/editing-and-refunds#refunds) to the card that paid. |
+| **Remove entry** | [Takes the entry off](/organizers/registrations/editing-and-refunds#remove-an-entry) the event. |
 
-The row and selection actions also let you:
-
-- **Edit registration** — open the [edit dialog](/organizers/registrations/editing-and-refunds) to change the race, status, recorded payment, notes, or team.
-- **Transfer** — move the registration to a different rider's account.
-- **Refund** — see [Editing and refunds](/organizers/registrations/editing-and-refunds).
-- **Delete** — manager-only.
+To change a bib, select it in the **Bib** column.
 
 ## Export
 
@@ -77,7 +113,14 @@ The row and selection actions also let you:
 
 ## Bulk actions
 
-Select rows with the checkboxes for bulk **email**, **delete**, or **export selected**.
+Select rows with the checkboxes, then choose an action.
+
+- **Message** writes to the riders you selected.
+- **Export** downloads only those rows.
+- **Remove** takes entries off the event without refunding anything. Entries with a card payment that can still be refunded stay, and so do imported results. Remove a paid entry from its own menu.
+- **Refund** returns what is still refundable on each selected entry.
+
+Entries are handled one at a time. If one is refused, the message says how many went through and why.
 
 ## Clear entries
 
@@ -86,7 +129,7 @@ there and shows you the numbers before deleting anything.
 
 | Scope | What it removes | Who can run it |
 |---|---|---|
-| **Test entries only** | Entries marked as tests, with their associated records. | Admin or manager |
+| **Test entries only** | Entries marked as tests, with their associated records. | **Manage registrations** permission |
 | **Everything** | Every entry on the event, imports and paid entries included. Asks you to type the event name back. | Organization owner |
 
 <Warning>

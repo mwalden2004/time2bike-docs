@@ -103,6 +103,9 @@ If two riders share the number, choose the rider by name and race. Their time co
 from the original keypress. If the bib is new, a permitted operator can choose a
 race to add an unidentified rider.
 
+If you can't settle it right away, keep the time for later. See
+[Times waiting for a rider](/timing/screen/corrections#times-waiting-for-a-rider).
+
 ## The race sheet
 
 Every rider, one row each, a column per timing point. It's the shape a timing
@@ -180,11 +183,13 @@ It opens the same corrections sheet the per-race screen uses:
 
 | | |
 |---|---|
-| **Set a manual time** | Type the finishing time from the backup watch |
+| **Elapsed time** | Type the finishing time from the backup watch |
 | **Edit splits** | Fix, add, or remove a time at any timing point — see below |
 | **Void a lap** | Remove one lap with a reason — mechanical, crash, penalty |
 | **DNF / DNS / DSQ** | Applies the status immediately; check the rider and decision before pressing |
-| **Delete the result** | Puts them back to not-recorded |
+| **Undo finish**, **Undo DNF**, **Undo DNS**, **Undo DSQ** | Takes back that one action |
+| **Delete time** | Removes the result. **Restore result** brings it back |
+| **Show history** | Lists what was recorded and who recorded it |
 
 Use the rider’s available result controls to enter a verified missed time or
 status. Do not create a new current-time finish merely to stand in for an
@@ -257,7 +262,8 @@ rider who isn't in a wave it's what their net time is measured from too, so
 each race row says how many riders are timed from it.
 
 Both rows carry the same clock button: press it to set a start that already
-happened. See [forgetting to start](/timing/screen/corrections).
+happened. See [forgetting to start](/timing/screen/corrections). If a race was
+stopped too soon, **Resume recording** keeps its original start.
 
 ## Next
 

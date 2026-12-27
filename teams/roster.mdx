@@ -24,7 +24,7 @@ Set when someone is invited, or by promoting them.
 |---|---|
 | **Owner** | Everything, including deleting the team and transferring ownership. The person who created the team. |
 | **Admin** | Edit settings, manage the roster, send invites, review applications, edit the public page. |
-| **Member** | See the team, see the roster, add and remove their own profiles. |
+| **Member** | See the team, the roster and the practice schedule. Add and remove their own riders. |
 
 ### Roster role: what someone does on the team
 
@@ -33,7 +33,7 @@ Set per person on the roster, with the dropdown on their row.
 | Role | What it means | Unlocks |
 |---|---|---|
 | **Athlete** | Races for the team | Entered into practices automatically |
-| **Coach** | Runs practices, manages riders | The **Practices** and **Results** tabs, and every athlete's emergency info |
+| **Coach** | Runs practices, manages riders | Practice tools, **Results**, **Announcements**, and every athlete's emergency info |
 | **Manager** | Paperwork and logistics, doesn't coach | Same access as a coach |
 
 <Note>
@@ -66,18 +66,18 @@ staff role. Confirmation grants access to coaching tools and rider information.
 Admins get a dropdown on every row: **Athlete / Coach / Manager**. Change it and
 it saves immediately.
 
-## Admin-register consent
+## Permission to register a rider
 
-Each member's row shows `Admin-register: allowed` or `off`. The account that
-controls the rider profile can change this setting.
+Being on the roster doesn't let team admins enter a rider in races. Each rider,
+or their guardian, says yes to that separately. It's off until they do.
 
-Despite the label, turning it off does **not** block a team owner or admin from
-registering an active member. The setting is checked for other people entering
-that rider through the team. It also affects whether team staff can edit contact
-fields on an account-owned rider profile.
+- **Riders and guardians** tick **Admins may register for races** beside their own rider's name. They can change it at any time. They're also asked when they join, under **Let team admins register this rider for races**.
+- **Admins** see **Admins may register for races** or **Admins may not register for races** on each row. They can't change the answer.
 
-Arrange permission with the rider or guardian before entering them. This setting
-does not replace any required waiver or guardian authorization.
+A yes covers this team only. If a rider leaves and rejoins, they're asked again.
+
+Saying yes also lets team staff edit the contact details on that rider's
+profile. It does not replace any required waiver or guardian authorization.
 
 See [Racing together](/teams/racing-together).
 
@@ -91,7 +91,7 @@ Click anyone's name to open their detail panel. What you see depends on who you
 are:
 
 - **Coaches, managers, and admins** see their contact and emergency information.
-- **Anyone** can open their own profiles.
+- **Riders and guardians** can open their own riders and change their details. These rows are marked **Yours**.
 - A plain member clicking a teammate gets nothing. The row isn't clickable,
   rather than opening an empty panel.
 
@@ -102,28 +102,33 @@ different owners:
 |---|---|---|
 | The rider's profile | Contact, emergency contact | The person (shared with race registrations) |
 | Their team membership | Medical notes, allergies, medications, alt contact | Information stored for **this** team |
-| The league | Status, dues, agreements | Read-only here — the league owns it |
+| The league, if your team is in one | Status, dues, waivers | Read-only here — the league owns it |
 
 ## Adding your own riders
 
-If you own a rider profile that isn't on this roster, a prompt appears at the
-top of the Members page: **Add to roster**. One click.
+If you have a rider who isn't on this roster, a prompt appears at the
+top of the Members page. Choose whether team admins may register them for races,
+then select **Add to roster**. If the team removed that rider before, an admin has
+to put them back.
 
 ## Removing people
 
 - **Admins** remove anyone with the trash icon on their row.
-- **Anyone** can take their own profiles off with **Take off roster**, whether
+- **Anyone** can take their own riders off with **Take off roster**, whether
   or not they're an admin.
+
+A rider the team removed can't rejoin with a code or from an open team page.
+They need to contact the coach.
 
 ## The emergency sheet
 
 The **Emergency sheet** button at the top right of the roster opens one printable
-page of recorded emergency details. Load and print it before leaving internet
+page of recorded emergency details. Only coaches, managers, and admins see it. Load and print it before leaving internet
 access. See [Emergency & medical info](/teams/emergency-info).
 
 ## Next
 
-For dues, agreements and category placement, open [League → Riders](/teams/league-riders). For credential checks, see [Coach requirements](/teams/coach-requirements).
+If your team is in a league, see [League riders](/teams/league-riders) for dues, waivers and categories, and [Coach requirements](/teams/coach-requirements) for coaches.
 
 <Columns cols={2}>
   <Card title="Invites & join codes" icon="key" href="/teams/invites-and-codes">

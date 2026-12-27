@@ -4,7 +4,7 @@ description: "Check recent entries, change a start time, or close registration f
 icon: "flag-checkered"
 ---
 
-Open **Races & categories** and select the race or category you want to change.
+Open **Event → Races** and select the race you want to change.
 Use **Edit** for the schedule and entry rules. The other tabs show
 [Registrations](/organizers/races/race-registrations), [Pricing](/organizers/races/race-pricing),
 [Waivers](/organizers/races/race-waivers), and [Results](/organizers/races/race-results).
@@ -28,21 +28,22 @@ Enter the start time in the time zone shown on the form. Set **Expected Duration
 to help riders spot overlapping races. To remove a start time, open **Start times**
 on the race list.
 
-Changing **Parent race** keeps the current format, start time, pricing, and waivers.
-Check the age groups after a move. The new parent may use different brackets.
+**Race group** is the [race group](/organizers/races/races-list) this race belongs to.
+Changing it keeps the current format, start time, pricing, and waivers.
+Check the age groups after a move. The new group may use different brackets.
 
 ## Set registration limits
 
-Under **Registration & restrictions**, use **Follows race · Override** to make an
-exception for one category. Choose **Use race setting** to follow the parent again.
+Under **Registration & restrictions**, use **Follows group · Override** to make an
+exception for one race. Choose **Use group setting** to follow the race group again.
 
 <Frame>
-  <img src="/images/organizers/registration-controls.webp" alt="Registration controls with capacity set to 50 per category and inherited from the parent race" />
+  <img src="/images/organizers/registration-controls.webp" alt="Registration controls with capacity set to 50 and inherited from the race group" />
 </Frame>
 
 - **Registration** lets you stop new entries immediately.
 - **Rider list** controls whether riders can see the list of entries.
-- **Capacity** limits entries in this category. Two categories with a limit of 50 can take 100 riders between them.
+- **Capacity** limits entries in this race. Two races with a limit of 50 can take 100 riders between them. Once a race with a limit is full, riders can join its [waitlist](/organizers/registrations/event-registrations#manage-the-waitlist).
 - **Cutoff days** closes registration a number of days before the start. Use **Close date** for a specific deadline. The earliest of those two deadlines and the start time wins.
 - **Eligibility** controls who can enter. Changing it leaves existing entries in place.
 

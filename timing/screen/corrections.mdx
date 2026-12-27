@@ -6,7 +6,7 @@ icon: "pen"
 
 Use the correction controls to change a recorded result using your backup
 timing evidence. Available actions depend on your role and the session state.
-Corrections do not provide unlimited undo or recover records removed by a reset.
+Corrections can't recover records removed by a reset.
 See [History & corrections](/timing/history-and-audit).
 
 ## Rider details
@@ -27,19 +27,49 @@ there keeps your current race selected for the next capture.
 | **DSQ** | Disqualified | Marshal |
 | **Delete time** | Removes a wrong entry from the current results | Marshal |
 | **Void lap…** | Removes a recorded lap from the rider’s counted laps | Timer |
+| **Undo finish**, **Undo DNF**, **Undo DNS**, **Undo DSQ** | Takes back that one action. An earlier finish comes back if there was one; otherwise the rider is on course again | Marshal |
+| **Restore result** | Brings back a deleted result | Marshal |
+| **Show history** | Lists everything recorded about this result, and who recorded it | Any |
 
-**Undo** can reverse supported recent actions on this screen, subject to your
-role. Its recent-action list is cleared on reload. Finalizing needs **admin**
-timing access or organization access; publishing needs organization access.
+## Undo
+
+**Undo** takes back the one action it names, such as a start, a finish, a
+status, or a voided lap. Nothing recorded before or after it changes. Resetting
+timing data can't be undone.
+
+The button covers recent actions on this screen, and the list clears when you
+reload. After that, use the rider's result. A timer can undo what their own crew
+link recorded. A marshal can also undo other people's actions. See
+[Who can undo what](/timing/history-and-audit#who-can-undo-what).
+
+Locking timing needs **admin** timing access or organization access; publishing
+needs organization access.
+
+## Times waiting for a rider
+
+If you press **Enter** on a bib that nobody has, or that more than one rider has,
+the timer holds that moment. Correct the bib or choose the rider, and the
+rider gets the original time. Clearing the box drops the time.
+
+- **Save without bib** keeps the crossing so you can match it in **Review**.
+- **Hold time** appears for laps and splits. It puts the time in a list to finish later.
+- **Discard time** throws it away.
+
+The list says how many times are waiting for a rider, **on this device only**.
+Use **Choose rider** to record one, or the bin to discard it. The times survive a
+reload, but other devices can't see them and they aren't in the results until you
+choose a rider. Clear the list before you put the device away.
 
 ## Common corrections
 
 <AccordionGroup>
   <Accordion title="I typed the wrong bib" icon="keyboard">
-    Preserve the recorded crossing time before changing the assignment. Use
-    reassignment where available; otherwise record the correct rider and use
-    **Elapsed time → Save** with a verified elapsed time. Re-recording stamps a new
-    action time and does not preserve the original crossing automatically.
+    If the bib matched nobody, just fix it. The timer kept the time from when you
+    pressed **Enter**.
+
+    If it recorded the wrong rider, note the time first, then take the finish back
+    with **Undo**. Use **Elapsed time → Save** to give the right rider the verified time.
+    Recording them again would stamp a new time.
   </Accordion>
   <Accordion title="Nobody pressed Start" icon="clock">
     Keep recording finishes. They'll sit as **awaiting start**.
@@ -55,13 +85,23 @@ Use **Set start time** to enter the original start from your backup.
     finish already recorded is re-timed against it, and the screen tells you how
     many that is before you confirm.
 
-    Don't use **Restart race…** for this. That's for firing a start you didn't
-    mean to fire, and it invalidates the finishes recorded against the old clock.
+    Don't use **Restart race…** for this. It sets the start to the moment you
+    press it and re-times every finish. It's for running the race again.
+  </Accordion>
+  <Accordion title="The race was stopped too early" icon="play">
+    Choose **Resume recording**. The original start time is kept, so nobody's
+    time changes. You can also correct the start of a stopped race: it stays
+    stopped, and the start can't be later than the stop.
+  </Accordion>
+  <Accordion title="A rider who is out crosses the line" icon="person-biking">
+    If the rider is already marked DNF, DNS, or DSQ, the timer asks before it
+    records a finish. Choose **Record finish** only if the status was wrong.
   </Accordion>
   <Accordion title="Two volunteers recorded the same rider" icon="copy">
-    A separate second finish can flag the rider as a **duplicate**. Compare the
-    retained records and backup evidence, then set the intended time. The flag
-    does not decide which crossing is correct.
+    Recording a finish for a rider who already has one asks first. If you choose
+    **Record both**, or two devices each recorded them, the result shows **Two
+    finish times recorded**. Compare them with your backup and choose **Use this
+    one**. The other time leaves the results but stays in the log.
   </Accordion>
   <Accordion title="Finishes went into the wrong race" icon="tag">
     Select the correct race first so nothing else lands in the wrong
@@ -77,10 +117,11 @@ Use **Set start time** to enter the original start from your backup.
     For lap racing, an operator with permission can void a recorded lap when
     the race official determines it should not count, without removing the rider from the race. Their lap count and
     best lap recalculate, and a note is added so the reason is visible later.
+    You can undo a voided lap.
   </Accordion>
-  <Accordion title="I finalized too early" icon="lock-open">
-    Click **Results → Reopen timing…**, make your corrections, and finalize again. Republish if
-    you'd already published.
+  <Accordion title="I locked timing too early" icon="lock-open">
+    Click **Results → Reopen timing…**, make your corrections, and lock it again.
+    Results you've already published stay public and update as you correct them.
   </Accordion>
 </AccordionGroup>
 
