@@ -16,7 +16,7 @@ Search by buyer, email or item, and filter by status or by shipping and pickup.
 - **Placed** — order date.
 - **Buyer** — name and email.
 - **Items** — what they bought, with size and other options.
-- **Delivery** — **Ship**, or the event where they pick it up.
+- **Delivery** — **Ship**, or the event the buyer chose for pickup. **Pick up** with no event means they want to arrange it with you.
 - **Total** — amount charged (subtotal + service fee, post-discount).
 - **Status** — see below.
 
@@ -24,11 +24,17 @@ Search by buyer, email or item, and filter by status or by shipping and pickup.
 
 | Status | Meaning |
 |---|---|
-| **Not paid** | Checkout started; payment not yet confirmed. Stock is held. |
+| **Not paid** | Checkout started; payment not yet confirmed. Stock is held for an hour. |
 | **To fulfil** | Paid, or discounted to $0. Ready to hand over or ship. |
 | **Fulfilled** | You marked it picked up or shipped. |
 | **Cancelled** | Voided before payment. |
 | **Refunded** | A refund has been recorded. Check Stripe for its payment status. |
+
+## What the buyer gets
+
+When an order is paid, the buyer is emailed the items, the total, and the pickup event or shipping address. Replies go to
+your organization's contact email. They can also see the order, its status and any tracking under **Account → Billing**.
+Your **Note** is never shown to them. Add-ons bought with a race entry are listed in the race confirmation instead.
 
 ## View an order
 

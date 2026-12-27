@@ -18,15 +18,30 @@ A **price schedule** is a named, reusable set of tiers you can apply to any race
 | **By date** | The price goes up as race day gets closer. |
 | **By signups** | The price goes up as more riders enter. |
 
-Each tier has a **Name** and **Price**. Date-based tiers also have
-**Days before event**; signup-based tiers have **After this many registrations**.
+Each tier has a **Name** and **Price**.
+
+- Date-based tiers have **Ends this many days before**. Each price lasts until
+  that day, then the next one starts. Set your last price to 0 days.
+- Signup-based tiers have **After this many registrations**. Start the first
+  price at 0.
+
+For example, by date:
+
+| Tier | Price | Ends this many days before |
+|---|---|---|
+| Early | $40 | 30 |
+| Standard | $50 | 7 |
+| Late | $60 | 0 |
+
+A rider who enters 45 days out pays $40, 20 days out pays $50, and in the last
+week pays $60.
 
 For free entry, set the price to $0. See [Free races](/organizers/races/race-pricing#free-races).
 
 ## Create a schedule
 
 1. Click **New schedule**.
-2. Set the **name**, **currency**, and **pricing mode**. Type the price, or add tiers with **Add tier**.
+2. Set the **name** and **pricing mode**. Prices are in US dollars. Type the price, or add tiers with **Add tier**.
 3. Select **Create schedule**.
 
 ## Set a default
@@ -50,6 +65,6 @@ Open the race's **Pricing** tab (see [Race pricing](/organizers/races/race-prici
 
 ## Change a schedule
 
-- **Edit** changes the name, currency and prices. The list shows how many races use each schedule. New entries in those races pay the new price as soon as you save.
+- **Edit** changes the name and prices. The list shows how many races use each schedule. New entries in those races pay the new price as soon as you save.
 - **Duplicate** opens a copy you can rename and edit.
 - **Delete** asks you to confirm before removing a schedule.
