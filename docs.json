@@ -46,6 +46,7 @@
           {
             "group": "Race day",
             "pages": [
+              "riders/race-day/check-in-code",
               "riders/race-day/live-results",
               "riders/race-day/final-results",
               "riders/race-day/rider-profile",
