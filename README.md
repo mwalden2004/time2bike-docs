@@ -65,9 +65,8 @@ the control or result. Add a caption when the example needs interpretation.
 Label simulated hardware readings and use invalid codes for invitation examples.
 Check for clipped controls, personal details, and usable links before committing.
 
-The calendar, race settings, race selection, waitlist, and timing examples
-include captures from the local app with fictional data. The library also
-includes earlier demo captures and sample PDFs from the results renderer.
-These examples don't exercise live charges, mail delivery, or hardware.
+The screenshots are captures from the local app with fictional data. The course
+map drawing, the verification email, and the results PDFs are samples rendered
+locally. These examples don't exercise live charges, mail delivery, or hardware.
 
 For a missing view, follow the screenshot instructions in `AGENTS.md`.
