@@ -9,39 +9,42 @@ records. For an organization contact list, use [People → Imports](/organizers/
 
 ## What you can import here
 
-- **Registrations** add participants to one or more races. Match the race and category columns, bib or plate, and rider details. Include emergency contacts and license details when available. See [License check](#licence-check).
-- **Results** load times, placements, and categories from a CSV or results PDF.
+- **Registrations** add participants to one or more races. Match the race and category columns, bib or plate, and rider details. Include emergency contacts and license details when available. See [License check](#license-check).
+- **Results** add places, times, laps and races. Drop in Excel, CSV, PDF or saved web page files. Add every file from the event at once.
 
-For a matching rider, the import can fill gaps in the saved details without
-overwriting existing values. Review the preview for incorrect matches,
-unrecognized values, and missing fields before you commit.
+Riders you already have are matched, and their saved details are kept. Imported
+results stay private to your team until you publish them.
 
 <Frame>
-  <img src="/images/events/registrations-import.webp" alt="Registration import matching columns such as First name, Race and Plate to their fields" />
+  <img src="/images/events/registrations-import.webp" alt="Checking a rider list: two races to place, the riders in it, and how to match riders you already have" />
 </Frame>
 
-## Match races and categories
+## Races
 
-When importing **registrations**, the column-mapping step maps the source's race
-column — and, when the file has one, its group column — onto Time2Bike races.
-If your CSV only has one race in it, you can choose the destination race
-manually instead.
+Time2Bike reads the race names in your file. The **Races** panel shows where each
+one will go. Races that already exist are matched by name. With results, any
+others are set to be added as new races. With a rider list, click **Add all** or
+pick where each one goes. For each race you can:
 
-Match each category to its race group. This matters for a
-collegiate-style file where the same category names repeat: a `P/1/2` in
-`MEN P/1/2 XC` and a `P/1/2` in `WOMEN P/1/2 XC` are two races, and each gets
-its own. Map your file's division/group column and the two stay apart. If a
-race name repeats and your file names no group, those rows are reported rather
-than guessed at, so you can point them at the right race.
+- Choose **Add as a new race**, or put it into a race you already have.
+- Put it under a heading, such as "Cross-Country" or "3 Hour".
+- Combine races that shared one start list, and keep separate places for each.
 
-Any (group, race) pairs in your file that don't exist yet are listed on the preview screen. Rather than resolving them one by one, use the **bulk bar**:
+The same name can appear twice in a file, such as a `P/1/2` for men and a `P/1/2`
+for women. If the file has a division or group column, they stay two races.
 
-- **Create all as new races** — one click turns every unknown race into a new race. Pick how the category is set for all of them: use each race's own category from the file, create a category named after each race, or assign them all to one existing category.
-- **Skip all** — leave them unresolved (those rows will error).
+## Results PDFs
 
-You can still override any individual race afterwards, and a filter box helps
-when there are a lot of them, so importing dozens of categories at once is a
-couple of clicks instead of dozens.
+<Frame>
+  <img src="/images/events/results-import.webp" alt="Checking results: two new races, five riders with places and times, and an Import button" />
+</Frame>
+
+Timers print results in many layouts, so check a few riders against the original.
+If two files list the same finish, it is added once.
+
+Series sheets with season totals aren't imported. Import the results of each
+round and [set up points](/organizers/series/series-overview#set-up-points)
+instead, and Time2Bike adds them up.
 
 ## Relay races
 
@@ -104,10 +107,10 @@ Review omissions and confirm contact details before using them on race day:
 Imports never overwrite an emergency contact a rider entered themselves; they
 only fill the gap.
 
-## Licence check
+## License check
 
-Registration exports carry licence data, and the import now reads it rather
-than filing the cell away untouched. Map the licence columns — **License /
+Registration exports carry license data, and the import now reads it rather
+than filing the cell away untouched. Map the license columns — **License /
 USAC #**, **License status**, **License expires**, **One-day license bought** —
 to assess the recorded license status against **race day**:
 
@@ -115,24 +118,24 @@ to assess the recorded license status against **race day**:
 |---|---|---|
 | **On file** | The imported number, status, and dates pass the import checks. | No |
 | **Expired** | The export says lapsed, or it expires before race day. | Yes |
-| **One-day** | No annual licence, but a one-day was bought for this event. | No |
-| **International** | An `INTL`-style entry — no licence from this issuer. | Yes |
+| **One-day** | No annual license, but a one-day was bought for this event. | No |
+| **International** | An `INTL`-style entry — no license from this issuer. | Yes |
 | **Missing** | The column is mapped, this row is blank. | Yes |
-| **Unreadable** | Something is in the cell, but it isn't a licence number. | Yes |
+| **Unreadable** | Something is in the cell, but it isn't a license number. | Yes |
 
 The summary appears the moment the import finishes, with **Download the list**
-for the riders who need chasing. The job page repeats it, adds a **Licences to
+for the riders who need chasing. The job page repeats it, adds a **Licenses to
 chase** tab, and shows the result on every row.
 
 Two things this changes downstream. Stand-in codes like `INTL3` and `ONEDAY1`
-are **never stored as licence numbers** — they aren't licences, and filing them
-as one made those riders look covered. And a licence the issuer calls expired
+are **never stored as license numbers** — they aren't licenses, and filing them
+as one made those riders look covered. And a license the issuer calls expired
 now counts as invalid even when the export gives no expiry date, so those
 riders are flagged at check-in and charged the one-day fee at registration
 instead of sailing through.
 
 Imported riders then appear on **Registration → Licenses** like anyone else: with an
-annual licence on file they appear in the annual view. Riders without one
+annual license on file they appear in the annual view. Riders without one
 appear in the relevant follow-up list. A recorded one-day purchase shows as
 **paid at source**; reconcile it before collecting another fee.
 
@@ -141,8 +144,8 @@ It assesses the uploaded file; it does not perform a live issuer lookup.
 Check the resulting list and the issuer's requirements before treating riders
 as eligible.
 
-If you commit without mapping a licence column, the preview says so first:
-imported riders would have no licence on file at all.
+If you commit without mapping a license column, the preview says so first:
+imported riders would have no license on file at all.
 
 ## Riders in several races
 

@@ -4,10 +4,10 @@ description: "Bring contacts, registrations, or results into Time2Bike."
 icon: "file-import"
 ---
 
-If you're moving from **BikeReg**, **RunSignup**, or another platform, you can import your historical data without retyping it. Imports live under **People → Imports** and follow the same upload → map → preview → commit flow regardless of type.
+If you're moving from **BikeReg**, **RunSignup**, or another platform, you can import your historical data without retyping it. Drop in the file, check what Time2Bike read, then import it. Contact imports live under **People → Imports**.
 
 <Frame>
-  <img src="/images/events/contacts-import.webp" alt="Contact import preview with three contacts to create and no errors" />
+  <img src="/images/events/contacts-import.webp" alt="Checking a contact list with three contacts ready to import" />
 </Frame>
 
 ## What you can import
@@ -16,71 +16,59 @@ If you're moving from **BikeReg**, **RunSignup**, or another platform, you can i
 |---|---|---|
 | **Contacts** | Organization | Adds people to your contacts list so they can be invited to events, including their emergency contact. |
 | **Registrations** | Event | Adds participants to a specific race, with optional bib and category. |
-| **Results** | Event | Loads finish times and placements onto a race. |
+| **Results** | Event | Adds places and times, and makes any races that are missing. |
 
 Contacts are organization-wide. Registrations and results are imported from inside an event under **Registration → Import data**.
 
-## The four-step wizard
+## How it works
 
 <Steps>
-  <Step title="Upload">
-    Drop in a **CSV** or **PDF**. Max 10 MB. Upload the export you want to import.
+  <Step title="Choose files">
+    Drop in up to 25 files, 10 MB in total. Contacts and registrations can be Excel or CSV. Results can also be PDFs or saved results web pages, and you can add every file from an event at once.
   </Step>
-  <Step title="Map columns">
-    Time2Bike makes its best guess at which column is the first name, last name, email, plate, etc. Adjust the mapping if anything's wrong. A sample of the first few rows is shown so you can verify.
+  <Step title="Match columns, if asked">
+    Time2Bike works out which column is which. You only see this step when it needs help with one. Choose what the column is, or **Leave out**, then **Continue**.
   </Step>
-  <Step title="Preview">
-    Review the **preview** and its estimated row counts. Final created, updated, skipped, and error counts are reported after commit. Click **Download errors** to grab a CSV of the rows that need attention.
+  <Step title="Check">
+    See who and what will be added. Fix a row right there if a name or time was read wrong. Rows with a problem are left out, and you can download them.
   </Step>
-  <Step title="Commit">
-    Confirm. Rows are written one at a time; if any single row fails, the rest still go through. You get a final summary.
+  <Step title="Import">
+    Click **Import**. If one row fails, the rest still go in. The last page says how many were added, updated or left out.
   </Step>
 </Steps>
 
-Uploads, parsed rows, and mapping choices are saved as part of the import job.
-The import adds or updates contacts, registrations, and results when you click
-**Commit**.
+Nothing is added to your contacts, riders or results until you click **Import**.
 
 ## Leaving and coming back
 
-An import is saved as you go, so you don't have to finish it in one sitting.
-The job saves column mappings, race selections, and rider-matching choices.
-Wait for **Progress saved** before leaving, then use **Resume** to continue.
+An import saves as you go, so you can leave and finish it later. When it
+says **Saved**, you can close the page. Come back to the **Imports** page and choose **Resume**.
 
-To pick one back up:
+**Discard** drops an import you haven't finished. To take back one that has
+finished, open it and choose **Undo this import**.
 
-- The **Imports** page lists unfinished jobs with a **Resume** link.
-- Starting a new import of the same type shows a **Pick up where you left off**
-  panel listing anything still open, with **Resume** and **Discard**.
-- The wizard's address includes the job, so bookmarking or refreshing the page
-  returns to the same import.
+## Files that work
 
-**Discard** cancels the job. It is not a data-erasure tool and does not undo
-rows already written by a commit that started or failed.
+- **BikeReg**, **RunSignup** and **USA Cycling** lists, as downloaded.
+- **Excel** workbooks (`.xlsx`). With several tabs, each tab's name is used as the race.
+- **CSV** files in any column order.
+- **Results PDFs** from timing software, including lap times, stage times and relay teams.
+- **Saved web pages** with a results table.
 
-## Supported sources
-
-- **BikeReg** exports, with `First Name, Last Name, Email, Category, License, Team`.
-- **RunSignup** exports, with similar columns plus `Bib`.
-- **Generic CSVs** in any column layout, which you'll map yourself.
-- **Results PDFs** — tables of `Place, Plate, Name, Team, Category, Time`. Time formats `H:MM:SS.ms`, `MM:SS.ms`, and `MM:SS` are all parsed.
+An older `.xls` file or one with a password needs saving as an **Excel Workbook (.xlsx)** first.
 
 ## Import history
 
-The Imports page lists every job with its status:
+The Imports page lists every import:
 
 | Status | Meaning |
 |---|---|
-| **Uploaded** | File received, awaiting column mapping. Shows **Resume**. |
-| **Mapped** | Mapping confirmed, waiting on preview/commit. Shows **Resume**. |
-| **Committing** | Rows are being written now. |
-| **Committed** | Done. Results column shows created/error counts. |
-| **Cancelled** | You backed out before committing. |
-| **Failed** | The job errored out — open it for the reason. |
-
-Click **View** on a finished job to see row-level results, the licence check
-for registrations imports, and re-download the error CSV. Unfinished jobs show **Resume** instead, which reopens the wizard
-where you left it.
+| **Not finished** | You haven't imported it yet. Choose **Resume**. |
+| **Importing…** | Rows are being added now. |
+| **Finished** | Done. Open it to see each row, or to undo it. |
+| **Undone** | What it added has been removed. |
+| **Cancelled** | Discarded before anything was added. |
+| **Failed** | It stopped. Open it for the reason. |
 
 ## Access and personal information
 
@@ -94,14 +82,14 @@ preview against the original, especially names, dates, licenses, and times.
 
 ## Tips
 
-- **Preview first.** Check mappings, rider matches, race choices, and sample
-  rows before committing, then review the final summary.
+- **Look it over first.** Check the races and a few rows against the original
+  before you import.
 - **Review contact matches.** Email is used to match contacts. Changed or
   missing addresses can produce separate records; check the import results.
 - **Plates come over as strings**, preserving leading zeros (`007` stays `007`).
 - **Emergency contacts need a name and a phone.** One without the other isn't
   stored — see [Emergency contacts](/organizers/events/imports#emergency-contacts).
-- **Map the licence columns** on a registrations import. The export knows who's
-  lapsed; see [Licence check](/organizers/events/imports#licence-check).
+- **Map the license columns** on a registrations import. The export knows who's
+  lapsed; see [License check](/organizers/events/imports#license-check).
 - For results PDFs, double-check the **time column** in the preview. Different
   platforms format times differently.
