@@ -27,9 +27,30 @@ there keeps your current race selected for the next capture.
 | **DSQ** | Disqualified | Marshal |
 | **Delete time** | Removes a wrong entry from the current results | Marshal |
 | **Void lap…** | Removes a recorded lap from the rider’s counted laps | Timer |
+| **Add the missed crossing…**, or **Split** beside a lap | Turns one long lap into two | Marshal |
+| **Remove this crossing…** | Takes out an extra crossing and joins its time to the next lap | Marshal |
+| **Looks right** | Clears a time check you’ve looked at, on every device | Marshal |
 | **Undo finish**, **Undo DNF**, **Undo DNS**, **Undo DSQ** | Takes back that one action. An earlier finish comes back if there was one; otherwise the rider is on course again | Marshal |
 | **Restore result** | Brings back a deleted result | Marshal |
 | **Show history** | Lists everything recorded about this result, and who recorded it | Any |
+
+## Times that look wrong
+
+**Review** points out times that often mean a mistake at the line:
+
+- A lap about twice as long as usual. A crossing may be missing.
+- A lap under half the usual time. There may be one crossing too many.
+- A finish in under half the usual time. The bib may belong to someone else.
+
+Nothing changes until you choose. Check your backup, then fix it or choose
+**Looks right**. These checks need several laps or finishers to compare, so an
+early mistake may not show straight away. They won't catch every mistake.
+
+## Mark several riders at once
+
+Tick riders in the rider table, then choose **Mark DNS…** or **Mark DNF…**. The
+timer names the riders before you confirm. Anyone who already has a result is left as they are.
+One **Undo** takes back the whole group.
 
 ## Undo
 
@@ -112,6 +133,12 @@ Use **Set start time** to enter the original start from your backup.
     Find the rider in the rider table and use **Elapsed time → Save** with
     a verified backup time. Account for clock differences before converting a
     photo timestamp or another device’s reading into elapsed time.
+  </Accordion>
+  <Accordion title="A lap crossing was missed" icon="plus">
+    Open the rider and choose **Add the missed crossing…**. If **Review** didn't
+    flag it, open **laps recorded** and choose **Split** beside the long lap. The
+    lap becomes two equal laps, because the real time isn't known. Later laps are
+    renumbered. If that completes the set number of laps, the rider is finished.
   </Accordion>
   <Accordion title="A rider needs a lap discarded" icon="rotate-left">
     For lap racing, an operator with permission can void a recorded lap when
